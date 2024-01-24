@@ -199,17 +199,13 @@ Cualquier fichero lo podemos **bajar** del repositorio, y **NO HACE FALTA ESTAR*
 
 Junto a cada **repositorio**, de manera **opcional**, se puede crear una **wiki** para añadir **documentación**, y hacer que la información sea más fácil de mostrar a los usuarios. 
 
-Un ejemplo es la wiki de la asignatura.
+Esta documentación que estás leyendo, del Laboratorio de Construcción de Servicios y Aplicaciones Audiovisuales está alojada en una **wiki de Github**
 
 Para acceder a la wiki hay que pinchar sobre la **pestaña wiki**
 
-![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/main/L01/github-wiki-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-wiki-01.png)
 
 También tenemos un enlace ([https://github.com/jesusgpa/2023-2024-CSAAI/wiki](https://github.com/jesusgpa/2023-2024-CSAAI/wiki)) para acceder como si fuese un sitio web. 
-
-Ahora podemos navegar normalmente. 
-
-Esta documentación que estás leyendo, del Laboratorio de Construcción de Servicios y Aplicaciones Audiovisuales está alojada en una **wiki de Github**
 
 ### Descargando un repo completo
 

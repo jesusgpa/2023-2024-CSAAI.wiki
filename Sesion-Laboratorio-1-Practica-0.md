@@ -197,25 +197,19 @@ Cualquier fichero lo podemos **bajar** del repositorio, y **NO HACE FALTA ESTAR*
 
 #### Wikis
 
-Junto a cada **repositorio**, de manera **opcional**, se puede crear una **wiki** para añadir **documentación**, y hacer que la información sea más fácil de mostrar a los usuarios. Así, en el repositorio 3D-parts estamos viendo, tengo puesto un pequeño **índice** con algunas de las **piezas 3D**
+Junto a cada **repositorio**, de manera **opcional**, se puede crear una **wiki** para añadir **documentación**, y hacer que la información sea más fácil de mostrar a los usuarios. 
+
+Un ejemplo es la wiki de la asignatura.
 
 Para acceder a la wiki hay que pinchar sobre la **pestaña wiki**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-08.png)
+![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/main/L01/github-wiki-01.png)
 
-También disponemos de su enlace ([https://github.com/Obijuan/3D-parts/wiki](https://github.com/Obijuan/3D-parts/wiki)) para acceder como si fuese una página web cualquier. Tiene un **aspecto** como el siguiente
+También tenemos un enlace ([https://github.com/jesusgpa/2023-2024-CSAAI/wiki](https://github.com/jesusgpa/2023-2024-CSAAI/wiki)) para acceder como si fuese un sitio web. 
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-09.png)
+Ahora podemos navegar normalmente. 
 
-Ahora podemos navegar normalmente. Esta documentación que están leyendo, del Laboratorio de Construcción de Servicios y Aplicaciones Audiovisuales está alojada en una **wiki de Github** :-)
-
-Desde la [wiki de los objetos 3D](https://github.com/Obijuan/3D-parts/wiki), accedemos al [llavero/moneda URJC](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC). Es la misma carpeta a la que hemos accedido antes, pero ahora está en una forma más sencilla para su uso
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-10.png)
-
-En esta **animación** damos un **paseo** por la wiki
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-11.gif)
+Esta documentación que estás leyendo, del Laboratorio de Construcción de Servicios y Aplicaciones Audiovisuales está alojada en una **wiki de Github**
 
 ### Descargando un repo completo
 

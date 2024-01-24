@@ -59,7 +59,7 @@ En el Laboratorio de la asignatura **Construcción de Servicios y Aplicaciones A
 
 Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), el [entorno de desarrollo VSCode](https://code.visualstudio.com/) y [Github](https://github.com)
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/herramientas-01.png)
+![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/main/L01/herramientas-01.png)
 
 ### Instalando Git en tu Ordenador (En el laboratorio no es necesario)
 
@@ -127,7 +127,7 @@ Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por
 
 * Entra en la [página principal de VSCODE](https://code.visualstudio.com/)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-01.png)
+![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/main/L01/VScode-01.png)
 
 * **Descárgate** el Ejecutable para tu plataforma
 * **Instala** el entorno
@@ -136,19 +136,19 @@ Si usas **Ubuntu**, lo puedes instalar muy fácilmente desde el menú de **Ubunt
 
 Busca VSCode e instálalo
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-02-ubuntu.png)
+![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/main/L01/VScode-02-ubuntu.png)
 
 * **Arranca VScode** 
 
 Te aparecerá una pantalla similar a esta:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-03-start.png)
+![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/main/L01/VScode-welcome-01.png)
 
 Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sistema operativo
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-04-about.png)
+![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/main/L01/VScode-02-version.png)
 
-La versión que se nos ha instalado es la **1.53**. 
+La versión que tenemos instalada en el laboratorio es la **1.83**. 
 
 Utilizaremos **esa o una superior** (hay actualizaciones con mucha frecuencia)
 

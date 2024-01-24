@@ -53,13 +53,13 @@
 
 En el Laboratorio de la asignatura **Construcción de Servicios y Aplicaciones Audiovisuales en Internet** aprenderemos a usar las **tecnologías web** del lado del **cliente**: HTML, CSS y Javascript 
 
-![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/master/L01/tecnologias-web-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/master/L01/tecnologias-web-01.png)
 
 ## Herramientas
 
 Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), el [entorno de desarrollo VSCode](https://code.visualstudio.com/) y [Github](https://github.com)
 
-![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/main/L01/herramientas-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/herramientas-01.png)
 
 ### Instalando Git en tu Ordenador (En el laboratorio no es necesario)
 
@@ -127,7 +127,7 @@ Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por
 
 * Entra en la [página principal de VSCODE](https://code.visualstudio.com/)
 
-![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/main/L01/VScode-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/VScode-01.png)
 
 * **Descárgate** el Ejecutable para tu plataforma
 * **Instala** el entorno
@@ -136,17 +136,17 @@ Si usas **Ubuntu**, lo puedes instalar muy fácilmente desde el menú de **Ubunt
 
 Busca VSCode e instálalo
 
-![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/main/L01/VScode-02-ubuntu.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/VScode-02-ubuntu.png)
 
 * **Arranca VScode** 
 
 Te aparecerá una pantalla similar a esta:
 
-![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/main/L01/VScode-welcome-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/VScode-welcome-01.png)
 
 Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sistema operativo
 
-![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/main/L01/VScode-02-version.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/VScode-02-version.png)
 
 La versión que tenemos instalada en el laboratorio es la **1.83**. 
 

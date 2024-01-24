@@ -127,7 +127,7 @@ Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por
 
 * Entra en la [página principal de VSCODE](https://code.visualstudio.com/)
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/VScode-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/VScode-download-01.png)
 
 * **Descárgate** el Ejecutable para tu plataforma
 * **Instala** el entorno

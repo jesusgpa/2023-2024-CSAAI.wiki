@@ -22,9 +22,9 @@
 
 ## Práctica 0: Herramientas
 
-<!--
-* [L1: VSCode y Github](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-1-Practica-0)
--->
+
+* [L1: VSCode y Github](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-1-Practica-0)
+
 
 ## Práctica 1: CV
 

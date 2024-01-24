@@ -164,8 +164,8 @@ Dos de los **sistemas** de control de versiones **más utilizados** son [Github]
 
 Ambos están basados en la herramienta libre [Git](https://es.wikipedia.org/wiki/Git), Desarrollada en el 2005 por [Linux Torvalds](https://es.wikipedia.org/wiki/Linus_Torvalds), el creador del [Kernel de Linux](https://en.wikipedia.org/wiki/Linux_kernel)
 
-![](https://github.com/jesusgpa/2023-2024/raw/main/L01/github-logo.png)  
-![](https://github.com/jesusgpa/2023-2024/raw/main/L01/GitLab_logo.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-logo.png)  
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/GitLab_logo.png)
 
 En esta asignatura nos centramos en el uso de **Github**
 
@@ -177,7 +177,7 @@ Todos los usuarios de github tenemos una **página principal** donde está refle
 
 Yo soy el usuario **jesusgpa**, y esta es mi **página en Github**: [https://github.com/jesusgpa](https://github.com/jesusgpa)
 
-![](https://github.com/jesusgpa/2023-2024-LTAW/raw/main/L01/github-jesusgpa-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-jesusgpa-01.png)
 
 Según el **tema** que tengas activado, lo verás con **fondo oscuro** (dark theme) o con **fondo claro** (Light theme). 
 

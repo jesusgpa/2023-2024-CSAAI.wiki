@@ -53,7 +53,7 @@
 
 En el Laboratorio de la asignatura **Construcción de Servicios y Aplicaciones Audiovisuales en Internet** aprenderemos a usar las **tecnologías web** del lado del **cliente**: HTML, CSS y Javascript 
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/image-01.png)
+![](https://github.com/myTeachingURJC/2023-2024-CSAAI/raw/master/L01/image-01.png)
 
 ## Herramientas
 

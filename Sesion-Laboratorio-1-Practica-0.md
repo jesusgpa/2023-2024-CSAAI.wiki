@@ -90,7 +90,9 @@ sudo apt install git
 
 Una vez instalado en tu ordenador, realiza la prueba inicial: Ejecuta otra vez el comando ```git --version``` para asegurarnos que está funcionando
 
-### Configurando git en tu ordenador (En el laboratorio no es necesario)
+### Configurando git
+
+Si no lo has hecho ya para otras asignaturas es necesario que lo hagas ahora, y también en tu ordenador si lo vas a utilizar para las prácticas.
 
 Indicaremos a git el **nombre de tu usuario** en github y la **dirección de correo** que tienes como principal en github. 
 
@@ -270,13 +272,11 @@ Esta es la página de **Alejandro Fernández Pérez*: [https://github.com/a-fern
 
 ### Paso 2: Envíame tu página principal de Github
 
-Deberás enviarme la dirección de tu página principal de Github. 
+En unos días deberás enviarme la dirección de tu página principal de Github.
 
 En el caso de Alejandro, esta dirección es: https://github.com/a-fernandezp-2016
 
-He abierto una tarea en Aula virtual para que hagáis el envío. 
-
-Ve a la parte de Evaluación y ahí pincha en la tarea **Usuario Github**
+Te indicaré la tarea en Aula virtual para que hagas el envío, y las instrucciones con los enlaces que debes enviar. 
 
 Este envío es **importante** para que quede **vinculado** tu usuario de **Aula virtual** con el de **Github**. 
 
@@ -284,35 +284,59 @@ Tu usuario de Github lo usaré para evaluar tus prácticas.
 
 ### Paso 3: Creando el repositorio de trabajo
 
-En esta asignatura, las prácticas las guardaréis en un **repositorio de Github**. Lo vamos a crear a partir de un **repositorio plantilla** que ya he configurado yo para vosotros
+En esta asignatura, las prácticas las guardaréis en un **repositorio de Github**. 
 
-En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [2021-2022-CSAAI-Practicas](https://github.com/jesusgpa/2021-2022-CSAAI-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
+Lo vamos a crear a partir de un **repositorio plantilla** que ya he configurado yo para vosotros
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-01-repo-trabajo-1.png)
+En este repositorio es donde irás haciendo las prácticas. 
 
-Están las **carpetas** correspondienes a las **prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
+Lo debes crear a partir de este repositorio **plantilla**: [2022-2023-CSAAI-Practicas](https://github.com/jesusgpa/2023-2024-CSAAI-Practicas). 
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-01-repo-trabajo-2.png)
+Entra en su web y pincha en el botón verde que dice **Use this template**
 
-Como nombre del repositorio usa el **mismo** de la plantilla: **2020-2021-CSAAI** (¡¡ESPECIFICACIÓN!!). Añade una **descripción** y pincha en el botón verde: **Create Repository from Template**
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-practicas-csaai-template-01.png)
+
+Están las **carpetas** correspondientes a las **prácticas** a realizar, así como el fichero **README.md**. 
+
+Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-practicas-csaai-template-02.png)
+
+Como nombre del repositorio usa el **mismo** de la plantilla: **2023-2023-CSAAI-Practicas**. 
+
+Añade una **descripción** y pincha en el botón verde: **Create Repository from Template**.
 
 En unos segundos se te creará un repositorio en **tu cuenta de github** con la estructura del repositorio plantilla
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-01-repo-trabajo-3.png)
+Ya tenemos nuestro repo listo para trabajar.
 
-¡Ya tenemos nuestro repo listo para trabajar!
+Este será tu **repositorio OFICIAL donde hacer las prácticas**. 
 
-Este será tu **repositorio OFICIAL donde hacer las prácticas**. En tu cuenta de Github puedes tener los repositorios que quieras y puedes hacer todas las pruebas que quieras, pero es en ESTE REPOSITORIO donde deberás desarrollar tus prácticas. Es el que se usará para **tu evaluación**
+En tu cuenta de Github puedes tener los repositorios que quieras y puedes hacer todas las pruebas que quieras, pero es en ESTE REPOSITORIO donde deberás desarrollar tus prácticas. 
+
+Es el que se usará para **tu evaluación**
 
 ## VSCode y Github
 
-Nuestro **repositorio de github**, con las prácticas, lo **gestionaremos desde VSCode**. También se podría hacer desde el Atom o bien desde la consola (línea de comandos), pero **aprenderemos a usarlo desde VSCode**
+Nuestro **repositorio de github**, con las prácticas, lo **gestionaremos desde VSCode**. 
+
+También se podría hacer desde el Atom o bien desde la consola (línea de comandos), pero **aprenderemos a usarlo desde VSCode**
 
 ### Clonando el repositorio
 
-El repositorio **2020-2021-CSAAI** está alojado en github, que se encuentra en algún lugar de internet, en una **máquina remota**. Para poder trabajar necesitamos tenerlo en nuestra máquina local. Por ello, la primera operación que hacemos se llama **CLONAR**: Bajar el repositorio del **ordenador remoto** y hacer una **copia local**, en **mi máquina**. Esta es una operación que se hace sólo la primera vez. Una vez clonado no habrá que volver a hacerlo (salvo que cambiemos de máquina local en la que trabajar)
+El repositorio **2020-2021-CSAAI** está alojado en github, que se encuentra en algún lugar de internet, en una **máquina remota**. 
 
-Para clonar el respositorio **necesitamos obtener su URL**. Desde el **navegador**, Nos vamos a la **página principal del repositorio**, que en mi caso sería esta:
+Para poder trabajar necesitamos tenerlo en nuestra máquina local. 
+
+Por eso, la primera operación que hacemos se llama **CLONAR**: Bajar el repositorio del **ordenador remoto** y hacer una **copia local**, en **mi máquina**. 
+
+Esta es una operación que se hace sólo la primera vez. 
+
+Una vez clonado no habrá que volver a hacerlo (salvo que cambiemos de máquina local en la que trabajar)
+
+Para clonar el repositorio **necesitamos obtener su URL**. 
+
+Desde el **navegador**, Nos vamos a la **página principal del repositorio**, que en mi caso sería esta:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-clone-01.png)
 

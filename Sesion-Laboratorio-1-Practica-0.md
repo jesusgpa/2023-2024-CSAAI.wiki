@@ -154,28 +154,44 @@ Utilizaremos **esa o una superior** (hay actualizaciones con mucha frecuencia)
 
 ## Introducción a Github
 
-Los **proyectos** de programación actuales tienen **miles** de líneas de código hechas por **cientos** de desarrolladores. Necesitamos herramientas potentes para gestionarlos, conocidos como [Sistemas de Contol de versiones](https://es.wikipedia.org/wiki/Control_de_versiones). Los proyectos se almacenan en lo que llamamos [Repositorios](https://es.wikipedia.org/wiki/Repositorio)
+Los **proyectos** de programación actuales tienen **miles** de líneas de código hechas por **cientos** de desarrolladores. 
 
-Dos de los **sistemas** de control de versiones **más utilizados** son [Github](https://github.com/) y [GitLab](https://gitlab.com/). Ambos están basados en la herramienta libre [Git](https://es.wikipedia.org/wiki/Git), Desarrollada en el 2005 por [Linux Torvalds](https://es.wikipedia.org/wiki/Linus_Torvalds), el creador del [Kernel de Linux](https://en.wikipedia.org/wiki/Linux_kernel)
+Necesitamos herramientas potentes para gestionarlos, conocidos como [Sistemas de Contol de versiones](https://es.wikipedia.org/wiki/Control_de_versiones). 
 
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s01_tools/github-logo.png)  
-![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s01_tools/GitLab_logo.png)
+Los proyectos se almacenan en lo que llamamos [Repositorios](https://es.wikipedia.org/wiki/Repositorio)
+
+Dos de los **sistemas** de control de versiones **más utilizados** son [Github](https://github.com/) y [GitLab](https://gitlab.com/). 
+
+Ambos están basados en la herramienta libre [Git](https://es.wikipedia.org/wiki/Git), Desarrollada en el 2005 por [Linux Torvalds](https://es.wikipedia.org/wiki/Linus_Torvalds), el creador del [Kernel de Linux](https://en.wikipedia.org/wiki/Linux_kernel)
+
+![](https://github.com/jesusgpa/2023-2024/raw/main/L01/github-logo.png)  
+![](https://github.com/jesusgpa/2023-2024/raw/main/L01/GitLab_logo.png)
 
 En esta asignatura nos centramos en el uso de **Github**
 
 ### Un paseo por Github
 
-Para familiarizarnos con Github, vamos a dar un paseo y a **cotillear** algunos proyectos. Todos los usuarios de github tenemos una **página principal** donde está reflejada nuestra **actividad**. Yo soy el usuario **Obijuan**, y esta es mi **página en Github**: [https://github.com/obijuan](https://github.com/obijuan)
+Para familiarizarnos con Github, vamos a dar un paseo y a **cotillear** algunos proyectos. 
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-01.png)
+Todos los usuarios de github tenemos una **página principal** donde está reflejada nuestra **actividad**. 
 
-Según el **tema** que tengas activado, lo verás con **fondo oscuro** (dark theme) o con **fondo claro** (Light theme). En la parte superior, hay una pestaña que pone repositorios. Ahí es donde aparecerán todos los **repositorios**, pero en la página índice que se muestra por defecto aparecen los **repositorios más populares**
+Yo soy el usuario **jesusgpa**, y esta es mi **página en Github**: [https://github.com/jesusgpa](https://github.com/jesusgpa)
+
+![](https://github.com/jesusgpa/2023-2024-LTAW/raw/main/L01/github-jesusgpa-01.png)
+
+Según el **tema** que tengas activado, lo verás con **fondo oscuro** (dark theme) o con **fondo claro** (Light theme). 
+
+En la parte superior, hay una pestaña que pone repositorios. 
+
+Ahí es donde aparecerán todos los **repositorios**, pero en la página índice que se muestra por defecto aparecen los **repositorios más populares**
 
 Vamos a pinchar en el repositorio que pone [3D-parts](https://github.com/Obijuan/3D-parts). Ese es el que uso para subir los diseños que hago en 3D para imprimirlos con al **impresora 3D**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-02.gif)
 
-Los diseños están metidos cada uno en su **carpeta**. Los repositorios los podemos organizar **como queramos**, con todos los directorios que queramos. En la parte inferior se ven **imágenes** y **texto**. Se corresponden con el contenido del fichero **README.md**, que opcionalmente podemos colocar en cada repositorio o carpeta  
+Los diseños están metidos cada uno en su **carpeta**. Los repositorios los podemos organizar **como queramos**, con todos los directorios que queramos. 
+
+En la parte inferior se ven **imágenes** y **texto**. Se corresponden con el contenido del fichero **README.md**, que opcionalmente podemos colocar en cada repositorio o carpeta  
 
 Seguimos cotilleando. Vamos a meternos por ejemplo en la carpeta [2017-10-09-urjc-logo](https://github.com/Obijuan/3D-parts/tree/master/2017-10-09-urjc-logo)
 

@@ -406,9 +406,13 @@ Así es como debería quedar ahora **tu ventana de VSCode**:
 
 ### Haciendo una modificación
 
-Es importante tener en la cabeza que ahora **tenemos 2 repositorios**: uno está en github (en la nube), que llamamos **repositorio remoto** y el otro está en nuestra **máquina local**. Los cambios que hagamos desde VSCode nos afectan a lo que tenemos en nuestra máquina local, pero **NO** al repositorio remoto
+Es importante tener en la cabeza que ahora **tenemos 2 repositorios**: uno está en github (en la nube), que llamamos **repositorio remoto** y el otro está en nuestra **máquina local**. 
 
-Vamos a hacer nuestros **primeros cambios** en el proyecto local. Desplegamos la **carepta P0** y pinchamos en el fichero **README.md** para que se nos abra en la parte derecha del VSCode:
+Los cambios que hagamos desde VSCode nos afectan a lo que tenemos en nuestra máquina local, pero **NO** al repositorio remoto
+
+Vamos a hacer nuestros **primeros cambios** en el proyecto local. 
+
+Desplegamos la **carpeta P0** y pinchamos en el fichero **README.md** para que se nos abra en la parte derecha del VSCode:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-change-01.png)
 
@@ -416,59 +420,127 @@ Ahora escribimos una línea de texto, por ejemplo "Probando el VSCode..."
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-change-02.png)
 
-Vemos lo que ha ocurrido. En la parte superior izquierda nos aparece un "1" en azul. Esto nos está indicando que hay un fichero modificado, que NO SE HA GUARDADO. En la derecha del README.md vemos un punto blanco: lo mismo, nos indica que este fichero está SIN GRABAR a fichero
+Vemos lo que ha ocurrido. 
 
-En la parte izquierda del texto que hemos introducido nos aparecen una **línea vertical en verde**. Esto nos indica que las líneas 3 y 4 son **elementos nuevos** que **NO estan** en la versión anterior del fichero README.md. Es decir, nos indica los CAMBIOS con respecto a la versión anterior que teníamos en nuestro **repositorio local**
+En la parte superior izquierda nos aparece un "1" en azul. 
 
-Ahora grabamos el fichero, bien desde la opción **File/Save** o bien pulsando el atajo **Ctrl-S** (modo pro). Al hacerlo vemos los siguientes cambios:
+Esto nos está indicando que hay un fichero modificado, que NO SE HA GUARDADO. 
+
+En la derecha del README.md vemos un punto blanco: lo mismo, nos indica que este fichero está SIN GRABAR a fichero
+
+En la parte izquierda del texto que hemos introducido nos aparecen una **línea vertical en verde**. 
+
+Esto nos indica que las líneas 3 y 4 son **elementos nuevos** que **NO están** en la versión anterior del fichero README.md. 
+
+Es decir, nos indica los CAMBIOS con respecto a la versión anterior que teníamos en nuestro **repositorio local**
+
+Ahora grabamos el fichero, bien desde la opción **File/Save** o bien pulsando el atajo **Ctrl-S** (modo pro). 
+
+Al hacerlo vemos los siguientes cambios:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-change-03.png)
 
-La **línea vertical verde** sigue estando: nos indica que esas dos líneas son nuevas, y que no estaban en la versión anterior. Las hemos añadido (igual que antes). Las notificaciones anteriores han desaparecido porque ahora ya **no hay ningún archivo sin grabar**
+La **línea vertical verde** sigue estando: nos indica que esas dos líneas son nuevas, y que no estaban en la versión anterior. 
 
-Aparece una notificación nueva en la parte izquierda ("1"). Esto nos indica que hay **1 fichero modificado** con respecto a la versión anterior. El fichero **README.md** ha cambiado a color naranja: significa que este fichero está modificado. También se indica con la **letra M** en su parte derecha. El nombre de la **carpeta P0** también está en naranja: significa que contiene un fichero que se ha modificado
+Las hemos añadido (igual que antes). 
 
-Pinchamos en el icono que tiene la notificación, en la parte izquierda (SOURCE CONTROL). Aquí nos aparecen ahora s**ólo los ficheros con los cambios** con respecto a la versión anterior. No vemos el resto de fichero, sólo los modificados. En este caso sólo hay 1 modificado: README.md
+Las notificaciones anteriores han desaparecido porque ahora ya **no hay ningún archivo sin grabar**
+
+Aparece una notificación nueva en la parte izquierda ("1"). 
+
+Esto nos indica que hay **1 fichero modificado** con respecto a la versión anterior. 
+
+El fichero **README.md** ha cambiado a color naranja: significa que este fichero está modificado. 
+
+También se indica con la **letra M** en su parte derecha. 
+
+El nombre de la **carpeta P0** también está en naranja: significa que contiene un fichero que se ha modificado
+
+Pinchamos en el icono que tiene la notificación, en la parte izquierda (SOURCE CONTROL). 
+
+Aquí nos aparecen ahora **sólo los ficheros con los cambios** con respecto a la versión anterior. 
+
+No vemos el resto de fichero, sólo los modificados. 
+
+En este caso sólo hay 1 modificado: README.md
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-change-04.png)
 
 ### Guardando el cambio en el repositorio local (commit)
 
-Imaginemos que el cambio que hemos hecho es correcto, y lo queremos almacenar en el repositorio local, para que la nueva versión contenga lo que hemos añadido. Esto se hace **en dos fases**:
+Imaginemos que el cambio que hemos hecho es correcto, y lo queremos almacenar en el repositorio local, para que la nueva versión contenga lo que hemos añadido. 
+
+Esto se hace **en dos fases**:
 
 * En una **primera fase** seleccionamos el fichero modificado como candidato a ser parte de la siguiente versión. Para ello pinchamos en el **botón +** que está a su derecha:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-commit-01.png)
 
-Al hacerlo el fichero seleccionado **pasa a la parte superior**. Ahí es donde podemos ver todos los **ficheros que hemos aceptamos** para formar parte de la siguiente versión. En nuestro ejemplo sólo tenemos el fichero README.md de la carpeta P0:
+Al hacerlo el fichero seleccionado **pasa a la parte superior**. 
+
+Ahí es donde podemos ver todos los **ficheros que hemos aceptado** para formar parte de la siguiente versión. 
+
+En nuestro ejemplo sólo tenemos el fichero README.md de la carpeta P0:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-commit-02.png)
 
 * En la **segunda fase** lo añadimos al **repositorio local**: es la operación que se conoce como **commit**
 
-Escribimos un **comentario** en la parte superior indicando qué es lo nuevo que hay en esta versión. Es obligatorio escribir siempre un mensaje por cada aportación realizada (commit). Por ejemplo ponemos: "**Mi primera modificación de un fichero**"
+Escribimos un **comentario** en la parte superior indicando qué es lo nuevo que hay en esta versión. 
+
+Es obligatorio escribir siempre un mensaje por cada aportación realizada (commit). 
+
+Por ejemplo ponemos: "**Mi primera modificación de un fichero**"
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-commit-03.png)
 
-Y ahora pulsamos el botón superior de check (commit). Así es como se nos quedará la ventana: 
+Y ahora pulsamos el botón superior de check (commit). 
+
+Así es como se nos quedará la ventana: 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-commit-04.png)
 
-Nos está indicando que NO hay ficheros modificados con respecto a la última versión en el repostiorio. Es decir, que está todo actualizado. Pinchamos en el **icono superior izquierdo** (Explorer) para volver a la vista original de nuestro proyecto. Ahora no hay ningún fichero de color Naranaja
+Nos está indicando que NO hay ficheros modificados con respecto a la última versión en el repositorio. 
+
+Es decir, que está todo actualizado. 
+
+Pinchamos en el **icono superior izquierdo** (Explorer) para volver a la vista original de nuestro proyecto. 
+
+Ahora no hay ningún fichero de color Naranja
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-commit-05.png)
 
-Si nos fijamos en la parte inferior izquierda, ha aparecido un símbolo nuevo que antes no estaba. Nos está indicando que **en nuestro repositorio local hay un cambio** (un commit) nuevo con respecto a lo que hay en el **repositorio remoto**. Es decir, que **NO están sincronizamos**
+Si nos fijamos en la parte inferior izquierda, ha aparecido un símbolo nuevo que antes no estaba. 
 
-Podemos trabajar en local todo lo que queramos, añadiendo los commits necesarios. De vez en cuando, o al final de nuestra jornada de trabajo, será cuando **sincronicemos** y lo **subimos todo al repositorio remoto**. Yo normalmente por cada commit realizado en local lo subo también al directorio en remoto. Me gusta tenerlo en remoto para no perderlo (por si se me pierde el portátil o me falla el disco duro). Pero esto ya es elección de cada uno
+Nos está indicando que **en nuestro repositorio local hay un cambio** (un commit) nuevo con respecto a lo que hay en el **repositorio remoto**. 
+
+Es decir, que **NO están sincronizamos**
+
+Podemos trabajar en local todo lo que queramos, añadiendo los commits necesarios. 
+
+De vez en cuando, o al final de nuestra jornada de trabajo, será cuando **sincronicemos** y lo **subimos todo al repositorio remoto**. 
+
+Yo normalmente por cada commit realizado en local lo subo también al directorio en remoto. 
+
+Me gusta tenerlo en remoto para no perderlo (por si se me pierde el portátil o me falla el disco duro). 
+
+Pero esto ya es elección de cada uno.
 
 ### Historial de aportaciones (commits)
 
-Lo potente de trabajar con los repositorios es que poder **ver la historia completa de cada fichero** de nuestro proyecto, desde que fue creado hasta la versión actual. Como acabamos de hacer un cambio, vamos a echar un vistazo a su historia. Seleccioamos el fichero **READM.md** de la **práctica P0** y en la parte inferior desplegamos la opción que pone **TIMELINE**
+Lo potente de trabajar con los repositorios es que poder **ver la historia completa de cada fichero** de nuestro proyecto, desde que fue creado hasta la versión actual. 
+
+Como acabamos de hacer un cambio, vamos a echar un vistazo a su historia. 
+
+Seleccionamos el fichero **README.md** de la **práctica P0** y en la parte inferior desplegamos la opción que pone **TIMELINE**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-commit-06.png)
 
-Vemos los comentarios de los cambios introducidos, ordenados de más antiguo a más reciente, estando el más antiguo en la parte inferior. El fichero fue creado en el commit que tiene por comentario **initial commit** y luego fue modificado en **Mi primera modificación de un fichero**. Si pasamos el ratón por encima nos aparece más información sobre el commit en cuestión:
+Vemos los comentarios de los cambios introducidos, ordenados de más antiguo a más reciente, estando el más antiguo en la parte inferior. 
+
+El fichero fue creado en el commit que tiene por comentario **initial commit** y luego fue modificado en **Mi primera modificación de un fichero**. 
+
+Si pasamos el ratón por encima nos aparece más información sobre el commit en cuestión:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-commit-07.png)
 
@@ -484,7 +556,9 @@ No había ninguna línea (por eso está en rojo la línea 1: no existía) y se h
 
 ### Un segundo commit
 
-Para seguir practicando, vamos a hace un segundo cambio, en el mismo fichero: READM.md de la práctica P0. Lo editamos y añadimos otra línea más líneas de texto:
+Para seguir practicando, vamos a hacer un segundo cambio, en el mismo fichero: README.md de la práctica P0. 
+
+Lo editamos y añadimos otra línea más líneas de texto:
 
 ```
 ***********************
@@ -492,37 +566,61 @@ Para seguir practicando, vamos a hace un segundo cambio, en el mismo fichero: RE
 *************************
 ```
 
-Lo guardamos y hacemos el commit. En esta **animación** se muestra el proceso completo:
+Lo guardamos y hacemos el commit. 
+
+En esta **animación** se muestra el proceso completo:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-commit-10.gif)
 
-Tras los cambios esto es lo que veremos en la ventana. En la parte inferior, en el historial, vemos que aparece el comentario de este último commit:
+Tras los cambios esto es lo que veremos en la ventana. 
+
+En la parte inferior, en el historial, vemos que aparece el comentario de este último commit:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-commit-11.png)
 
 ### Sincronizando los repositorios la primera vez
 
-En la parte inferior izquierda de la ventana de VSCode vemos que hay 2 commits que están en el repositorio LOCAL pendientes de subirse al repositorio REMOTOR. Es decir, que ambos repositorios no están sincronizados
+En la parte inferior izquierda de la ventana de VSCode vemos que hay 2 commits que están en el repositorio LOCAL pendientes de subirse al repositorio REMOTO. 
+
+Es decir, que ambos repositorios no están sincronizados.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-01.png)
 
-La operación de llevar los cambios del repositorio LOCAL al REMOTO se denomina **push**. **La primera vez que realizamos esta sincronización** el proceso es diferente, ya que la aplicación VSCode **NO TIENE AUTORIZACIÓN** para acceder a tu cuenta de Github. Esta primera vez el proceso es más lento, pero las demás veces será muy rápido:
+La operación de llevar los cambios del repositorio LOCAL al REMOTO se denomina **push**. 
 
-Para indicar que queremos **sincronizarnos** pulsamos con el ratón en **botón de sincronización**, indicado en el dibujo anterior. Antes de pulsar, si simplemente dejamos el ratón encima, nos aparecerá más información:
+**La primera vez que realizamos esta sincronización** el proceso es diferente, ya que la aplicación VSCode **NO TIENE AUTORIZACIÓN** para acceder a tu cuenta de Github. 
+
+Esta primera vez el proceso es más lento, pero las demás veces será muy rápido:
+
+Para indicar que queremos **sincronizarnos** pulsamos con el ratón en **botón de sincronización**, indicado en el dibujo anterior. 
+
+Antes de pulsar, si simplemente dejamos el ratón encima, nos aparecerá más información:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-02.png)
 
-Nos indica que hay dos commits pendientes de subir (push). Antes de subirlos vamos a comprobar **a qué cuentas estamos conectados**. Como es la primera vez, no nos saldrá **ninguna**. Pinchamos en el **icono** que está encima del del ajuste, en la parte inferior izquierda:
+Nos indica que hay dos commits pendientes de subir (push). 
+
+Antes de subirlos vamos a comprobar **a qué cuentas estamos conectados**. 
+
+Como es la primera vez, no nos saldrá **ninguna**. 
+
+Pinchamos en el **icono** que está encima del del ajuste, en la parte inferior izquierda:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-03.png)
 
-Y efectivamente nos indica que no estamos conectado (You are not sign in into any accounts). Esta será la opción que comprobaremos para ver si la conexión está activada o no
+Y efectivamente nos indica que no estamos conectado (You are not sign in into any accounts). 
 
-Ahora pinchamos en el **icono de sync**. Nos sale una advertencia diciendo que VSCode se quiere conectar a github
+Esta será la opción que comprobaremos para ver si la conexión está activada o no.
+
+Ahora pinchamos en el **icono de sync**. 
+
+Nos sale una advertencia diciendo que VSCode se quiere conectar a github.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-04.png)
 
-Pulsamos en "Allow" para que se conecte. En el navegador (Firefox) nos aparecerá el siguiente mensaje para indicarnos que VSCode quiere acceder a Github:
+Pulsamos en "Allow" para que se conecte. 
+
+En el navegador (Firefox) nos aparecerá el siguiente mensaje para indicarnos que VSCode quiere acceder a Github:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-05.png)
 
@@ -530,19 +628,29 @@ Si todo va bien, nos aparecerá el mensaje de que el acceso se ha realizado con 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-05-bis.png)
 
-Y además, el navegador desplegará una ventana como esta. Seleccioamos Visual estudio code y luego pinchamos en Open Link:
+Y además, el navegador desplegará una ventana como esta. 
+
+SeleccioNamos Visual Studio code y luego pinchamos en Open Link:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-06.png)
 
-Para finalizar la autenticación, desde VSCode nos aparece una nueva ventana. Pinchamos en la opción de Open
+Para finalizar la autenticación, desde VSCode nos aparece una nueva ventana. 
+
+Pinchamos en la opción de Open.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-07.png)
 
-¡Y ya está configurado! A partir de ahora ya no nos pedirá que nos autentiquemos. La ventana de VSCode tendrá esta pinta:
+¡Y ya está configurado! 
+
+A partir de ahora ya no nos pedirá que nos identifiquemos. 
+
+La ventana de VSCode tendrá esta pinta:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-08.png)
 
-En la parte inferior el botón de sincronizar estará sin ningún número a su lado, indicando que no ambos repositorios, el local y el remoto, están sincronizados. Y por tanto nuestros cambios los hemos subido al repositorio
+En la parte inferior el botón de sincronizar estará sin ningún número a su lado, indicando que no ambos repositorios, el local y el remoto, están sincronizados. 
+
+Y por tanto nuestros cambios los hemos subido al repositorio
 
 Si pinchamos en el **icono de acceso a la cuenta** vemos que ahora ya sí que aparece que estamos conectados:
 
@@ -554,7 +662,11 @@ Para comprobar que efectivamente los cambios se han subido a nuestro repositorio
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-10.png)
 
-Aparece el **comentario** del último commit. En la otra parte señala vemos que dice **3 commits**: Son los 3 commits que hay en total en el repositorio. Si pinchamos ahí veremos los comentarios de todos ellos:
+Aparece el **comentario** del último commit. 
+
+En la otra parte señala vemos que dice **3 commits**: Son los 3 commits que hay en total en el repositorio. 
+
+Si pinchamos ahí veremos los comentarios de todos ellos:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-11.png)
 
@@ -562,21 +674,31 @@ Y por supuesto en el Directorio **P0** veremos nuestro fichero **README.md**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-12.png)
 
-¡Ya sabemos cómo subir nuestras contribuciones al repositorio de github!!
+Ya sabemos cómo subir nuestras contribuciones al repositorio de github.
 
 ### Sincronizando los repositorios
 
-Una vez que ya estamos autenticados, VSCode recordará nuestras credenciales y el proceso es más rápido. Para comprender el proceso completo, haremos un **tercer cambio**, añadiendo más texto al fichero README.md. Luego haremos el **commit** y finalmente el **push**. Se muestra en esta **animación**:
+Una vez que ya estamos identificados, VSCode recordará nuestras credenciales y el proceso es más rápido. 
+
+Para comprender el proceso completo, haremos un **tercer cambio**, añadiendo más texto al fichero README.md. 
+
+Luego haremos el **commit** y finalmente el **push**. Se muestra en esta **animación**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-14.gif)
 
-El proceso es muy rápido. La grabación del fichero se ha hecho con el atajo **Ctrl-S**. Así es como ha quedado nuestro proyecto:
+El proceso es muy rápido. 
+
+La grabación del fichero se ha hecho con el atajo **Ctrl-S**. 
+
+Así es como ha quedado nuestro proyecto:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-15.png)
 
 ### Descartando cambios
 
-Cada vez que **modificamos** alguno de los ficheros del proyecto nos cambiará a color naranja y tendrá la letra M en su derecha. Estos cambios podemos aceptarlos como ya sabemos y haciendo luego el **commit**, o bien los podemos **rechazar**, volviendo a la versión anterior
+Cada vez que **modificamos** alguno de los ficheros del proyecto nos cambiará a color naranja y tendrá la letra M en su derecha. 
+
+Estos cambios podemos aceptarlos como ya sabemos y haciendo luego el **commit**, o bien los podemos **rechazar**, volviendo a la versión anterior
 
 Añadimos otro cambio al fichero README.md  y lo guardamos
 
@@ -586,23 +708,37 @@ Entramos en el **Source Control** y localizamos la opción de **rechazar** el ca
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-04-discard-02.png)
 
-Hacemos click. Nos aparece un mensaje de confirmación
+Hacemos click. 
+
+Nos aparece un mensaje de confirmación
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-04-discard-03.png)
 
-Pulsamos en **Discard changes**. Y volvemos al estado anterior. Ahora nos diche que NO hay cambios. Es decir, que estamos en la última versión
+Pulsamos en **Discard changes**. 
+
+Y volvemos al estado anterior. 
+
+Ahora nos dice que NO hay cambios. 
+
+Es decir, que estamos en la última versión
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-04-discard-04.png)
 
 ### Añadiendo ficheros al proyecto
 
-El **proyecto** que estamos haciendo se llama **2021-2022-CSAAI-Practicas**, que es el nombre que tiene el **repositorio en github**. Un proyecto es **una carpeta** almacenada en nuestro disco duro que tiene en su interior **ficheros** y **otras carpetas**
+El **proyecto** que estamos haciendo se llama **2023-2024-CSAAI-Practicas**, que es el nombre que tiene el **repositorio en github**. 
 
-Para **añadir ficheros** a nuestro proyecto primero hay que **crearlos** desde el propio VSCode o bien **copiarlos** desde otra carpeta de nuestro ordenador. Después hay que realizar un **commit**
+Un proyecto es **una carpeta** almacenada en nuestro disco duro que tiene en su interior **ficheros** y **otras carpetas**
+
+Para **añadir ficheros** a nuestro proyecto primero hay que **crearlos** desde el propio VSCode o bien **copiarlos** desde otra carpeta de nuestro ordenador. 
+
+Después hay que realizar un **commit**
 
 #### Copiando archivos a nuestra carpeta de proyecto
 
-**Accedemos** a nuestra **carpeta del proyecto en el sistema** muy fácilmente seleccionando un archivo o carpeta en VSCode y dando a la opción **Open Containing Folder** que aparece al darle al botón derecho del ratón. Por ejemplo, nos ponemos encima de la carpeta P0 y le damos al botón derecho del ratón:
+**Accedemos** a nuestra **carpeta del proyecto en el sistema** muy fácilmente seleccionando un archivo o carpeta en VSCode y dando a la opción **Open Containing Folder** que aparece al darle al botón derecho del ratón. 
+
+Por ejemplo, nos ponemos encima de la carpeta P0 y le damos al botón derecho del ratón:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-01.png)
 
@@ -610,11 +746,13 @@ Al pinchar en **Open Containing Folder** se nos abre el navegador de archivos de
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-02.png)
 
-Ahora podemos navegar entre las carpetas con normalidad. Nos metemos dentro de **P0**:
+Ahora podemos navegar entre las carpetas con normalidad. 
+
+Nos metemos dentro de **P0**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-03.png)
 
-y copiamos ahí el fichero [logo-urjc.png](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Logo-urjc.png) que hemos descargado previamente y que se encuentra en la carpeta de **descargas**:
+y copiamos ahí el fichero [logo-urjc.png](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/Logo-urjc.png) que hemos descargado previamente y que se encuentra en la carpeta de **descargas**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-04.gif)
 
@@ -622,20 +760,33 @@ Nos vamos al VSCode y ahí podemos ver el **nuevo fichero**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-05.png)
 
-Aparece en **color verde**. Significa que es un **fichero nuevo**, que está en la carpeta del proyecto pero que **NO está guardado en el repositorio**. En su parte derecha vemos que tiene la **letra U** (Untracked). Significa que no se le está haciendo un seguimiento a este fichero, porque no es está en repositorio. Es decir, que no hay control de versiones
+Aparece en **color verde**. 
 
-Es un **archivo de imagen**. VSCode nos permite verlo. Si pinchamos en el fichero se **visualiza la imagen** en la parte de la derecha:
+Significa que es un **fichero nuevo**, que está en la carpeta del proyecto pero que **NO está guardado en el repositorio**. 
+
+En su parte derecha vemos que tiene la **letra U** (Untracked). 
+
+Significa que no se le está haciendo un seguimiento a este fichero, porque no es está en repositorio. 
+
+Es decir, que no hay control de versiones
+
+Es un **archivo de imagen**. 
+
+VSCode nos permite verlo. 
+
+Si pinchamos en el fichero se **visualiza la imagen** en la parte de la derecha:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-06.png)
 
 #### Añadiendo el fichero al repositorio (commit)
 
-Para incluir este fichero en el respositorio hay que seguir el mismo flujo de trabajo que anteriormente: nos vamos a CONTROL SOURCE y pinchamos en el botón de + para aceptar este fichero como una **contribución**:
-
+Para incluir este fichero en el repositorio hay que seguir el mismo flujo de trabajo que anteriormente: nos vamos a CONTROL SOURCE y pinchamos en el botón de + para aceptar este fichero como una **contribución**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-07.png)
 
-Al hacerlo pasa a la parte superior, para indicar que se va a añadir en el próximo commit. En su derecha aparece una **A**. Esto nos indica que es un fichero que se va a **AÑADIR al repositorio**: antes no estaba
+Al hacerlo pasa a la parte superior, para indicar que se va a añadir en el próximo commit. 
+
+En su derecha aparece una **A**. Esto nos indica que es un fichero que se va a **AÑADIR al repositorio**: antes no estaba.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-08.png)
 
@@ -643,7 +794,9 @@ Ahora hacemos el **commit** como ya sabemos: Escribimos un comentario y pulsamos
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-09.png)
 
-Y **sincronizamos** con el repositorio remoto. Una vez terminado, así es como nos queda VSCode:
+Y **sincronizamos** con el repositorio remoto. 
+
+Una vez terminado, así es como nos queda VSCode:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-10.png)
 
@@ -653,31 +806,49 @@ Desde el navegador vemos que el fichero ya está subido al **repositorio remoto*
 
 #### Añadiendo un fichero de texto desde VSCode
 
-VSCode es un **editor de texto**, por lo que podemos crear ficheros fácilmente. Nos vamos al menú **File/New** y nos aparece una pestaña en la derecha, con el título de **Untitled-1**, donde podemos escribir. Introducimos un **texto** cualquiera
+VSCode es un **editor de texto**, por lo que podemos crear ficheros fácilmente. 
+
+Nos vamos al menú **File/New** y nos aparece una pestaña en la derecha, con el título de **Untitled-1**, donde podemos escribir. Introducimos un **texto** cualquiera
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-12.png)
 
-Lo guardamos en el fichero **prueba.txt**, desde el **menú File/Save** o pulsando el atajo **Ctrl-S**. Nos pedirá que introduzcamos el nombre del fichero: **prueba.txt**
+Lo guardamos en el fichero **prueba.txt**, desde el **menú File/Save** o pulsando el atajo **Ctrl-S**. 
+
+Nos pedirá que introducir el nombre del fichero: **prueba.txt**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-13.png)
 
-Pinchamos en **Save**. Nos aparece el nuevo fichero **prueba.txt** en verde, dentro de la carpeta P0:
+Pinchamos en **Save**. 
+
+Nos aparece el nuevo fichero **prueba.txt** en verde, dentro de la carpeta P0:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-14.png)
 
-Ahora lo incluimos en el **repositorio** siguiendo exactamente el mismo flujo de trabajo que antes: Hacemos el **commit** y luego el **push** (sincronización). Una vez hecho, el fichero pasará a tener color blanco y a estar disponible en el **repositorio remoto**:
+Ahora lo incluimos en el **repositorio** siguiendo exactamente el mismo flujo de trabajo que antes: Hacemos el **commit** y luego el **push** (sincronización). 
+
+Una vez hecho, el fichero pasará a tener color blanco y a estar disponible en el **repositorio remoto**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-05-add-15.png)
 
 ### Eliminando ficheros del repositorio
 
-La **eliminación** de ficheros del repositorio se trata exactametne igual que cuando se añaden o se modifican. **Una eliminación es un cambio**: un fichero que en la versión anterior estaba y que en la nueva NO. Como cualquier cambio, tendremos que aceptarlo, hacer el **commit** y luego el **push**
+La **eliminación** de ficheros del repositorio se trata exactamente igual que cuando se añaden o se modifican. 
 
-Para practicar añadimos el fichero **tmp.txt** al repositorio, que tiene un texto cualquiera. Hacemos **commit** y **push**. Partimos de este estado:
+**Una eliminación es un cambio**: un fichero que en la versión anterior estaba y que en la nueva NO. 
+
+Como cualquier cambio, tendremos que aceptarlo, hacer el **commit** y luego el **push**
+
+Para practicar añadimos el fichero **tmp.txt** al repositorio, que tiene un texto cualquiera. 
+
+Hacemos **commit** y **push**. 
+
+Partimos de este estado:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
-El fichero **tmp.txt** lo borramos. Lo podemos hacer desde el **navegador de ficheros** del sistema, o desde el **propio VScode**. 
+El fichero **tmp.txt** lo borramos. 
+
+Lo podemos hacer desde el **navegador de ficheros** del sistema, o desde el **propio VScode**. 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
@@ -685,19 +856,29 @@ Si lo hemos hecho desde VSCode nos pide **confirmación** de que queremos **borr
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
-Pinchamos en **Move to Trash**. El fichero desaparece del proyecto, pero nos aparece una **notificación** en el icono de **SOURCE CONTROL**:
+Pinchamos en **Move to Trash**. 
+
+El fichero desaparece del proyecto, pero nos aparece una **notificación** en el icono de **SOURCE CONTROL**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
-Nos vamos a la zona de SOURCE CONTROL y nos aparece que hay un cambio: el fichero temp.txt está **tachado** y aparede una **D roja** a su derecha. Quiere decir que **este cambio implica el borrado de este fichero del repositorio**
+Nos vamos a la zona de SOURCE CONTROL y nos aparece que hay un cambio: el fichero temp.txt está **tachado** y aparece una **D roja** a su derecha. 
+
+Quiere decir que **este cambio implica el borrado de este fichero del repositorio**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
-Como cualquier otro cambio, lo **aceptamos** dándole al +, por lo que pasa a la parte superior. Ahí introducimos un **comentario** y pulsamos en commit (o Ctrl+Enter)
+Como cualquier otro cambio, lo **aceptamos** dándole al +, por lo que pasa a la parte superior. 
+
+Ahí introducimos un **comentario** y pulsamos en commit (o Ctrl+Enter)
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
-Tras el commit hacemos un push, para **sincronizar los repositorios**. Nuestro fichero **ha desaparecido**, tanto del repositorio local como del remoto. En el **repositorio remoto** vemos el comentario del último commit:
+Tras el commit hacemos un push, para **sincronizar los repositorios**. 
+
+Nuestro fichero **ha desaparecido**, tanto del repositorio local como del remoto. 
+
+En el **repositorio remoto** vemos el comentario del último commit:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
@@ -726,7 +907,7 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
 
 * a) Elimina el fichero prueba4.txt del repositorio, que añadiste en el ejercicio 1
 * b) **Mover un fichero** de una carpeta a otra implica dos operaciones: una de **eliminación** y otra de **añadir un fichero nuevo**. Mueve los ficheros **prueba1.txt**, **prueba2.txt** y **prueba3.txt** a la **carpeta Prueba **que deberás crear dentro de P0
-  * Consejo: Crea primero el directorio Prueba (Los directorios sueltos, sin ficheros dentro, no son elementos que se puedan subir al repositorio). Mueve los ficheos al nuevo directorio, desde el navegador de archivos. Acepta los cambios en VSCode, haz el commit y luego el push
+  * Consejo: Crea primero el directorio Prueba (Los directorios sueltos, sin ficheros dentro, no son elementos que se puedan subir al repositorio). Mueve los ficheros al nuevo directorio, desde el navegador de archivos. Acepta los cambios en VSCode, haz el commit y luego el push
 
 ### Ejercicio 4
 

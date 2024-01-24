@@ -324,7 +324,7 @@ También se podría hacer desde el Atom o bien desde la consola (línea de coman
 
 ### Clonando el repositorio
 
-El repositorio **2020-2021-CSAAI** está alojado en github, que se encuentra en algún lugar de internet, en una **máquina remota**. 
+El repositorio **2023-2024-CSAAI-Practicas** está alojado en github, que se encuentra en algún lugar de internet, en una **máquina remota**. 
 
 Para poder trabajar necesitamos tenerlo en nuestra máquina local. 
 
@@ -338,47 +338,71 @@ Para clonar el repositorio **necesitamos obtener su URL**.
 
 Desde el **navegador**, Nos vamos a la **página principal del repositorio**, que en mi caso sería esta:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-clone-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-practicas-csaai-clone-repo-01.png)
 
-(**NOTA**. Asegúrate que es TU REPOSITORIO!!  ¡¡NO CLONES EL MIO!! No hay nada que te impida clonarte mi repo, o el de otro estudiante, pero como NO es tu repositorio, NO tendrás permisos para subir ficheros)
+(**NOTA**. Asegúrate que es TU REPOSITORIO!!  
 
-y pinchamos en el botón verde que pone **CODE**:
+¡¡NO CLONES EL MIO!! 
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-clone-02.png)
+No hay nada que te impida clonarte mi repo, o el de otro estudiante, pero como NO es tu repositorio, NO tendrás permisos para subir ficheros.
+
+Pinchamos en el botón verde que pone **Code**:
 
 La **URL** de nuestro repo se queda **copiada**.
 
 Ahora nos vamos al **VSCode** y pinchamos en el botón de la barra lateral izquierda que dice **Source Control**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-07-github-clone-3.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-practicas-csaai-clone-repo-02.png)
 
-Y se nos desplegará una ventana lateral. Como queremos obtener el proyecto desde github, pinchamos en el botón AZUL que pone "Clone Repositoriy"
+Y se nos desplegará una ventana lateral. 
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-08-github-clone-4.png)
+Como queremos obtener el proyecto desde github, pinchamos en el botón AZUL que pone "Clone Repository"
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-practicas-csaai-clone-repo-03.png)
 
 Se nos abre una entrada en la parte superior para que insertemos la URL de nuestro repositorio, la que habíamos copiado antes
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-09-github-clone-5.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-practicas-csaai-clone-repo-04.png)
 
-La pegamos pulsando el **botón derecho + Paste**, o bien con el atajo **Ctrl-V**. Para el caso de mi URL, lo que aparecerá será esto (pero a tí te aparecerá otra URL, con el nombre de tu usuario de github)
+La pegamos pulsando el **botón derecho + Paste**, o bien con el atajo **Ctrl-V**. 
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-clone-05.png)
+Para el caso de mi URL, lo que aparecerá será esto (pero a tí te aparecerá otra URL, con el nombre de tu usuario de github)
 
-Y pulsamos ENTER. Se nos abrirá otra ventana para indicar la carpeta donde queremos que se clone el repositorio. Utiliza la carpeta con el nombre que quieras, donde suelas dejar las prácticas de tus asignaturas. En este ejemplo yo he elegido la carpeta Prácticas que está en mi Home (En mi caso es una carpeta vacía, pero podría tener cosas dentro. NO hay problema)
+Y pulsamos ENTER. 
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-11-github-clone-6.png)
+Se nos abrirá otra ventana para indicar la carpeta donde queremos que se clone el repositorio. 
+
+Utiliza la carpeta con el nombre que quieras, donde suelas dejar las prácticas de tus asignaturas. 
+
+En este ejemplo yo he elegido la carpeta Prácticas que está en mi Home (En mi caso es una carpeta vacía, pero podría tener cosas dentro. NO hay problema.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-practicas-csaai-clone-repo-05.png)
 
 Pulsa en la opción que dice "**Select Repository Location**"
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-12-github-clone-7.png)
+Se **baja el contenido del repositorio** y se guarda en la carpeta que le has indicado. 
 
-Se **baja el contenido del repositorio** y se guarda en la carpeta que le has indicado. En la parte inferior te indica si quieres **abrir este proyecto** para empezar a trabajar. No hace falta abrirlo, se podría hacer después, pero en nuestro caso sí queremos trabajar. Así que pinchamos en **OPEN**
+En la parte inferior te indica si quieres **abrir este proyecto** para empezar a trabajar. 
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-clone-08.png)
+No hace falta abrirlo, se podría hacer después, pero en nuestro caso sí queremos trabajar. 
 
-¡Ya tenemos el proyecto bajado de github, abierto, y listo para trabajar! En la parte de la izquierda vemos las carpetas. En la parte de la derecha sigue la ventana de bienvenida (Welcome). La cerramos. Así es como debería quedar ahora **tu ventana de VSCode**:
+Así que pinchamos en **OPEN**
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-clone-09.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-practicas-csaai-clone-repo-06.png)
+
+¡Ya tenemos el proyecto bajado de github, abierto, y listo para trabajar! 
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-practicas-csaai-clone-repo-07.png)
+
+En la parte de la izquierda vemos las carpetas. 
+
+En la parte de la derecha sigue la ventana de bienvenida (Welcome). 
+
+La cerramos. 
+
+Así es como debería quedar ahora **tu ventana de VSCode**:
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-practicas-csaai-clone-repo-08.png)
 
 ### Haciendo una modificación
 

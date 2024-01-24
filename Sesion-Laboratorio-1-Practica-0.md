@@ -61,16 +61,24 @@ Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozi
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/herramientas-01.png)
 
-### Instalando Git
+### Instalando Git en tu Ordenador (En el laboratorio no es necesario)
 
-Para manejar los **repositorios** tenemos que tener **instalada** la herramienta [Git](https://es.wikipedia.org/wiki/Git). Comprueba primero si ya la tienes instalada (seguramente ya la hayas usado en otras prácticas). Abre un **terminal de comandos** (en Linux, Mac o Windows) y escribe ```git --version```:
+Para manejar los **repositorios** tenemos que tener **instalada** la herramienta [Git](https://es.wikipedia.org/wiki/Git). 
+
+Comprueba primero si ya la tienes instalada (seguramente ya la hayas usado en otras prácticas). 
+
+Abre un **terminal de comandos** (en Linux, Mac o Windows) y escribe ```git --version```:
 
 ```
 $ git --version
-git version 2.25.1
+git version 2.34.1
 ```
 
-Si ya lo tienes instalado, al ejecutar este comando te aparecerá la **versión** (cualquier versión nos servirá. Esta es la que tengo yo instalada en mi equipo). Si no lo tienes instalado te aparecerá un **mensaje de error** diciendo algo así como que **El comando git es incorrecto o no se ah encontrado** 
+Si ya lo tienes instalado, al ejecutar este comando te aparecerá la **versión** (cualquier versión nos servirá. 
+
+Esta es la que tengo yo instalada en mi equipo). 
+
+Si no lo tienes instalado te aparecerá un **mensaje de error** diciendo algo así como que **El comando git es incorrecto o no se ha encontrado** 
 
 Para **instalarlo** descarga el instalador desde este enlace: [Instalación de GIT](https://git-scm.com/download) para tu plataforma (Linux, Mac, Linux)
 
@@ -80,18 +88,20 @@ Si estás usando **Ubuntu** o **Debian**, lo puedes **instalar muy fácilmente**
 sudo apt install git
 ```
 
-Una vez instalado en tu ordenador, realiza la prueba incial: Ejecuta otra vez el comando ```git --version``` para asegurarnos que está funcionando
+Una vez instalado en tu ordenador, realiza la prueba inicial: Ejecuta otra vez el comando ```git --version``` para asegurarnos que está funcionando
 
-### Configurando git
+### Configurando git en tu ordenador (En el laboratorio no es necesario)
 
-Indicaremos a git el **nombre de tu usuario** en github y la **dirección de correo** que tienes como principal en github. Puedes comprobar si ya lo tienes configura abiendo un terminal y ejecutando el comando: ```git config --global -l```
+Indicaremos a git el **nombre de tu usuario** en github y la **dirección de correo** que tienes como principal en github. 
+
+Puedes comprobar si ya lo tienes configura abriendo un terminal y ejecutando el comando: ```git config --global -l```
 
 En mi caso, como ya lo tengo configura, obtengo lo siguiente:
 
 ```
 $ git config --global -l
-user.email=obijuan.cube@gmail.com
-user.name=Obijuan
+user.name=jesuspa
+user.email=jesus.parrado@urjc.es
 ```
 
 Si NO lo tienes configurado deberás **ejecutar estos comandos**, sustituyendo las cadenas **TU_USER** y **TU_MAIL** por tu usuario y tu correo respectivamente
@@ -103,11 +113,15 @@ $ git config --global user.email TU_MAIL
 
 Tras la configuración **vuelve a ejecutar** ```git config --global -l``` para confirmar que ahora ya sí que está todo OK
 
-### Instalando VSCode
+### Instalando VSCode en tu ordenador (En el laboratorio no es necesario)
 
-El **entorno de desarrollo** que vamos a usar en las prácticas es [VSCode](https://code.visualstudio.com/). Para hacer las prácticas valdría cualquiera, pero uno de los objetivos de las prácticas será que aprendáis a usar este entorno
+El **entorno de desarrollo** que vamos a usar en las prácticas es [VSCode](https://code.visualstudio.com/). 
 
-Se trata de un entorno que es **software libre** y **Multiplataforma**. Esto os permitirá usarlo con cualquier sistema operativo (Linux, Max, Windows) y para cualquier proyecto en cualquier empresa, ya que no necesitaréis ni pedir permiso ni adquirir licencias para usarlo.
+Para hacer las prácticas valdría cualquiera, pero uno de los objetivos de las prácticas será que aprendáis a usar este entorno.
+
+Se trata de un entorno que es **software libre** y **Multiplataforma**. 
+
+Esto os permitirá usarlo con cualquier sistema operativo (Linux, Max, Windows) y para cualquier proyecto en cualquier empresa, ya que no necesitaréis ni pedir permiso ni adquirir licencias para usarlo.
 
 Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por eso es importante que lo conozcáis y lo sepáis manejar
 
@@ -118,11 +132,15 @@ Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por
 * **Descárgate** el Ejecutable para tu plataforma
 * **Instala** el entorno
 
-Si usas **Ubuntu**, lo puedes instalar muy fácilmente desde el menú de **Ubuntu Software** (tienda de aplicaciones). Busca vscode e instálalo
+Si usas **Ubuntu**, lo puedes instalar muy fácilmente desde el menú de **Ubuntu Software** (tienda de aplicaciones). 
+
+Busca VSCode e instálalo
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-02-ubuntu.png)
 
-* **Arranca VScode**. Te aparecerá una pantalla similar a esta:
+* **Arranca VScode** 
+
+Te aparecerá una pantalla similar a esta:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-03-start.png)
 
@@ -130,7 +148,9 @@ Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sis
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-04-about.png)
 
-La versión que se nos ha instalado es la **1.53**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
+La versión que se nos ha instalado es la **1.53**. 
+
+Utilizaremos **esa o una superior** (hay actualizaciones con mucha frecuencia)
 
 ## Introducción a Github
 

@@ -209,37 +209,58 @@ También tenemos un enlace ([https://github.com/jesusgpa/2023-2024-CSAAI/wiki](h
 
 ### Descargando un repo completo
 
-Además de bajarte ficheros individuales, puedes **descargarlos todos de golpe**. Vamos a hacer una prueba con este repositorio: [RISC-V-FPGA](https://github.com/Obijuan/RISC-V-FPGA) (No usamos el de 3D-parts porque es muy grande y nos llevaría más tiempo)
+Además de bajarte ficheros individuales, puedes **descargarlos todos de golpe**. 
 
-Desde la **página principal del repositorio** pinchamos en el botón verde que pone **Clone or Donwload**
+Vamos a hacer una prueba con el repositorio que hemos visto antes [Network-Simulator](https://github.com/jesusgpa/Network-Simulator)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-15.png)
+Desde la **página principal del repositorio** pinchamos en el botón verde que pone **<> Code**
 
-En la ventana que se despliga, pinchamos en la parte inferior donde pone **DONWLOAD ZIP**
+En la ventana que se despliega, pinchamos en la parte inferior donde pone **Download ZIP**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-16.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-repo-download-01.png)
 
-El navegador nos mostrará la ventana con el **fichero a descargar**. Pinchamos en OK
+El navegador nos mostrará una ventana con la ubicación del fichero que nos hemos descargado.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-17.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-repo-download-folder-01.png)
 
-El proceso lo vemos en esta **animación**: 
+Si hacemos clic sobre la carpeta nos lleva a la ubicación en el sistema de archivos, y veremos el fichero zip que se ha descargado.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-18.gif)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-repo-download-folder-zip-01.png)
 
-En la **carpeta de descargas** tendremos el fichero **RISC-V-FPGA.zip** con todos los ficheros y directorios de ese repositorio. Pero **¡OJO!**. ¡Sólo están los ficheros! Lo que nos hemos bajado **NO es el repositorio**, sino su contenido. Toda la información sobre las versiones y cambios no la tenemos
+Ahora lo podemos descomprimir.
 
-Este fichero lo **descomprimimos** normalmente y ya tenemos acceso a todos los ficheros y carpetas
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-repo-download-unzip-01.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-19.gif)
+Y nos aparecerá la carpeta descomprimida con el contenido.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-repo-download-unziped-01.png)
+
+Si abrimos la carpeta, podremos ver los diferentes ficheros que forman parte del repositorio.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/github-repo-download-folder-content-01.png)
+
+
+Ahora en la **carpeta de descargas** tendremos todos los ficheros y directorios de ese repositorio. 
+
+Pero **¡OJO!**. ¡Sólo están los ficheros! 
+
+Lo que nos hemos bajado **NO es el repositorio**, sino su contenido. 
+
+Toda la información sobre las versiones y cambios no la tenemos.
 
 ## ¡Empezamos con Github!
 
-En esta asignatura las prácticas las iréis haciendo en un **repositorio de Github**. En el repositorio de cada uno **quedará constancia** del trabajo realizado y cómo las prácticas se han ido haciendo. Esto me permitirá **auditar** vuestro trabajo y **haceros un seguimiento**
+En esta asignatura las prácticas las iréis haciendo en un **repositorio de Github**. 
+
+En el repositorio de cada uno **quedará constancia** del trabajo realizado y cómo las prácticas se han ido haciendo. 
+
+Esto me permitirá **auditar** vuestro trabajo y **haceros un seguimiento**
 
 ### Paso 1: Crea tu cuenta de Github
 
-Empieza creándote una cuenta en [Github](https://github.com/). Puedes utilizar el **nick** que quieras, y asóciala a la **dirección de correo** que usaste para la **configuración de git**
+Empieza creándote una cuenta en [Github](https://github.com/). 
+
+Puedes utilizar el **nick** que quieras, y asóciala a la **dirección de correo** que usaste para la **configuración de git**
 
 Una vez creada busca tu **página principal de github**, que tendrá una pinta como esta:
 
@@ -249,11 +270,17 @@ Esta es la página de **Alejandro Fernández Pérez*: [https://github.com/a-fern
 
 ### Paso 2: Envíame tu página principal de Github
 
-Deberás enviarme la dirección de tu página principal de Github. En el caso de Alejandro, esta dirección es: https://github.com/a-fernandezp-2016
+Deberás enviarme la dirección de tu página principal de Github. 
 
-He abierto una tarea en Aula virtual para que hagáis el envío. Ve a la parte de Evaluación y ahí pincha en la tarea **Usuario Github**
+En el caso de Alejandro, esta dirección es: https://github.com/a-fernandezp-2016
 
-Este envío es **importante** para que quede **vinculado** tu usuario de **Aula virtual** con el de **Github**. Tu usuario de Github lo usaré para evaluar tus prácticas
+He abierto una tarea en Aula virtual para que hagáis el envío. 
+
+Ve a la parte de Evaluación y ahí pincha en la tarea **Usuario Github**
+
+Este envío es **importante** para que quede **vinculado** tu usuario de **Aula virtual** con el de **Github**. 
+
+Tu usuario de Github lo usaré para evaluar tus prácticas.
 
 ### Paso 3: Creando el repositorio de trabajo
 

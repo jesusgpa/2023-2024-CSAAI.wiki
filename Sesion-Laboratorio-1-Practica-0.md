@@ -53,7 +53,7 @@
 
 En el Laboratorio de la asignatura **Construcción de Servicios y Aplicaciones Audiovisuales en Internet** aprenderemos a usar las **tecnologías web** del lado del **cliente**: HTML, CSS y Javascript 
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/master/L01/tecnologias-web-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/tecnologias-web-01.png)
 
 ## Herramientas
 

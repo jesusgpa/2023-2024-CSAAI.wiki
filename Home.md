@@ -1,6 +1,6 @@
-<!--
-![CSAAI 2021 2022](https://github.com/jesusgpa/2021-2022-CSAAI/blob/ac03a3a1c7e231e88ab600e4b391c45892c7297b/Portada/Portada%202021-2022.png)
--->
+
+![CSAAI 2023 2024](https://github.com/jesusgpa/2021-2022-CSAAI/blob/ac03a3a1c7e231e88ab600e4b391c45892c7297b/Portada/Portada%202021-2022.png)
+
 # Información
 * Grado: [Ingeniería en Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
 * Curso: 3

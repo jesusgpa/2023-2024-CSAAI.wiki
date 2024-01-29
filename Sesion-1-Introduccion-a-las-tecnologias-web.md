@@ -211,21 +211,21 @@ Opcional, se utiliza para especificar una sección específica dentro del recurs
 
 Cuando un usuario introduce una URL en un navegador web y presiona "Enter", el navegador realiza una serie de pasos para acceder al recurso:
 
-1. **Resolución de DNS:** 
+1. **Resolución de DNS** 
 
 Si la URL contiene un nombre de dominio, el navegador utiliza el sistema de nombres de dominio (DNS) para traducir el nombre de dominio a una dirección IP.
 
-2. **Establecimiento de Conexión:** 
+2. **Establecimiento de Conexión** 
 
 Utilizando el protocolo especificado en el esquema (HTTP, HTTPS, etc.), el navegador establece una conexión con el servidor.
 
-3. **Solicitud y Respuesta HTTP:** 
+3. **Solicitud y Respuesta HTTP** 
 
 El navegador envía una solicitud HTTP al servidor, indicando el recurso específico que se desea. 
 
 El servidor procesa la solicitud y devuelve una respuesta, que puede incluir el recurso solicitado.
 
-4. **Renderización del Recurso:** 
+4. **Renderización del Recurso** 
 
 Si la respuesta del servidor es exitosa, el navegador renderiza el recurso, ya sea una página web, una imagen u otro tipo de contenido.
 
@@ -360,6 +360,8 @@ Se verán en la asignatura: Laboratorio de Tecnologías WEB (LTAW)
 * Servlets
 * PHP
 * CGI
+
+# Wooclap Time!
 
 # Introducción a HTML
 

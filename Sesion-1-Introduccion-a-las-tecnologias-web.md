@@ -35,7 +35,7 @@
 * [Enlaces](#enlaces)
 
 
-## Escenario
+## La transmisión de datos web
 
 Partimos del siguiente **escenario**. 
 
@@ -102,6 +102,23 @@ Incluye servicios como el correo electrónico, transferencia de archivos y acces
 Cada nivel OSI se comunica con los niveles adyacentes para proporcionar un servicio completo de comunicación de extremo a extremo. 
 
 > Este modelo proporciona una estructura modular que facilita la interoperabilidad entre sistemas de diferentes fabricantes al separar las funciones de comunicación en capas bien definidas.
+
+
+El protocolo HTTP (Hypertext Transfer Protocol) opera en la capa de aplicación (nivel 7) del modelo OSI. 
+
+HTTP es un protocolo de comunicación que se utiliza para la transferencia de información en la World Wide Web. 
+
+Funciona sobre el protocolo de transporte TCP (Transmission Control Protocol), que pertenece a la capa de transporte del modelo OSI.
+
+En una transmisión típica de datos web, HTTP se utiliza para la comunicación entre el cliente (como un navegador web) y el servidor que aloja la información web. 
+
+HTTP define cómo se deben enviar y recibir mensajes entre el cliente y el servidor para solicitar y entregar recursos web, como páginas HTML, imágenes, hojas de estilo, etc.
+
+Aunque HTTP opera en la capa de aplicación del modelo OSI, es importante destacar que el modelo OSI es un marco teórico y no todos los protocolos se ajustan perfectamente a sus niveles.
+
+
+> HTTP se apoya en los servicios proporcionados por las capas inferiores, como TCP/IP (o UDP/IP), que gestionan la transmisión de datos a través de la red.
+
 
 ## Historia
 

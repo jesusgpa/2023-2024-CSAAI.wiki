@@ -56,38 +56,52 @@ El modelo OSI (Open Systems Interconnection) de la ISO (Organización Internacio
 Estas capas, numeradas de 1 a 7, se conocen como niveles OSI y cada una de ellas tiene responsabilidades específicas. 
 
 
-### Capa Física (Nivel 1)
+### Nivel 1 - Capa Física
 
-   - Se encarga de la transmisión de bits a través de un medio físico (cables, fibra óptica, etc.).
-   - Define las características eléctricas, mecánicas y funcionales de la interfaz física entre el dispositivo y el medio de transmisión.
+Se encarga de la transmisión de bits a través de un medio físico (cables, fibra óptica, etc.).
 
-2. **Capa de Enlace de Datos (Nivel 2):** 
-   - Maneja la transmisión confiable de datos a través de un enlace físico.
-   - Realiza detección y corrección de errores, control de flujo y control de acceso al medio.
+Define las características eléctricas, mecánicas y funcionales de la interfaz física entre el dispositivo y el medio de transmisión.
 
-3. **Capa de Red (Nivel 3):** 
-   - Ofrece funciones de enrutamiento para el transporte de datos entre nodos en diferentes redes.
-   - Puede gestionar la fragmentación y reensamblaje de datos, así como la dirección lógica de los dispositivos.
+### Nivel 2 - Capa de Enlace de Datos
 
-4. **Capa de Transporte (Nivel 4):** 
-   - Proporciona la entrega de extremo a extremo de datos de manera fiable y eficiente.
-   - Ofrece control de flujo, segmentación y reensamblaje de datos, y control de errores.
+Maneja la transmisión confiable de datos a través de un enlace físico.
 
-5. **Capa de Sesión (Nivel 5):** 
-   - Establece, mantiene y termina sesiones entre aplicaciones.
-   - Ofrece servicios como el control de diálogo, la sincronización y la recuperación de errores.
+Realiza detección y corrección de errores, control de flujo y control de acceso al medio.
 
-6. **Capa de Presentación (Nivel 6):** 
-   - Se encarga de la representación de datos, la traducción y la compresión.
-   - Garantiza que la información sea presentada de manera comprensible para las aplicaciones.
+### Nivel 3 - Capa de Red
 
-7. **Capa de Aplicación (Nivel 7):** 
-   - Proporciona servicios de red directamente a las aplicaciones del usuario.
-   - Incluye servicios como el correo electrónico, transferencia de archivos y acceso a bases de datos.
+Ofrece funciones de enrutamiento para el transporte de datos entre nodos en diferentes redes.
+
+Puede gestionar la fragmentación y reensamblaje de datos, así como la dirección lógica de los dispositivos.
+
+### Nivel 4 - Capa de Transporte
+
+Proporciona la entrega de extremo a extremo de datos de manera fiable y eficiente.
+
+Ofrece control de flujo, segmentación y reensamblaje de datos, y control de errores.
+
+### Nivel 5 - Capa de Sesión
+
+Establece, mantiene y termina sesiones entre aplicaciones.
+
+Ofrece servicios como el control de diálogo, la sincronización y la recuperación de errores.
+
+### Nivel 6 - Capa de Presentación
+
+Se encarga de la representación de datos, la traducción y la compresión.
+
+Garantiza que la información sea presentada de manera comprensible para las aplicaciones.
+
+### Nivel 7 - Capa de Aplicación
+
+Proporciona servicios de red directamente a las aplicaciones del usuario.
+
+Incluye servicios como el correo electrónico, transferencia de archivos y acceso a bases de datos.
+
 
 Cada nivel OSI se comunica con los niveles adyacentes para proporcionar un servicio completo de comunicación de extremo a extremo. 
 
-Este modelo proporciona una estructura modular que facilita la interoperabilidad entre sistemas de diferentes fabricantes al separar las funciones de comunicación en capas bien definidas.
+> Este modelo proporciona una estructura modular que facilita la interoperabilidad entre sistemas de diferentes fabricantes al separar las funciones de comunicación en capas bien definidas.
 
 ## Historia
 

@@ -1,6 +1,5 @@
 
 ![CSAAI 2023 2024](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/Portada/portada-2023-2024.jpg)
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L01/herramientas-01.png)
 
 # Información
 * Grado: [Ingeniería en Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)

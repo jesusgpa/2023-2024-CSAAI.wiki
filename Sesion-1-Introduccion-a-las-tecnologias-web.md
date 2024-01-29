@@ -51,6 +51,44 @@ En **ciencia** y en **ingeniería** los problemas complejos se dividen en **capa
 
 En cada uno de ellos se resuelve un problema concreto.
 
+El modelo OSI (Open Systems Interconnection) de la ISO (Organización Internacional de Normalización) es un marco conceptual que divide las funciones de un sistema de comunicación en siete capas. 
+
+Estas capas, numeradas de 1 a 7, se conocen como niveles OSI y cada una de ellas tiene responsabilidades específicas. 
+
+
+### Capa Física (Nivel 1)
+
+   - Se encarga de la transmisión de bits a través de un medio físico (cables, fibra óptica, etc.).
+   - Define las características eléctricas, mecánicas y funcionales de la interfaz física entre el dispositivo y el medio de transmisión.
+
+2. **Capa de Enlace de Datos (Nivel 2):** 
+   - Maneja la transmisión confiable de datos a través de un enlace físico.
+   - Realiza detección y corrección de errores, control de flujo y control de acceso al medio.
+
+3. **Capa de Red (Nivel 3):** 
+   - Ofrece funciones de enrutamiento para el transporte de datos entre nodos en diferentes redes.
+   - Puede gestionar la fragmentación y reensamblaje de datos, así como la dirección lógica de los dispositivos.
+
+4. **Capa de Transporte (Nivel 4):** 
+   - Proporciona la entrega de extremo a extremo de datos de manera fiable y eficiente.
+   - Ofrece control de flujo, segmentación y reensamblaje de datos, y control de errores.
+
+5. **Capa de Sesión (Nivel 5):** 
+   - Establece, mantiene y termina sesiones entre aplicaciones.
+   - Ofrece servicios como el control de diálogo, la sincronización y la recuperación de errores.
+
+6. **Capa de Presentación (Nivel 6):** 
+   - Se encarga de la representación de datos, la traducción y la compresión.
+   - Garantiza que la información sea presentada de manera comprensible para las aplicaciones.
+
+7. **Capa de Aplicación (Nivel 7):** 
+   - Proporciona servicios de red directamente a las aplicaciones del usuario.
+   - Incluye servicios como el correo electrónico, transferencia de archivos y acceso a bases de datos.
+
+Cada nivel OSI se comunica con los niveles adyacentes para proporcionar un servicio completo de comunicación de extremo a extremo. 
+
+Este modelo proporciona una estructura modular que facilita la interoperabilidad entre sistemas de diferentes fabricantes al separar las funciones de comunicación en capas bien definidas.
+
 ## Historia
 
 Algunos **hitos importante** que han llevado a la web actual

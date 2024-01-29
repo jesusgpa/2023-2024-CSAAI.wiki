@@ -122,7 +122,7 @@ Aunque HTTP opera en la capa de aplicación del modelo OSI, es importante destac
 
 ## Historia
 
-Algunos **hitos importante** que han llevado a la web actual
+Algunos **hitos importantes** que han llevado a la web actual
 
 * **1970**: Arpanet. Departamento de defensa. Creación de una red segura capaz de sobrevivir a ataques nucleares. Ideas claves
   * Red descentralizada
@@ -159,11 +159,127 @@ Está escrito en **lenguaje HTML**.
 
 ### Formato URL
 
-El **formato** general de las URLs es:
+Una URL (Uniform Resource Locator) es una cadena de caracteres que se utiliza para identificar de manera única la ubicación de un recurso en la web. 
+
+La URL proporciona información sobre cómo acceder al recurso y está estructurada de la siguiente manera:
+
+```
+esquema://usuario:contraseña@host:puerto/ruta?consulta#fragmento
+```
+
+El **formato** general de las URLs:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-03.png)
 
-### Funcionamiento
+
+### Esquema (Scheme)
+
+Indica el protocolo utilizado para acceder al recurso. 
+
+Ejemplos comunes son "http", "https", "ftp", etc.
+
+### Usuario y Contraseña
+
+Opcionalmente, pueden proporcionarse para acceder a recursos que requieren autenticación. Sin embargo, el uso de usuario y contraseña en las URLs es cada vez menos común por razones de seguridad.
+
+### Host (Nombre de Dominio)
+
+Especifica la ubicación del recurso en la red. 
+
+Puede ser una dirección IP o un nombre de dominio (por ejemplo, "www.ejemplo.com").
+
+### Puerto
+
+Opcional, indica el puerto al que se conectará el cliente para acceder al recurso. 
+
+Si no se especifica, se asume el puerto predeterminado para el esquema utilizado (por ejemplo, 80 para HTTP).
+
+### Ruta
+
+Especifica la ubicación precisa del recurso en el servidor. 
+
+Puede incluir directorios y archivos.
+
+### Consulta (Query)
+
+Opcional, se utiliza para enviar parámetros al recurso. Se utiliza sobre todo en las búsquedas online.
+
+### Fragmento
+
+Opcional, se utiliza para especificar una sección específica dentro del recurso, como un anclaje en una página web.
+
+
+Cuando un usuario introduce una URL en un navegador web y presiona "Enter", el navegador realiza una serie de pasos para acceder al recurso:
+
+1. **Resolución de DNS:** 
+
+Si la URL contiene un nombre de dominio, el navegador utiliza el sistema de nombres de dominio (DNS) para traducir el nombre de dominio a una dirección IP.
+
+2. **Establecimiento de Conexión:** 
+
+Utilizando el protocolo especificado en el esquema (HTTP, HTTPS, etc.), el navegador establece una conexión con el servidor.
+
+3. **Solicitud y Respuesta HTTP:** 
+
+El navegador envía una solicitud HTTP al servidor, indicando el recurso específico que se desea. 
+
+El servidor procesa la solicitud y devuelve una respuesta, que puede incluir el recurso solicitado.
+
+4. **Renderización del Recurso:** 
+
+Si la respuesta del servidor es exitosa, el navegador renderiza el recurso, ya sea una página web, una imagen u otro tipo de contenido.
+
+
+> Una URL funciona como un identificador que le dice al navegador web cómo acceder a un recurso específico en la web y cómo interactuar con él mediante un protocolo de comunicación como HTTP o HTTPS.
+
+### Tipos de solicitudes del protocolo HTTP
+
+HTTP maneja varios tipos de solicitudes.
+
+1. **GET:** Solicita la recuperación de un recurso en el servidor. 
+
+Se utiliza para obtener información, como una página web, una imagen o un archivo, desde el servidor. 
+
+Las solicitudes GET son idempotentes, lo que significa que realizar la misma solicitud varias veces no tiene efectos secundarios diferentes de obtener la misma respuesta.
+
+2. **POST:** Envía datos al servidor para que sean procesados. 
+
+Se utiliza comúnmente en formularios web y en situaciones en las que se están enviando datos al servidor para ser almacenados o procesados. 
+
+Las solicitudes POST no son idempotentes.
+
+3. **PUT:** 
+
+Se utiliza para cargar un recurso en el servidor o actualizarlo. 
+
+La diferencia entre PUT y POST radica en la intención: PUT se utiliza cuando el cliente tiene la intención de reemplazar completamente el recurso en la ubicación especificada.
+
+4. **DELETE:** 
+
+Solicita que se elimine el recurso especificado en la URL del servidor. Al igual que PUT, DELETE es idempotente, ya que realizar la misma solicitud varias veces no tiene efectos secundarios diferentes de obtener la misma respuesta.
+
+5. **HEAD:** 
+
+Similar a GET, pero solicita solo los encabezados del recurso sin el cuerpo de la respuesta. 
+
+Se utiliza para obtener información sobre el recurso sin descargar el contenido completo. 
+
+Esta solicitud es útil cuando se quiere saber detalles sobre el recurso sin necesidad de descargar todos los datos.
+
+6. **OPTIONS:** 
+
+Solicita información sobre las opciones y requisitos de comunicación disponibles para el recurso especificado. 
+
+Se utiliza para determinar las opciones y/o requisitos de comunicación antes de iniciar la solicitud real.
+
+
+Estos son algunos de los métodos HTTP más comunes, pero existen otros menos utilizados, como PATCH, TRACE, CONNECT, etc. 
+
+
+> Cada método tiene un propósito específico y se utiliza según las necesidades de la aplicación web.
+
+
+## Ejemplo de funcionamiento paso a paso
 
 Ejemplo de funcionamiento: Acceso a una web que tiene un fichero **índice** con **dos imágenes** (A y B) y un **enlace** a otro documento C que tiene otra imagen (D).
 

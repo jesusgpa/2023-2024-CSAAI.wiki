@@ -323,7 +323,11 @@ Los ficheros HTML los podemos visualizar en el **navegador**. Una forma es abrie
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-15.gif)
 
-Fíjate en la URL de la parte superior. Comienza por **file://**. Este esquema indica que el navegador está mostrando un **fichero html** que está en el **sistema de ficheros local** de tu máquina
+Fíjate en la URL de la parte superior. 
+
+Comienza por **file://**. 
+
+Este esquema indica que el navegador está mostrando un **fichero html** que está en el **sistema de ficheros local** de tu máquina
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-16.png)
 

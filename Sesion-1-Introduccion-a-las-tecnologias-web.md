@@ -236,29 +236,31 @@ Si la respuesta del servidor es exitosa, el navegador renderiza el recurso, ya s
 
 HTTP maneja varios tipos de solicitudes.
 
-1. **GET:** Solicita la recuperación de un recurso en el servidor. 
+### **GET:** Solicita la recuperación de un recurso en el servidor. 
 
 Se utiliza para obtener información, como una página web, una imagen o un archivo, desde el servidor. 
 
 Las solicitudes GET son idempotentes, lo que significa que realizar la misma solicitud varias veces no tiene efectos secundarios diferentes de obtener la misma respuesta.
 
-2. **POST:** Envía datos al servidor para que sean procesados. 
+### **POST:** Envía datos al servidor para que sean procesados. 
 
 Se utiliza comúnmente en formularios web y en situaciones en las que se están enviando datos al servidor para ser almacenados o procesados. 
 
 Las solicitudes POST no son idempotentes.
 
-3. **PUT:** 
+### **PUT:** 
 
 Se utiliza para cargar un recurso en el servidor o actualizarlo. 
 
 La diferencia entre PUT y POST radica en la intención: PUT se utiliza cuando el cliente tiene la intención de reemplazar completamente el recurso en la ubicación especificada.
 
-4. **DELETE:** 
+### **DELETE:** 
 
-Solicita que se elimine el recurso especificado en la URL del servidor. Al igual que PUT, DELETE es idempotente, ya que realizar la misma solicitud varias veces no tiene efectos secundarios diferentes de obtener la misma respuesta.
+Solicita que se elimine el recurso especificado en la URL del servidor. 
 
-5. **HEAD:** 
+Al igual que PUT, DELETE es idempotente, ya que realizar la misma solicitud varias veces no tiene efectos secundarios diferentes de obtener la misma respuesta.
+
+### **HEAD:** 
 
 Similar a GET, pero solicita solo los encabezados del recurso sin el cuerpo de la respuesta. 
 
@@ -266,14 +268,12 @@ Se utiliza para obtener información sobre el recurso sin descargar el contenido
 
 Esta solicitud es útil cuando se quiere saber detalles sobre el recurso sin necesidad de descargar todos los datos.
 
-6. **OPTIONS:** 
+### **OPTIONS:** 
 
 Solicita información sobre las opciones y requisitos de comunicación disponibles para el recurso especificado. 
 
 Se utiliza para determinar las opciones y/o requisitos de comunicación antes de iniciar la solicitud real.
 
-
-Estos son algunos de los métodos HTTP más comunes, pero existen otros menos utilizados, como PATCH, TRACE, CONNECT, etc. 
 
 
 > Cada método tiene un propósito específico y se utiliza según las necesidades de la aplicación web.

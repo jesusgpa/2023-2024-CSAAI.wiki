@@ -157,7 +157,7 @@ En los servidores hay un fichero especial, **index.html**, que contiene la pági
 
 Está escrito en **lenguaje HTML**.
 
-### Formato URL
+## Formato URL
 
 Una URL (Uniform Resource Locator) es una cadena de caracteres que se utiliza para identificar de manera única la ubicación de un recurso en la web. 
 
@@ -232,35 +232,40 @@ Si la respuesta del servidor es exitosa, el navegador renderiza el recurso, ya s
 
 > Una URL funciona como un identificador que le dice al navegador web cómo acceder a un recurso específico en la web y cómo interactuar con él mediante un protocolo de comunicación como HTTP o HTTPS.
 
-### Tipos de solicitudes del protocolo HTTP
+
+## Tipos de solicitudes del protocolo HTTP
 
 HTTP maneja varios tipos de solicitudes.
 
-### **GET:** Solicita la recuperación de un recurso en el servidor. 
+### **GET** 
+
+Solicita la recuperación de un recurso en el servidor. 
 
 Se utiliza para obtener información, como una página web, una imagen o un archivo, desde el servidor. 
 
 Las solicitudes GET son idempotentes, lo que significa que realizar la misma solicitud varias veces no tiene efectos secundarios diferentes de obtener la misma respuesta.
 
-### **POST:** Envía datos al servidor para que sean procesados. 
+### **POST** 
+
+Envía datos al servidor para que sean procesados. 
 
 Se utiliza comúnmente en formularios web y en situaciones en las que se están enviando datos al servidor para ser almacenados o procesados. 
 
 Las solicitudes POST no son idempotentes.
 
-### **PUT:** 
+### **PUT** 
 
 Se utiliza para cargar un recurso en el servidor o actualizarlo. 
 
 La diferencia entre PUT y POST radica en la intención: PUT se utiliza cuando el cliente tiene la intención de reemplazar completamente el recurso en la ubicación especificada.
 
-### **DELETE:** 
+### **DELETE** 
 
 Solicita que se elimine el recurso especificado en la URL del servidor. 
 
 Al igual que PUT, DELETE es idempotente, ya que realizar la misma solicitud varias veces no tiene efectos secundarios diferentes de obtener la misma respuesta.
 
-### **HEAD:** 
+### **HEAD** 
 
 Similar a GET, pero solicita solo los encabezados del recurso sin el cuerpo de la respuesta. 
 
@@ -268,7 +273,7 @@ Se utiliza para obtener información sobre el recurso sin descargar el contenido
 
 Esta solicitud es útil cuando se quiere saber detalles sobre el recurso sin necesidad de descargar todos los datos.
 
-### **OPTIONS:** 
+### **OPTIONS** 
 
 Solicita información sobre las opciones y requisitos de comunicación disponibles para el recurso especificado. 
 
@@ -319,7 +324,7 @@ Es importante ver que los documentos C y D **NO se han descargado** en el client
 
 Se renderiza en la pantalla el enlace a C, pero no se ha descargado su contenido.
 
-#### Ejercicio 1
+### Responde a esta pregunta y recuerda ...
 
 ¿Qué ocurre si el usuario pincha en el enlace hacia el **documento C**?
 

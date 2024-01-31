@@ -183,7 +183,7 @@ Desde el **navegador** del ordenador verás algo como esto:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello-world-02.png)
 
-¡¡Nuestra primera página web ya está en el aire!! 😀️
+Nuestra primera página web ya está en el aire.
 
 Si introducimos la URL en el navegador del **teléfono móvil**, ahí también veremos la página.
 
@@ -197,7 +197,7 @@ Cuando subamos el **hola_mundo2.html** veremos que esto se soluciona.
 
 ## Herramientas para desarrolladores en el navegador
 
-Los **navegadores** no sólo nos permiten ver las páginas web, sino que vienen con muchísimas **herramientas** integradas para los **desarrolladores** (¡¡nosotros ahora somos desarrolladores web!!)
+Los **navegadores** no sólo nos permiten ver las páginas web, sino que vienen con muchísimas **herramientas** integradas para los **desarrolladores** (nosotros ahora somos desarrolladores web)
 
 ### Viendo el código html de las páginas
 
@@ -395,7 +395,7 @@ Ya sabemos cómo configurar nuestro repositorio como servidor web, y colocar fic
 
 También tenemos lista la plantilla para hacer nuestro CV, según vayamos aprendiendo html y css.
 
-¡¡Ya lo tenemos todo listo para empezar nuestro viaje al mundo web!!
+Ya lo tenemos todo listo para empezar nuestro viaje al mundo web.
 
 # Autor
 

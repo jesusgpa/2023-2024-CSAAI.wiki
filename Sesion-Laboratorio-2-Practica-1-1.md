@@ -37,6 +37,7 @@
 - [ ] Prueba el ejemplo Hola mundo 1 y déjalo en **P1/S1/hola_mundo.html**
 - [ ] Prueba el ejemplo Hola mundo 2 y déjalo en **P1/S1/hola_mundo2.html**
 - [ ] Haz la plantilla de tu CV en **P1/index.html**
+- [ ] Haz la plantilla de tu CV Responsive **P1/index.html**
 
 ## Introducción
 
@@ -388,6 +389,7 @@ Cuando no se indica fichero, el servidor web devuelve **index.html**. Por tanto,
 - [ ] Prueba el ejemplo Hola mundo 1 y déjalo en **P1/S1/hola_mundo.html**
 - [ ] Prueba el ejemplo Hola mundo 2 y déjalo en **P1/S1/hola_mundo2.html**
 - [ ] Haz la plantilla de tu CV en **P1/index.html**
+- [ ] Descarga la plantilla del CV Responsive, la puedes encontrar en el aula virtual o en el enlace ![CV Template 2024](https://github.com/jesusgpa/2023-2024-CSAAI/tree/main/S02/cv-template-2024)
 
 ## Conclusiones
 

@@ -139,17 +139,17 @@ Para que la URL de tus prácticas esté **accesible** para tí o cualquier otra 
 
 Ve a **tu repositorio** y pincha en el **botón de configuración** que está a la derecha de **About**, en la parte superior derecha
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/url-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-about.png)
 
 Te aparecerá una ventana nueva donde deberás introducir la **URL de tus prácticas** en la entrada de texto que pone **Website**
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/url-02.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-about-details.png)
 
 Tras apretar el botón verde de **Save changes** aparecerá tu URL en la zona de la derecha, debajo de About. 
 
 Ahora ya es visible para cualquiera
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/url-03.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-public-url.png)
 
 Ya estamos listos para mostrar nuestras páginas al MUNDO
 
@@ -163,7 +163,7 @@ Recuerda que esta URL es la que tiene esta sintaxis:
 
 ## Poniendo en marcha el hola_mundo
 
-El hola_mundo lo escribimos desde cero y lo probamos en local en la sesión anterior: [Escribiendo el hola mundo desde cero](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web#introducci%C3%B3n-a-html)
+El hola_mundo lo escribimos desde cero y lo probamos en local en la sesión anterior: [Escribiendo el hola mundo desde cero](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web#introducci%C3%B3n-a-html)
 
 Deberás guardar este fichero: **hola_mundo.html** en tu repositorio en la **carpeta P1/S1**
 

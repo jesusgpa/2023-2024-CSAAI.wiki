@@ -83,25 +83,29 @@ Nos metemos en nuestro repositorio de prácticas: **2023-2024-CSAAI-Practicas** 
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-settings.png)
 
-Desplazamos la pantalla hacia abajo hasta que encontramos el apartado **GitHub Pages**. 
+A la derecha tienes el apartado **Pages**, hacemos clic para ir a la configuración. 
 
-Buscamos el desplegable que hay debajo de **Source** que por defecto está a **None**
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-pages.png)
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-02.png)
+Buscamos el desplegable que hay debajo de **Branch** que por defecto está a **None**
 
-Este botón nos permite **configurar el rep**o como **página web**, indicando la **rama del repositorio** que queremos utilizar como página: Seleccionamos **main**
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-branch.png)
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-03.png)
+Este botón nos permite **configurar el repo** como **página web**, indicando la **rama del repositorio** que queremos utilizar como página: Seleccionamos **main**.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-branch-main.png)
 
 Tras hacerlo, esto es lo que nos aparece:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-04.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-branch-main-save.png)
 
-Para **completar** la operación pinchamos en el botón de **Save**
+Para **completar** la operación pinchamos en el botón de **Save**.
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-05.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-branch-saved.png)
 
-Nuestro repo se configura como servidor web y en la parte superior aparece la **URL** donde estará nuestra página web. 
+Nuestro repo se configura como servidor web y si actualizas las página, aparece la **URL** donde estará nuestra página web.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-published.png)
 
 En mi caso, como soy el usuario jesusgpa, la URL generada es esta: <https://jesusgpa.github.io/2023-2024-CSAAI-Practicas/>
 
@@ -111,7 +115,7 @@ Inicialmente, como todavía no hemos añadido ninguna página web, github crea u
 
 Si entras en la nueva URL verás algo como esto:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-06.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/github-website-url.png)
 
 **NOTA**: La configuración de un repo como página web puede llevar unos minutos. 
 
@@ -125,7 +129,7 @@ Si has completado el apartado anterior, ya tienes la URL disponible.
 
 La denominaremos: **URL de tus prácticas**, que debe tener esta pinta:
 
-> https://TU-USUARIO.github.io/2023-2023-CSAAI-Practicas/
+> https://TU-USUARIO.github.io/2023-2024-CSAAI-Practicas/
 
 Deberás realizar **dos acciones** con esta URL
 
@@ -147,7 +151,7 @@ Ahora ya es visible para cualquiera
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/url-03.png)
 
-¡¡¡Ya estamos listos para subir nuestras páginas al MUNDO!!! 😀️
+Ya estamos listos para mostrar nuestras páginas al MUNDO
 
 ### Envíame la URL de tus prácticas por Aula Virtual
 

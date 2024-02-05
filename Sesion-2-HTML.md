@@ -306,13 +306,13 @@ O emparejar items de término y descripción como una estructura del tipo clave/
         <li>Solicitar documento</li>
         <li>Esperar respuesta</li>
     </ol>
-    <h2>Lista no ordenada. Comprar:</h2>
+    <h2>Lista no ordenada.</h2>
     <ul>
         <li>Leche</li>
         <li>Café</li>
         <li>Pan</li>
     </ul>
-    <h2></h2>
+    <h2>Lista de definición</h2>
     <dl>
         <dt>Lácteo</dt>
         <dd>Leche</dd>
@@ -388,15 +388,22 @@ Las tablas se construyen usando **4 etiquetas**:
 
 Esta es la **previsualización**
 
+
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-03-tabla-01.png)
+
 
 Y esta es la **estructura** del documento
 
+
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-03-bis.svg)
+
 
 ### Botones
 
-Los botones se definen con la etiqueta **button**. Los usaremos junto a **javascript** para generar **eventos** al ser apretados, y esos evento a su vez ejecutarán un cierto **código** para realizar una **acción**
+
+Los botones se definen con la etiqueta **button**. 
+
+Los usaremos junto a **javascript** para generar **eventos** al ser apretados, y esos evento a su vez ejecutarán un cierto **código** para realizar una **acción**
 
 ```html
 <!DOCTYPE html>
@@ -417,23 +424,37 @@ Los botones se definen con la etiqueta **button**. Los usaremos junto a **javasc
 
 Este es el **renderizado** de los botones:
 
+
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-04-botones-01.png)
+
 
 Y el **árbol** de la estructura:
 
+
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-04.svg)
+
 
 ## Etiquetas básicas con atributos
 
-Dentro las etiquetas se pueden introducir **atributos**, que nos permiten cambiar sus **propiedades**. En algunas etiquetas hay que usar **atributos obligatoriamente**, como en el caso de las **imágenes** y los **enlaces**
+
+Dentro las etiquetas se pueden introducir **atributos**, que nos permiten cambiar sus **propiedades**. 
+
+En algunas etiquetas hay que usar **atributos obligatoriamente**, como en el caso de las **imágenes** y los **enlaces**
+
 
 ### Links
 
-Los **enlaces** se establecen con la **etiqueta a** y el **atributo href**, que indica la URL del enlace
+
+Los **enlaces** se establecen con la **etiqueta a** y el **atributo href**, que indica la URL del enlace.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/atributos-01.svg)
 
-Se colocan en los **mismos sitios** donde se iría cualquier **texto**. Por defecto se renderizan unos a continuación de otros. Para que estén en líneas diferentes se deben poner en párrafos diferentes
+Se colocan en los **mismos sitios** donde se iría cualquier **texto**. 
+
+Por defecto se renderizan unos a continuación de otros. 
+
+Para que estén en líneas diferentes se deben poner en párrafos diferentes.
+
 
 ```html
 <!DOCTYPE html>
@@ -461,17 +482,27 @@ Se colocan en los **mismos sitios** donde se iría cualquier **texto**. Por defe
 
 El **renderizado** quedaría así:
 
+
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-05-enlaces-01.png)
+
 
 Y esta es la **estructura**:
 
+
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-05.svg)
+
 
 ### Imágenes
 
-Las **imágenes** se añaden con la **etiqueta img**. Mediante el **atributo src** indicamos el **fichero** a mostrar. Puede ser una **URL**. Cuando es un fichero, que tiene que estar en el **mismo directorio** que el **fichero html**
+Las **imágenes** se añaden con la **etiqueta img**. 
 
-Mediante el atributo **alt** especificamos un **texto a colocar** en caso de que **la imagen no se pueda renderizar** por el motivo que sea
+Mediante el **atributo src** indicamos el **fichero** a mostrar. 
+
+Puede ser una **URL**. Cuando es un fichero, que tiene que estar en el **mismo directorio** que el **fichero html**.
+
+
+Mediante el atributo **alt** especificamos un **texto a colocar** en caso de que **la imagen no se pueda renderizar** por el motivo que sea.
+
 
 ```html
 <!DOCTYPE html>
@@ -490,15 +521,21 @@ Mediante el atributo **alt** especificamos un **texto a colocar** en caso de que
 </html>
 ```
 
+
 Este es el **renderizado**:
+
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-06-imagen-01.png)
 
+
 Y esta es la **estructura**
+
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-06.svg)
 
+
 ### Elementos bloque y en línea
+
 
 Todas las etiquetas HTML definen elementos que se pueden **clasificar** en **dos tipos**:
 
@@ -513,7 +550,10 @@ Todas las etiquetas HTML definen elementos que se pueden **clasificar** en **dos
 
 ### Creando secciones genéricas
 
-Para **estructurar mejor** nuestros documentos HTML, podemos definir **secciones genéricas**. Disponemos de **dos elementos** para ello:
+Para **estructurar mejor** nuestros documentos HTML, podemos definir **secciones genéricas**. 
+
+Disponemos de **dos elementos** para ello:
+
 * **Div**: Definición de una sección genérica de **tipo bloque**. Es un **contenedor**: dentro de él podemos usar otros elementos de tipo bloque 
 * **span**: Definición de una sección genérica de **tipo inline**
 
@@ -543,30 +583,52 @@ En este **ejemplo** se definen **3 secciones tipo bloque**, una de ellas dentro 
 </body>
 </html>
 ```
-En el **renderizado** podemos ver el resultado. Todos los texto se ven con el **mismo estilo**, porque no se ha definido ninguno particular para cada elemento. Los **tres bloques div** están en **tres líneas separadas**. Mientras que los **dos bloques span** se sitúan a continuación del bloque 2, **en la misma línea**
+
+En el **renderizado** podemos ver el resultado. 
+
+Todos los texto se ven con el **mismo estilo**, porque no se ha definido ninguno particular para cada elemento. 
+
+Los **tres bloques div** están en **tres líneas separadas**. 
+
+Mientras que los **dos bloques span** se sitúan a continuación del bloque 2, **en la misma línea**
+
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-07-genericas-01.png)
 
+
 Este es el árbol son su **estructura**:
+
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-07.svg)
 
+
 ### Agrupando e identificando elementos
 
-Para **referenciar** un elmento **HTML** usamos el **atributo id**. Este identificador **debe ser único**: no puede haber dos elementos con el mismo identificador. Lo usaremos por ejemplo para **identificar a cada botón**, o a cada elemento de la interfaz gráfica. También para **dar un estilo único a un elemento**
+
+Para **referenciar** un elemento **HTML** usamos el **atributo id**. 
+
+Este identificador **debe ser único**: no puede haber dos elementos con el mismo identificador. 
+
+Lo usaremos por ejemplo para **identificar a cada botón**, o a cada elemento de la interfaz gráfica. 
+
+También para **dar un estilo único a un elemento**
 
 ```html
 <div id="seccion2">...</div)
 ```
 
-El atributo **class** nos permite **agrupar** dos o más elementos, de forma que los podemos **referenciar** a todos a la vez usando un **único nombre**. Esto es muy útil si por ejemplo queremos dar **el mismo estilo a dos o más secciones**
+El atributo **class** nos permite **agrupar** dos o más elementos, de forma que los podemos **referenciar** a todos a la vez usando un **único nombre**. 
+
+Esto es muy útil si por ejemplo queremos dar **el mismo estilo a dos o más secciones**.
+
 
 ```html
 <div class="grupo1">...</div>
 ...
 <div class="grupo1">...</div>
 ```
-En este ejemplo se crean **4 secciones**. Tres tienen un **identificador**, y dos están **agrupadas**
+
+En este ejemplo se crean **4 secciones**. Tres tienen un **identificador**, y dos están **agrupadas**.
 
 ```html
 <!DOCTYPE html>
@@ -590,19 +652,30 @@ En este ejemplo se crean **4 secciones**. Tres tienen un **identificador**, y do
 </html>
 ```
 
-El elemento **h2** y la **sección 1** están agrupadas en la **clase Grupo1**. Esto nos permitiría, por ejemplo, ponerles a las dos el mismo estilo de letra. La **sección 2** se identifica como **S2**
+El elemento **h2** y la **sección 1** están agrupadas en la **clase Grupo1**. 
 
-Así quedaría el **renderizado**
+Esto nos permitiría, por ejemplo, ponerles a las dos el mismo estilo de letra. 
+
+La **sección 2** se identifica como **S2**.
+
+Así quedaría el **renderizado**.
+
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-08-grupos-01.png)
 
+
 Y esta es la **estructura**
+
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-08.svg)
 
+
 ### Comentarios
 
-Como en cualquier lenguaje de programación, se pueden colocar **comentarios** (¡y se deben!) para dar explicaciones y hacer **más legible** el código. Los cometarios son **ignorados** por el navegador
+
+Como en cualquier lenguaje de programación, se pueden colocar **comentarios** (¡y se deben!) para dar explicaciones y hacer **más legible** el código. 
+
+Los comentarios son **ignorados** por el navegador
 
 ```html
 <!-- Este es un comentario en una línea -->
@@ -615,14 +688,70 @@ Como en cualquier lenguaje de programación, se pueden colocar **comentarios** (
 
 ## Nuevo en [HTML5](https://es.wikipedia.org/wiki/HTML5)
 
-* Multimedia: Audio + video (Antes flash de Adobe)
-* SVG, **Canvas**, WebGL
-* Geolocalización (API)
-* CSS3
-* Webworkers: scripts en JS que corren en segundo plano
-* Almacenamiento temporal
-* Appcache
-* Interfaz Drag and Drop
+La especificación HTML5 ha introducido muchas otras características y mejoras destinadas a hacer que el desarrollo web sea más rico y eficiente.
+
+
+### Multimedia: Audio + Video
+
+La introducción de las etiquetas `<audio>` y `<video>` en HTML5 proporciona una manera estándar de incorporar y reproducir contenido multimedia directamente en las páginas web sin depender de tecnologías de terceros como Flash.
+
+### SVG (Scalable Vector Graphics)
+
+SVG es un formato de gráficos vectoriales basado en XML que permite la creación de gráficos escalables e interactivos. 
+
+Se puede integrar directamente en documentos HTML y se utiliza para representar gráficos vectoriales, como logotipos, iconos y gráficos complejos.
+
+### Canvas
+
+La etiqueta `<canvas>` proporciona una superficie de dibujo mediante JavaScript. 
+
+Permite a los desarrolladores crear gráficos y animaciones dinámicas directamente en el navegador.
+
+### WebGL (Web Graphics Library)
+
+WebGL es una API de gráficos 3D para navegadores web. 
+
+Permite la representación de gráficos 3D de alto rendimiento utilizando la GPU del dispositivo.
+
+### Geolocalización (API)
+
+La API de Geolocalización permite a las aplicaciones web acceder a la ubicación física del usuario. 
+
+Utiliza información de GPS, torres de telefonía móvil y redes Wi-Fi para determinar la ubicación.
+
+### CSS3
+
+HTML5 y CSS3 suelen utilizarse juntos para el desarrollo web moderno. 
+
+CSS3 introduce muchas características nuevas, como transiciones, animaciones, sombras y bordes redondeados, que mejoran la presentación y la estética de las páginas web.
+
+### Web Workers
+
+Los Web Workers son scripts en JavaScript que se ejecutan en segundo plano para realizar tareas que no bloquean la interfaz de usuario principal. 
+
+Esto mejora la capacidad de respuesta y la eficiencia en la ejecución de tareas intensivas.
+
+### Almacenamiento Temporal
+
+HTML5 introduce mecanismos de almacenamiento local como `localStorage` y `sessionStorage`. 
+
+Estos permiten a las aplicaciones web almacenar datos de manera persistente o temporal en el lado del cliente.
+
+### Appcache
+
+La API de Application Cache (AppCache) permite a las aplicaciones web funcionar sin conexión al almacenar en caché archivos específicos. 
+
+Aunque está en desuso, se utilizó para crear aplicaciones web que podían funcionar sin conexión.
+
+### Interfaz Drag and Drop
+
+HTML5 proporciona una interfaz nativa para arrastrar y soltar elementos dentro de una página web. 
+
+Esto facilita la implementación de operaciones de arrastrar y soltar sin depender de soluciones externas.
+
+
+Todas estas mejoras han contribuido a la mejora de la experiencia de desarrollo y la funcionalidad de las aplicaciones web modernas.
+
 
 
 # Autor

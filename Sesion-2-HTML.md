@@ -97,7 +97,7 @@ Sin embargo, hay algunas limitaciones y consideraciones importantes a tener en c
 
 El DOM por sí mismo no proporciona la capacidad de acceder a recursos externos (como archivos en el sistema de archivos del usuario) por razones de seguridad. 
 
-Los navegadores restringen el acceso a recursos locales debido a políticas de seguridad del navegador (![Política del mismo origen - Same Origin Policy](https://es.wikipedia.org/wiki/Pol%C3%ADtica_del_mismo_origen)).
+Los navegadores restringen el acceso a recursos locales debido a políticas de seguridad del navegador ([Política del mismo origen - Same Origin Policy](https://es.wikipedia.org/wiki/Pol%C3%ADtica_del_mismo_origen)).
 
 ### Acceso a Datos del Usuario
 

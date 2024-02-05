@@ -240,24 +240,54 @@ Es importante No olvidar reemplazar estos textos de relleno con el texto final p
 
 ### Listas
 
-Las **listas** nos permiten colocar **texto en líneas separadas**. Pueden ser **listas ordenadas** o **no ordenadas**. Para las primeras usamos las etiquetas: 
+Las **listas** nos permiten colocar **texto en líneas separadas**. 
+
+Pueden ser **listas ordenadas**,  **no ordenadas** o de **de definición**. 
+
+Para las primeras usamos las etiquetas: 
+
 
 ```html
 <ol></ol>
 ```
-mientras que para las segundas:
+
+para las segundas:
+
 
 ```html
 <ul></ul>
 ```
+
 Los elementos colocados **dentro de la lista**, ordenadas o sin ordenar, se sitúan con la etiqueta:
+
 
 ```html
  <li>Elemento de la lista</li>
 ```
-Esta etiqueta debe estar siempre **dentro** de alguna de las anteriores
 
-**Ejemplo** de uso de listas ordenadas y no ordenadas
+Esta etiqueta debe estar siempre **dentro** de alguna de las anteriores.
+
+Las **listas de definición (<dl>), se utilizan para definir términos y sus descripciones asociadas.
+
+```html
+<dl></dl>
+```
+
+Cada término se define con <dt> (término de lista) y cada descripción con <dd> (descripción de lista).
+
+```html
+<dt>Término de lista</dt>
+<dd>Descripción de lista</dd>
+```
+
+Se pueden utilizar varios items de tipo término de lista seguido de un solo item de descripción.
+
+Un solo item de término seguido de varios de descripción.
+
+O emparejar items de término y descripción como una estructura del tipo clave/valor.
+
+
+**Ejemplo** de uso de listas ordenadas, no ordenadas y descriptivas
 
 
 ```html
@@ -282,25 +312,41 @@ Esta etiqueta debe estar siempre **dentro** de alguna de las anteriores
         <li>Café</li>
         <li>Pan</li>
     </ul>
+    <h2></h2>
+    <dl>
+     <dt>Lácteo</dt>
+     <dd>Leche</dd>
+     <dt>Hidrato</dt>
+     <dd>Pan</dd>
+    </dl>
+
 </body>
 </html>
 ```
+
 Queda **renderizado** de la siguiente manera:
+
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-03-li-01.png)
 
+
 Y la **estructura** del documento tiene la siguiente pinta
+
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-03.svg)
 
+
 ### Tablas
 
+
 Las tablas se construyen usando **4 etiquetas**:
+
 
 * `<table>` / `</table>`: Delimitar la tabla
 * `<tr>` / `</tr>` : Fila 
 * `<td>` / `</td>`: Dato (elemento de la celda)
 * `<th>` / `</th>`: Encabezado
+
 
 * **Ejemplo**: Tabla de 4 filas y 3 columnas, con los nombres de personajes famosos
 

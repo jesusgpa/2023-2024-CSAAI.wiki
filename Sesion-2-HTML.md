@@ -327,13 +327,14 @@ O emparejar items de término y descripción como una estructura del tipo clave/
 Queda **renderizado** de la siguiente manera:
 
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-03-li-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/html-03-li-02.png)
 
 
 Y la **estructura** del documento tiene la siguiente pinta
 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-03.svg)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/dom-tree-listas-01.png)
 
 
 ### Tablas

@@ -370,7 +370,7 @@ Las tablas se construyen usando **4 etiquetas**:
         <tr>
             <th>Nombre</th>
             <th>Apellidos</th>
-            <th>Descripción</th>
+            <th>Descripcion</th>
         </tr>
         <tr>
             <td>Chuck</td>
@@ -409,7 +409,7 @@ Y esta es la **estructura** del documento
 
 Los botones se definen con la etiqueta **button**. 
 
-Los usaremos junto a **javascript** para generar **eventos** al ser apretados, y esos evento a su vez ejecutarán un cierto **código** para realizar una **acción**
+Los usaremos junto a **javascript** para generar **eventos** al ser pulsados, y esos eventos a su vez ejecutarán un cierto **código** para realizar una **acción**
 
 ```html
 <!DOCTYPE html>
@@ -455,11 +455,11 @@ Los **enlaces** se establecen con la **etiqueta a** y el **atributo href**, que 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/atributos-01.svg)
 
-Se colocan en los **mismos sitios** donde se iría cualquier **texto**. 
+Se colocan en los **mismos sitios** donde iría cualquier **texto**. 
 
 Por defecto se renderizan unos a continuación de otros. 
 
-Para que estén en líneas diferentes se deben poner en párrafos diferentes.
+Para que estén en líneas diferentes se deben poner en párrafos (o estructuras) diferentes.
 
 
 ```html
@@ -504,7 +504,9 @@ Las **imágenes** se añaden con la **etiqueta img**.
 
 Mediante el **atributo src** indicamos el **fichero** a mostrar. 
 
-Puede ser una **URL**. Cuando es un fichero, que tiene que estar en el **mismo directorio** que el **fichero html**.
+Puede ser una **URL**. 
+
+Cuando es un fichero, que tiene que estar en el **mismo directorio** que el **fichero html**.
 
 
 Mediante el atributo **alt** especificamos un **texto a colocar** en caso de que **la imagen no se pueda renderizar** por el motivo que sea.
@@ -560,7 +562,7 @@ Para **estructurar mejor** nuestros documentos HTML, podemos definir **secciones
 
 Disponemos de **dos elementos** para ello:
 
-* **Div**: Definición de una sección genérica de **tipo bloque**. Es un **contenedor**: dentro de él podemos usar otros elementos de tipo bloque 
+* **div**: Definición de una sección genérica de **tipo bloque**. Es un **contenedor**: dentro de él podemos usar otros elementos de tipo bloque 
 * **span**: Definición de una sección genérica de **tipo inline**
 
 En este **ejemplo** se definen **3 secciones tipo bloque**, una de ellas dentro de otra, y **dos secciones de tipo inline** dentro del bloque 2. 

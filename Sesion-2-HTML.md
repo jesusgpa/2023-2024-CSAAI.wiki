@@ -91,6 +91,8 @@ Podemos utilizar el DOM para realizar solicitudes AJAX y actualizar dinámicamen
 
 La representación en forma de árbol de un documento HTML a través del DOM proporciona una interfaz para interactuar y manipular dinámicamente la estructura y el contenido de una página web mediante código **JavaScript** u otras tecnologías de scripting.
 
+## Limitaciones del DOM 
+
 Sin embargo, hay algunas limitaciones y consideraciones importantes a tener en cuenta.
 
 ### Acceso a Recursos Externos

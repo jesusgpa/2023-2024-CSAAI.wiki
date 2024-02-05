@@ -134,7 +134,7 @@ Para controlar encabezados HTTP, se requiere la utilización de tecnologías del
 Algunas operaciones de manipulación del DOM pueden estar sujetas a restricciones de seguridad del navegador para prevenir vulnerabilidades como inyección de código malicioso (XSS) o ataques de manipulación del DOM.
 
 
-Es importante tener en cuenta estas limitaciones al desarrollar aplicaciones web y asegurarse de seguir las mejores prácticas de seguridad para **proteger la integridad y privacidad del usuario**.
+Es importante tener en cuenta estas limitaciones al desarrollar aplicaciones web y seguir **buenas prácticas de seguridad** para **proteger la integridad y privacidad del usuario**.
 
 
 ## Etiquetas básicas
@@ -143,7 +143,13 @@ Veremos algunas de las **etiquetas** más importantes de HTML.
 
 ### Encabezados
 
-Los **encabezados** se representan mediantes las etiquetas **h1**, **h2**, ..., **h6**. Hay por tanto 6 niveles de encabezamiento. La **etiqueta h1** representa un **encabezado más general**: Capítulo, Tema... Mientras que **h6** es el encabezado **más profundo**
+Los **encabezados** se representan mediantes las etiquetas **h1**, **h2**, ..., **h6**. 
+
+Hay por tanto 6 niveles de encabezamiento. 
+
+La **etiqueta h1** representa un **encabezado más general**: Capítulo, Tema... 
+
+Mientras que **h6** es el encabezado **más profundo**
 
 * **Ejemplo**
 
@@ -181,7 +187,13 @@ El **árbol** que representa la estructura tendría esta pinta:
 
 ### Párrafos
 
-Se utilizan mucho. Típicamente hay **varios párrafos** dentro del cuerpo. Aunque en el HTML lo separemos en diferentes líneas, todo el texto que esté dentro del mismo párrafo se coloca en la **misma línea**. También si hay **varios espacios** se **eliminan** y sólo se muestra uno
+Se utilizan mucho. 
+
+Típicamente hay **varios párrafos** dentro del cuerpo. 
+
+Aunque en el HTML lo separemos en diferentes líneas, todo el texto que esté dentro del mismo párrafo se coloca en la **misma línea**. 
+
+También si hay **varios espacios** se **eliminan** y sólo se muestra uno
 
 ```html
 <!DOCTYPE html>
@@ -219,6 +231,12 @@ Se **renderizaría** de la siguiente manera:
 Y la **estructura** del documento sería así (sólo se muestra desde el cuerpo hacia abajo)
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-02.svg)
+
+
+En diseño web es muy habitual utilizar textos de relleno para los párrafos ([Lorem Ipsum](https://es.wikipedia.org/wiki/Lorem_ipsum)) durante el diseño para ver cómo interacciona con el resto de elementos.
+
+Es importante No olvidar reemplazar estos textos de relleno con el texto final para dar una buena impresión a los usuarios del sitio web.
+
 
 ### Listas
 

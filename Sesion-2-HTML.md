@@ -334,6 +334,11 @@ Y la **estructura** del documento tiene la siguiente pinta
 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-03.svg)
+
+
+Y continúa con la estructura de la lista de descripción.
+
+
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S02/dom-tree-listas-01.png)
 
 

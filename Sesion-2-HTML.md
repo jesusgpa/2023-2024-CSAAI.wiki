@@ -1,7 +1,7 @@
 # Sesión 2: HTML
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Martes 06 de Febrero de 2024
+* **Fecha**: Martes 6 de Febrero de 2024
 * **Objetivos de la sesión**:
   * Etiquetas básicas de HTML
   * Imágenes
@@ -40,21 +40,104 @@
 
 ## HTML: Estructurando los documentos
 
- Ya sabemos cómo hacer el "hola mundo" en HTML. Lo más importante es tener en la cabeza que **HTML** nos permite **estructurar la información**. 
+Ya sabemos cómo hacer el "hola mundo" en HTML. 
 
-Esto significa que el **contenido** se puede colocar en las **hojas de un árbol**:
+Lo más importante es tener en la cabeza que **HTML** nos permite **estructurar la información**.
+
+Esto significa que el **contenido** se puede colocar en las **hojas de un árbol**.
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2020-2021-CSAAI/main/S01/figura-07.png)
 
-El tener el documento representando en una **estructura de datos** en memoria nos permite:
 
-* Crear programas (en javascript) para **recorrer este árbol**, encontrando la información que necesitemos, o procesando los datos
-* **Añadir contenido** dinámico al árbol
-* **Asociar un estilo** a las diferentes partes del árbol
+Esta representación en forma de árbol de un documento HTML se conoce como **DOM** (Modelo de Objeto del Documento). 
+
+El DOM es una representación jerárquica y estructurada de un documento HTML, XML o XHTML, que proporciona una interfaz de programación para interactuar con la estructura y el contenido del documento.
+
+Algunas de las cosas que podemos hacer utilizando la representación en forma de árbol (DOM) de un documento HTML incluyen:
+
+
+### Manipulación del Contenido
+
+Podemos acceder y modificar el contenido de elementos HTML, como cambiar el texto, agregar nuevos elementos, eliminar elementos existentes, etc.
+
+### Modificación de Atributos
+
+Podemos cambiar los atributos de los elementos HTML, como modificar valores de atributos, agregar o quitar clases, cambiar IDs, etc.
+
+### Navegación en la Estructura
+
+Podemos navegar a través del árbol DOM para moverse entre diferentes elementos, acceder a los elementos secundarios o padres de un elemento, y realizar acciones basadas en la estructura del documento.
+
+### Manejo de Eventos
+
+Podemos agregar **event listeners** a elementos HTML para responder a eventos del usuario, como clics, teclas presionadas, cambios en el formulario, etc.
+
+### Manipulación de Estilos
+
+Podemos cambiar los estilos de los elementos HTML, ya sea modificando directamente las propiedades de estilo o manipulando las clases que afectan el diseño.
+
+### Creación de Elementos Dinámicamente
+
+Podemos crear nuevos elementos HTML y agregarlos al documento dinámicamente mediante scripting.
+
+### Validación y Verificación
+
+Podemos realizar validaciones y verificaciones en el contenido del documento antes de realizar cambios o interacciones.
+
+### Interacción con Servidores
+
+Podemos utilizar el DOM para realizar solicitudes AJAX y actualizar dinámicamente partes del contenido de la página sin necesidad de recargar toda la página.
+
+
+La representación en forma de árbol de un documento HTML a través del DOM proporciona una interfaz para interactuar y manipular dinámicamente la estructura y el contenido de una página web mediante código **JavaScript** u otras tecnologías de scripting.
+
+Sin embargo, hay algunas limitaciones y consideraciones importantes a tener en cuenta.
+
+### Acceso a Recursos Externos
+
+El DOM por sí mismo no proporciona la capacidad de acceder a recursos externos (como archivos en el sistema de archivos del usuario) por razones de seguridad. 
+
+Los navegadores restringen el acceso a recursos locales debido a políticas de seguridad del navegador (![Política del mismo origen - Same Origin Policy](https://es.wikipedia.org/wiki/Pol%C3%ADtica_del_mismo_origen)).
+
+### Acceso a Datos del Usuario
+
+Por razones de seguridad y privacidad, el DOM no permite acceder directamente a datos del usuario sin su consentimiento. 
+
+Los scripts en una página solo pueden acceder a datos específicos si han sido permitidos por el usuario o si siguen políticas de seguridad específicas (por ejemplo, el manejo de cookies).
+
+### Manipulación de Archivos en el Sistema de Archivos del Cliente
+
+El DOM no permite la manipulación directa de archivos en el sistema de archivos del cliente debido a restricciones de seguridad. 
+
+Los navegadores limitan el acceso a sistemas de archivos locales para evitar posibles vulnerabilidades.
+
+### Acceso a Contenido de Otros Dominios
+
+La política de seguridad del mismo origen impide que scripts en una página accedan al contenido de otro dominio directamente. 
+
+Esto ayuda a prevenir ataques de scripts entre sitios.
+
+### Manipulación de Documentos en Otros Marcos (iframes)
+
+La manipulación de documentos en iframes de otros dominios también está restringida por la política del mismo origen por razones de seguridad.
+
+### Manipulación de Encabezados HTTP
+
+El DOM no proporciona una forma directa de manipular encabezados HTTP de las solicitudes. 
+
+Para controlar encabezados HTTP, se requiere la utilización de tecnologías del lado del servidor o herramientas específicas en el lado del cliente.
+
+### Seguridad del Navegador
+
+Algunas operaciones de manipulación del DOM pueden estar sujetas a restricciones de seguridad del navegador para prevenir vulnerabilidades como inyección de código malicioso (XSS) o ataques de manipulación del DOM.
+
+
+Es importante tener en cuenta estas limitaciones al desarrollar aplicaciones web y asegurarse de seguir las mejores prácticas de seguridad para **proteger la integridad y privacidad del usuario**.
+
 
 ## Etiquetas básicas
 
-Veremos algunas de las **etiquetas** más importantes de HTML
+Veremos algunas de las **etiquetas** más importantes de HTML.
 
 ### Encabezados
 

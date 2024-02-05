@@ -267,13 +267,13 @@ Los elementos colocados **dentro de la lista**, ordenadas o sin ordenar, se sit�
 
 Esta etiqueta debe estar siempre **dentro** de alguna de las anteriores.
 
-Las **listas de definición (<dl>), se utilizan para definir términos y sus descripciones asociadas.
+Las **listas de definición, se utilizan para definir términos y sus descripciones asociadas.
 
 ```html
 <dl></dl>
 ```
 
-Cada término se define con <dt> (término de lista) y cada descripción con <dd> (descripción de lista).
+Cada término se define con término de lista **dt** y cada descripción con **dd** descripción de lista.
 
 ```html
 <dt>Término de lista</dt>
@@ -314,10 +314,10 @@ O emparejar items de término y descripción como una estructura del tipo clave/
     </ul>
     <h2></h2>
     <dl>
-     <dt>Lácteo</dt>
-     <dd>Leche</dd>
-     <dt>Hidrato</dt>
-     <dd>Pan</dd>
+        <dt>Lácteo</dt>
+        <dd>Leche</dd>
+        <dt>Hidrato</dt>
+        <dd>Pan</dd>
     </dl>
 
 </body>

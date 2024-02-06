@@ -4,7 +4,7 @@
 * **Fecha**: Jueves,  8 de Febrero de 2023
 * **Objetivos de la sesión**:
   * Practicar con el manejo de encabezados (h1,h2...), párrafos (p), enlaces (a), Imágenes (img), listas (ol,ul,li) y secciones genéricas (div, span)
-  * Crear la página de índice de prácticas al estilo MARIO
+  * Crear la página de índice de prácticas al estilo MARIO utilizando la plantilla CV Responsive
   * Aplicar lo aprendido para la construcción de la estructura de tu cv
   * Practicar con github  
 

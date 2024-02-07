@@ -474,13 +474,13 @@ Para que estén en líneas diferentes se deben poner en párrafos (o estructuras
 <body>
     <h2>Apuntes de CSAAI</h2>
     <p>
-        <a href="https://github.com/jesusgpa/2020-2021-CSAAI/wiki">Página principal</a>
+        <a href="https://github.com/jesusgpa/2023-2024-CSAAI/wiki">Página principal</a>
         : en Github
     </p>
     <h3>Temas que estamos viendo</h3>
     <p>
-        <a href="https://github.com/jesusgpa/2020-2021-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web">[Tema 1]</a>
-        <a href="https://github.com/jesusgpa/2020-2021-CSAAI/wiki/Sesion-2-HTML">[Tema 2]</a>
+        <a href="https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web">[Tema 1]</a>
+        <a href="https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-2-HTML">[Tema 2]</a>
     </p>
 </body>
 </html>

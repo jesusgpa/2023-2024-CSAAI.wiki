@@ -156,9 +156,9 @@ Por ejemplo:
 
 Aunque esta práctica no es tan recomendada porque mezcla contenido y estilo, a veces es útil para estilos específicos en casos muy puntuales.
 
-### En la sección <style> en la cabecera dentro del documento HTML
+### En la sección `<style>` en la cabecera dentro del documento HTML
 
-Es posible incluir CSS dentro del propio documento HTML utilizando la etiqueta <style> en la sección <head>. 
+Es posible incluir CSS dentro del propio documento HTML utilizando la etiqueta `<style>` en la sección `<head>`. 
 
 Dentro de esta etiqueta, se pueden escribir las reglas de estilo directamente.
 
@@ -166,7 +166,7 @@ Dentro de esta etiqueta, se pueden escribir las reglas de estilo directamente.
 
 Esta es la forma más común de aplicar estilos CSS. 
 
-Se crea un archivo .css separado que contiene todas las reglas de estilo y luego se enlaza con el HTML utilizando la etiqueta <link> en la sección <head> del documento HTML.
+Se crea un archivo .css separado que contiene todas las reglas de estilo y luego se enlaza con el HTML utilizando la etiqueta `<link>` en la sección `<head>` del documento HTML.
 
 ## Dando estilo en las etiquetas HTML
 

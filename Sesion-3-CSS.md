@@ -77,7 +77,7 @@ Con **CSS** definimos **el estilo** con el que queremos que se **muestre la info
 
 ## Regla de diseño: Separar el contenido del estilo
 
-El **contenido** y el **estilo** son dos cosas completamente diferentes, aunque en el resultado final lo vemos todo junto. 
+El **contenido** y el **estilo** son dos cosas diferentes, aunque están integrados en el resultado final, a la hora de trabajar es una buena práctica mantenerlos separados (excepciones). 
 
 Hacer esta separación tiene las siguientes **ventajas**:
 
@@ -103,7 +103,7 @@ El **estilo** se define dando **valores** a las **propiedades** de los **element
 
 Una propiedad es por ejemplo **color**. 
 
-Así, de manera genérica (luego vemos los detalles), para cambiar el color de la letra de un elemento hay que asignar un valor a la **propiedad color**. 
+Por ejemplo, para cambiar el color de la letra de un elemento hay que asignar un valor a la **propiedad color**. 
 
 Para cambiar su fondo, asignamos un valor a la **propiedad background-color**.
 
@@ -111,6 +111,30 @@ Para cambiar su fondo, asignamos un valor a la **propiedad background-color**.
 color: blue;
 background-color: lightblue;
 ```
+
+Este es un listado de las propiedades que se suelen utilizar para dar formato con css:
+
+* **color**: Cambia el color del texto.
+* **font-family**: Especifica la fuente del texto.
+* **font-size**: Define el tamaño del texto.
+* **font-weight**: Controla el grosor del texto (normal, bold, etc.).
+* **text-align**: Alinea el texto (izquierda, derecha, centrado).
+* **text-decoration**: Aplica decoraciones al texto (subrayado, tachado, etc.).
+* **background-color**: Establece el color de fondo de un elemento.
+* **background-image**: Inserta una imagen de fondo.
+* **border**: Define un borde alrededor de un elemento.
+* **border-radius**: Da esquinas redondeadas a un elemento.
+* **padding**: Espacio entre el borde del elemento y su contenido.
+* **margin**: Espacio entre los bordes del elemento y otros elementos adyacentes.
+* **width**: Ancho del elemento.
+* **height**: Alto del elemento.
+* **display**: Controla cómo se muestra el elemento (block, inline, none, etc.).
+* **position**: Define el método de posicionamiento (static, relative, absolute, fixed).
+* **float**: Permite alinear elementos a la izquierda o a la derecha del contenedor.
+* **z-index**: Define el orden de apilamiento de elementos posicionados.
+* **opacity**: Controla la opacidad del elemento.
+* **transition**: Agrega efectos de transición suaves a las propiedades CSS cuando cambian.
+
 
 **¿Dónde asignamos estos valores del estilo?** 
 

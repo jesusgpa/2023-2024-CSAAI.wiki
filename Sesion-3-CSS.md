@@ -577,7 +577,7 @@ Por último, el estilo del párrafo lo determina el **selector de etiqueta p**, 
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S03/images/Ej1-1-1.png)
 
-# ¡WooClap Time!
+# ¡WooClap Time One!
 
 ## Reglas de aplicación del estilo
 
@@ -1213,6 +1213,7 @@ Aquí puedes encontrar [más información sobre esta propiedad](https://www.w3sc
 
 En estos [tutoriales del w3chool](https://www.w3schools.com/css/css_boxmodel.asp) se puede encontrar más información sobre el **modelo de caja**.
 
+# ¡WooClap Time Two!
 
 # Autor
 

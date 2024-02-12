@@ -236,7 +236,7 @@ En este caso se está usando el fichero [03-hello.css](https://github.com/jesusg
   </body>
 </html>
 ```
-La **hoja de estilo** es la siguiente ([03-hello.css](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/Examples/03-hello.css)):
+La **hoja de estilo** es la siguiente ([03-hello.css](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S03/Examples/03-hello.css)):
 
 ```css
 /* Ejemplo de hoja de estilo */

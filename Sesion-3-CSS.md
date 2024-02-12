@@ -215,7 +215,7 @@ Para cargar la hoja de estilo se usa la **etiqueta link** desde la cabeza del do
 
 Se especifica el archivo mediante el **atributo href**. 
 
-En este caso se está usando el fichero [03-hello.css](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/Examples/03-hello.css)
+En este caso se está usando el fichero [03-hello.css](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S03/Examples/03-hello.css)
 
 ```html
 <!DOCTYPE html>

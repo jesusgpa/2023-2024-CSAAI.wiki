@@ -1188,9 +1188,13 @@ Cuando se establece el tamaño de cualquier objeto mediante las propiedades **wi
 
 El tamaño real será estas dimensiones más el relleno (padding) más el borde.
 
-Esto resulta muy incómodo la mayoría de las veces. 
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S03/images/box-sizing-none.png)
 
-Por eso, este comportamiento se puede cambiar usando la propiedad **box-sizing: border-box;**
+Esto puede resultar confuso, porque nos olvidamos de contar con el margen, o el padding que cambian las dimensiones del elemento.
+
+Una manera sencilla de solucionarlo, y utilizar las dimensiones de manera más intuitiva, es cambiar este comportamiento utilizando la propiedad **box-sizing: border-box;**.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S03/images/box-sizing-border-box.png)
 
 En muchos diseños veréis al comienzo algo como esto:
 
@@ -1200,6 +1204,8 @@ En muchos diseños veréis al comienzo algo como esto:
 }
 ```
 Significa que para **TODOS** los elementos que utiliza este modelo de dimensionado: lo que se especifica es el tamaño exterior (y no el interior).
+
+Por lo tanto, cuando especificamos alto o ancho para un elemento no se ven afectados por el margen o el padding, y mantienen de esta manera sus dimensiones.
 
 Aquí puedes encontrar [más información sobre esta propiedad](https://www.w3schools.com/css/css3_box-sizing.asp)
 

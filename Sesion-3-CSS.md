@@ -81,10 +81,21 @@ El **contenido** y el **estilo** son dos cosas completamente diferentes, aunque 
 
 Hacer esta separación tiene las siguientes **ventajas**:
 
-* Conceptualmente **son cosas diferentes**. Se tratan por separado.
-* **Mayor facilidad** para realizar cambios: se puede añadir contenido sin tener que preocuparse por el formato final.
-* **Independencia** entre los generadores de contenido y los generadores de hoja de estilo. Los expertos en contenido no tiene que saber nada de estio. Y los expertos en estilo no tiene que saber nada del contenido.
-* Posibilidad de mostrar **diferentes representaciones** del mismo contenido (Por ejemplo según el dispositivo usado).
+### Mantenimiento fácil
+
+Al separar el contenido de la presentación, se hace más sencillo realizar cambios en el diseño sin afectar la estructura del contenido. 
+
+Esto significa que puedes actualizar estilos sin tener que revisar todo el HTML, y viceversa.
+
+### Reutilización de código
+
+La separación permite reutilizar los estilos en diferentes partes de un sitio web o aplicación, lo que reduce la duplicación de código y facilita la consistencia visual en todo el proyecto.
+
+### Mejor organización
+
+Mantener el HTML y el CSS separados ayuda a organizar el código de manera más clara y lógica. 
+
+Esto hace que sea más fácil de entender para otros desarrolladores que puedan trabajar en el proyecto en el futuro.
 
 ## Estilo y propiedades
 

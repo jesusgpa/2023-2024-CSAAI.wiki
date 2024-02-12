@@ -214,7 +214,7 @@ Las letras del cuerpo tienen un color por defecto, pero lo hemos cambiado a negr
 
 Esta forma de asignar el estilo directamente desde las etiquetas **NO SE DEBE USAR**. 
 
-Se describe en este apartado para que se conozca la posibilidad, y porque a veces resulta útil para **depurar**, sin embargo **viola** la **regla de diseño principal** de la separación entre estructura y estilo: **NO SE DEBEN MEZCLAR**.
+Se describe en este apartado para que se conozca la posibilidad, y porque a veces resulta útil para **depurar**, sin embargo **va en contra** la **regla de diseño principal** de la separación entre estructura y estilo: **NO SE DEBEN MEZCLAR**.
 
 ## Dando estilo en la cabecera del HTML
 
@@ -262,7 +262,7 @@ Esta otra forma de asignar estilo, aunque es mejor que la anterior opción, TAMB
 
 ## Dando estilo desde una hoja de estilo externa
 
-Esta es la forma buena: utilizar una **hoja de estilo externa**. 
+Esta es la forma correcta: utilizar una **hoja de estilo externa**. 
 
 De esta forma, la separación entre contenido y estilo es muy clara. 
 
@@ -334,9 +334,15 @@ Para esas etiquetas se especifican las **propiedades** de estilo que se quieren 
 
 Al **aplicar** las reglas pueden surgir **dos problemas**:
 
-* Que se apliquen **diferentes reglas** (contradictorias) a los **mismos elementos**. Por ejemplo, que en una regla se diga que la letra de un párrafo es negra y en otra roja. Esto se soluciona conociendo las **prioridades**: Unas reglas tiene más preferencia que otras
+* Que se apliquen **diferentes reglas** (contradictorias) a los **mismos elementos**. 
 
-* Que haya **elementos sin reglas**. En ese caso **heredan** el estilo de otro ámbito.
+Por ejemplo, que en una regla se diga que la letra de un párrafo es negra y en otra roja. 
+
+Esto se soluciona conociendo las **prioridades**: Unas reglas tiene más preferencia que otras.
+
+* Que haya **elementos sin reglas**. 
+
+En ese caso **heredan** el estilo de otro ámbito.
 
 En ambos caso es necesario conocer **las reglas de aplicación del estilo**, para saber qué se aplicará en cada momento.
 
@@ -379,7 +385,7 @@ Como ejemplo usaremos este **fichero HTML**:
 </html>
 ```
 
-y se define su **estilo** en esta hoja. 
+Y se define su **estilo** en esta hoja. 
 
 Se le da un color al fondo y letras del cuerpo, otro a los encabezados H1 y otro a los párrafos.
 
@@ -533,9 +539,9 @@ Dado el siguiente documento **HTML**:
 
   <body>
     <h3 id="unico">Soy único</h3>
-    <h1 class="resaltado">Ola ke ase</h1>
-    <h2 class="resaltado"> css o ke ase</h2>
-    <p>De qué color soy?</p>
+    <h1 class="resaltado">Los amigos no mienten.</h1>
+    <h2 class="resaltado">¡D'Artagnan, mejor no te comas a ningún otro de nuestros amigos!</h2>
+    <p>No puedes deletrear América sin Erica.</p>
   </body>
 </html>
 ```
@@ -569,7 +575,7 @@ Por tanto los encabezados **h1** y **h2** salen en color **naranja**.
 
 Por último, el estilo del párrafo lo determina el **selector de etiqueta p**, que le asigna el color **azul**.
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ej1-1.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S03/images/Ej1-1-1.png)
 
 ## Reglas de aplicación del estilo
 

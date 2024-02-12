@@ -577,6 +577,8 @@ Por último, el estilo del párrafo lo determina el **selector de etiqueta p**, 
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S03/images/Ej1-1-1.png)
 
+# ¡WooClap Time!
+
 ## Reglas de aplicación del estilo
 
 A la hora de **aplicar el estilo**, el navegador sigue las siguientes **reglas de aplicación**. 
@@ -643,7 +645,7 @@ Al renderizar este **HTML** con su hoja de estilo, obtenemos esto:
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R1-1.png)
 
 
-### Regla 2: Inline es INmodificable
+### Regla 2: Inline es Inmodificable
 
 El **estilo** aplicado directamente sobre las **etiquetas HTML**, en el fichero html, tiene **prioridad** sobre el estilo aplicado en la **hoja de estilo**. 
 
@@ -891,7 +893,7 @@ body {
 }
 ```
 
-determinar de qué color se renderizarán los textos **P1**, **P2**, **P3** y **P4**. 
+Determinar de qué color se renderizarán los textos **P1**, **P2**, **P3** y **P4**. 
 
 ¿Cuál sería el color de P4 si se elimina la regla de estilo 1? 
 
@@ -934,13 +936,35 @@ Si se **eliminan** las reglas de estilo 1 y 2, el texto P4 hereda su estilo del 
 
 Todos los **elementos HTML** se tratan como **cajas**, a la hora de renderizarlos. 
 
-Cada caja tiene **4 partes**: el **contenido**, el **relleno** (padding), el **borde** y el **margen**
+Cada caja tiene **4 partes**: el **contenido** (content), el **relleno** (padding), el **borde** (border) y el **margen** (margin).
+
+### Contenido (Content)
+
+La parte central de la caja que contiene el contenido real del elemento, como texto, imágenes u otros elementos HTML.
+
+### Relleno (Padding)
+
+Espacio transparente alrededor del contenido dentro del borde del elemento. 
+
+Se puede establecer con la propiedad CSS padding.
+
+### Borde (Border)
+
+La línea que rodea el contenido y el relleno del elemento. 
+
+Se puede establecer con la propiedad CSS border.
+
+### Margen (Margin)
+
+Espacio transparente fuera del borde del elemento que separa este elemento de otros elementos circundantes. 
+
+Se puede establecer con la propiedad CSS margin.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-01.svg)
 
 Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valores.
 
-### Activando el borde
+## Activando el borde
 
 Como **ejemplo**, vamos a jugar con el **modelo de caja** de un **párrafo**. 
 
@@ -968,7 +992,7 @@ Para el **párrafo** hacemos lo mismo pero **activamos el borde**, y le damos el
 
 ```css
 /* Ponemos a cero todas las propiedades del cuerpo */
-/* Sin marge, sin relleno y sin borde              */
+/* Sin margen, sin relleno y sin borde              */
 body {
   padding: 0px;
   margin: 0px;
@@ -1175,7 +1199,7 @@ En muchos diseños veréis al comienzo algo como esto:
   box-sizing: border-box;
 }
 ```
-Significa que para **TODOS** los elementos se usa este modelo de dimensionado: lo que se especifica es el tamaño exterior (y no el interior).
+Significa que para **TODOS** los elementos que utiliza este modelo de dimensionado: lo que se especifica es el tamaño exterior (y no el interior).
 
 Aquí puedes encontrar [más información sobre esta propiedad](https://www.w3schools.com/css/css3_box-sizing.asp)
 

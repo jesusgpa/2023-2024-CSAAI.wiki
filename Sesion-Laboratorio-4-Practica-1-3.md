@@ -202,7 +202,7 @@ Los navegadores integran herramientas para **trabajar con ficheros HTML** y para
 
 Vamos a comprobarlo. 
 
-Abrimos el fichero **box-test7.html** que contiene la última versión del ejemplo del modelo de cajas que usamos en la [sesión de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S3:-CSS#modelo-de-caja). 
+Abrimos el fichero **box-test7.html** que contiene la última versión del ejemplo del modelo de cajas que usamos en la [sesión de teoría](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-3-CSS#modelo-de-caja). 
 
 Se reproducen aquí el fichero **html** y el **css**
 
@@ -312,7 +312,7 @@ De esta forma podemos trabajar en **paralelo** con el **VSCode** y el **navegado
 
 ## ¡A practicar!
 
-Para practicar con **CSS** haz desde cero los ejemplos mostrados en la [sesión 3 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S3:-CSS). Guárdalos en **ficheros independientes** y súbelos al **directorio P1/S3** de tus prácticas. 
+Para practicar con **CSS** haz desde cero los ejemplos mostrados en la [sesión 3 de teoría](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-3-CSS). Guárdalos en **ficheros independientes** y súbelos al **directorio P1/S3** de tus prácticas. 
 
 Comprueba su funcionamiento con la **previsualización** de VSCode y **súbelos** al repositorio
 
@@ -325,7 +325,7 @@ Ya tienes todos los ingredientes.
 
 ## Práctica recomendada
 
-- [ ] Haz los ejemplos de la [sesión 3 de teoría](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-3-CSS) en P1/S3
+- [ ] Haz los ejemplos de la [sesión 3 de teoría](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-3-CSS) en P1/S3
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
 - [ ] Continua trabajando en tu práctica del CV
 

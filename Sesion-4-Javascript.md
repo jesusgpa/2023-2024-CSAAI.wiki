@@ -35,16 +35,42 @@
 
 ## Introducción
 
-Vamos a aprender Javascript. 
+JavaScript es un lenguaje de programación de alto nivel que se utiliza principalmente en el desarrollo web. 
 
-Es un **lenguaje de programación** que nos permite **interactuar** con los objetos definidos en nuestros **documentos HTML**
+Es un lenguaje interpretado, lo que significa que el código se ejecuta línea a línea en tiempo de ejecución por un motor JavaScript, que generalmente está integrado en los navegadores web modernos.
+
+JavaScript se utiliza para **añadir interactividad a las páginas web**, permitiendo a los desarrolladores crear aplicaciones web dinámicas y sofisticadas. 
+
+Con JavaScript permite implementar las siguientes acciones:
+
+* Manipular el contenido de una página web.
+* Responder a eventos del usuario. 
+* Realizar validaciones de formularios. 
+* Enviar y recibir datos del servidor de forma asíncrona (mediante AJAX).
+* Crear animaciones.
+
+JavaScript también se puede utilizar en otros entornos, como el desarrollo de aplicaciones móviles (usando frameworks como React Native o Ionic), desarrollo de servidores (con Node.js), desarrollo de extensiones para navegadores, desarrollo de juegos, y en muchos otros campos de la programación.
+
+En esta asignatura lo vamos a utilizar sobre todo para **interactuar** con los objetos definidos en nuestros **documentos HTML**.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-01.svg)
+
+JavaScript es un lenguaje de programación de alto nivel con una sintaxis influenciada por los lenguajes C y Java, aunque no está relacionado con Java en términos de diseño o funcionalidad. 
+
+Fue creado por Brendan Eich en 1995 mientras trabajaba en Netscape Communications Corporation y se introdujo inicialmente como un lenguaje de secuencias de comandos para navegadores web.
+
+En 1997, JavaScript se estandarizó bajo el nombre de ECMAScript, estableciendo las especificaciones del lenguaje. 
+
+Desde entonces, ha evolucionado mucho, con múltiples versiones de ECMAScript que han introducido nuevas características y mejoras al lenguaje.
+
+JavaScript se ha convertido en uno de los lenguajes de programación más populares y ampliamente utilizados en el mundo del desarrollo web. 
+
+Según el informe Octoverse de 2023 de GitHub, JavaScript ocupaba el primer lugar en la lista de los lenguajes más utilizados en la plataforma, lo que refleja su importancia y prevalencia en la comunidad de desarrollo de software.
 
 * Sintaxis derivada de C y Java. No tiene nada que ver con Java.
 * Aparición 1995. Netscape. Lenguaje de scripts para navegadores.
 * 1997 sale el primer estándar: ECMAScript. 
-* Javascript está en el top 1 de lenguajes más usados, en github ([Octoverse, 2021](https://octoverse.github.com/))
+* Javascript está en el top 1 de lenguajes más usados, en github ([Octoverse, 2023](https://octoverse.github.com/))
 
 ## Usos de Javascript
 

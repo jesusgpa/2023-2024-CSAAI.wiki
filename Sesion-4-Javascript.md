@@ -469,8 +469,7 @@ Al **ejecutarlo** en el navegador y **abrir la consola** vemos estos:
 
 ## Accediendo a los elementos HTML
 
-Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [DOM]
-(https://es.wikipedia.org/wiki/Document_Object_Model): **Modelo de Objetos del documento**. 
+Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model): **Modelo de Objetos del documento**. 
 
 Accedemos a ellos mediante el objeto `document` que tenemos disponible. 
 
@@ -604,7 +603,11 @@ El **código HTML** es el siguiente (es similar al del ejemplo 5)
 </html>
 ```
 
-El **código javascript** es el siguiente. Definimos la función **manejador_parrafo()** para que se ejecute con cada click de ratón. En el **main()** configuramos el manejador.
+El **código javascript** es el siguiente. 
+
+Definimos la función **manejador_parrafo()** para que se ejecute con cada click de ratón. 
+
+En el **main()** configuramos el manejador.
 
 ```javascript
 //-- Manejador del evento clic sobre el párrafo test

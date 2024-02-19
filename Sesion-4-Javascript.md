@@ -137,11 +137,25 @@ Esto se logra encapsulando una aplicación web dentro de un contenedor de aplica
 
 En esta asignatura nos centraremos en usar **JS** para desarrollar la **parte del cliente** y crear **páginas web interactivas**. 
 
-Todos nuestros programas JS están asociados a un **fichero HTML** y **SIEMPRE SE EJECUTARÁN EN EL NAVEGADOR**.
+### Programas JavaScript asociados con archivos HTML
 
-Cuando desarrollamos programas en Javascript para las páginas web, **trabajamos en local**. 
+Todos los programas JavaScript están asociados con un archivo HTML. 
 
-Los **ficheros** están en nuestro **ordenador local** y el navegador los carga desde nuestro disco duro, en vez de hacer peticiones al servidor.
+Este archivo HTML actúa como la estructura base de la página web y puede contener referencias a uno o más archivos JavaScript que proporcionan la **funcionalidad interactiva**.
+
+### Ejecución en el navegador
+
+Los programas JavaScript siempre se ejecutan en el navegador del cliente. 
+
+Esto significa que el código JavaScript se interpreta y se ejecuta en el entorno del navegador web del usuario, lo que permite que la página web sea dinámica e interactiva.
+
+### Desarrollo local
+
+Durante el desarrollo, los archivos HTML y JavaScript residen en el ordenador local. 
+
+El navegador carga estos archivos directamente desde el disco duro del desarrollador en lugar de hacer peticiones al servidor web. 
+
+Esto facilita el proceso de desarrollo y depuración, ya que los cambios en el código pueden verse inmediatamente al actualizar la página en el navegador.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-03.svg)
 
@@ -153,10 +167,30 @@ Cuando se ejecutan nuestro programas tenemos **acceso directo** (sin tener que i
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-05.svg)
 
-* **Consola básica**. Objeto `console`. Nos permite escribir mensajes en la consola.
-* **Interfaz gráfica del navegador**. Objeto `window`. Nos permite acceder a la interfaz gráfica del navegador. Por ejemplo para lanzar una ventana nuevo (pop-up).
-* **Recursos del navegador**. Objeto `navigator`. A través de este objeto podemos saber qué elementos están disponibles: sistema de almacenamiento local, webworkers, posicionamiento...
-* **Interfaz con documento HTML**. Objeto `document`: Nodo raíz de nuestro documento HTML. A través de una API accedemos a todos los elementos del DOM (Document Object Model)
+
+### Objeto `console`: **Consola básica**
+
+Este objeto proporciona métodos para interactuar con la consola del navegador, como `log()`, `warn()`, `error()`, entre otros. 
+
+Se utiliza para imprimir mensajes de depuración, advertencias o errores durante el desarrollo de la aplicación.
+
+### Objeto `window`: **Interfaz gráfica del navegador**
+
+Este objeto representa la ventana del navegador y proporciona acceso a la interfaz gráfica del mismo. 
+
+A través de este objeto, se pueden realizar acciones como abrir nuevas ventanas o pestañas, redirigir a otras páginas web, manipular el tamaño y la posición de la ventana del navegador, entre otros.
+
+### Objeto `navigator`: **Recursos del navegador**
+
+Este objeto proporciona información sobre el navegador en el que se está ejecutando el código JavaScript. Permite acceder a detalles como el agente de usuario, la ubicación geográfica del usuario, el soporte para características específicas, entre otros.
+
+### Objeto `document`: **Interfaz con el documento HTML**
+
+Este objeto representa el documento HTML cargado en el navegador y proporciona acceso al DOM (Document Object Model). 
+
+A través de este objeto, se puede acceder y manipular los elementos HTML de la página, como elementos de formulario, imágenes, enlaces, etc. 
+
+La manipulación del DOM es fundamental para crear páginas web interactivas y dinámicas.
 
 ## Programa Hola Mundo
 

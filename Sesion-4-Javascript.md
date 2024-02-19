@@ -218,9 +218,9 @@ Ahí escribimos nuestro código javascript para probarlo.
 
 Existen **tres formas** de enlazar nuestro código javascript con el HTML.
 
-#### Desde las etiquetas HTML
+### Desde las etiquetas HTML
 
-El código javascript lo podemos empotrar directamente en las etiquetas HTML. 
+El código javascript lo podemos incrustar directamente en las etiquetas HTML. 
 
 Por un lado podemos **ejecutar el código** cuando ocurra un **evento**, como un **clic** de ratón (onclick). 
 
@@ -469,7 +469,8 @@ Al **ejecutarlo** en el navegador y **abrir la consola** vemos estos:
 
 ## Accediendo a los elementos HTML
 
-Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model): **Modelo de Objetos del documento**. 
+Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [DOM]
+(https://es.wikipedia.org/wiki/Document_Object_Model): **Modelo de Objetos del documento**. 
 
 Accedemos a ellos mediante el objeto `document` que tenemos disponible. 
 
@@ -477,13 +478,52 @@ Este objeto tiene una serie de **métodos** para localizar los elementos de nues
 
 Estos son algunos ejemplos:
 
-* **document.getElementById(id)**: Obtener el elemento cuyo identificador es id. Devuelve un único elemento, ya que este identificador debe ser único.
-* **document.getElementsByClassName(nombre)**: Obtener un array con todos los elementos que pertenecen a la clase nombre.
-* **document.getelementsByTagName(nombre)**: Obtener un array con todos los elementos que tienen un nombre de etiqueta igual al indicado.
+### `document.getElementById(id)`
+
+Este método devuelve el elemento del DOM que tiene el atributo `id` con el valor especificado. 
+
+Dado que los identificadores deben ser únicos en un documento HTML, este método devuelve solo un elemento. 
+
+Por ejemplo, si tienes un elemento `<div id="miDiv">`, puedes obtenerlo usando `document.getElementById('miDiv')`.
+
+### `document.getElementsByClassName(nombre)`
+
+Este método devuelve una lista (o "array-like") de todos los elementos en el documento que tienen la clase CSS especificada. 
+
+Si varios elementos tienen la misma clase, todos se incluirán en la lista. 
+
+Por ejemplo, `document.getElementsByClassName('miClase')` devolverá una lista de todos los elementos que tienen la clase CSS "miClase".
+
+### `document.getElementsByTagName(nombre)`
+
+Este método devuelve una lista (o "array-like") de todos los elementos en el documento que tienen el nombre de etiqueta especificado. 
+
+Por ejemplo, `document.getElementsByTagName('div')` devolverá una lista de todos los elementos `<div>` en el documento.
+
+## Algunos de los métodos más utilizados para acceder al DOM con JavaScript
+
+Este es un listado de algunos de los métodos más comunes para acceder y manipular el **DOM** utilizando JavaScript:
+
+* `document.getElementById(id)`: Devuelve el elemento del DOM que tiene el atributo `id` con el valor especificado.
+* `document.getElementsByClassName(nombre)`: Devuelve una lista de elementos en el documento que tienen la clase CSS especificada.
+* `document.getElementsByTagName(nombre)`: Devuelve una lista de elementos en el documento que tienen el nombre de etiqueta especificado.
+* `document.querySelector(selector)`: Devuelve el primer elemento que coincida con el selector CSS especificado. Si no se encuentra ningún elemento, devuelve `null`.
+* `document.querySelectorAll(selector)`: Devuelve una lista de todos los elementos que coinciden con el selector CSS especificado.
+* `parentNode.childNodes`: Devuelve una colección de nodos secundarios de un nodo padre en forma de una NodeList.
+* `parentNode.firstChild`: Devuelve el primer hijo del nodo especificado en el árbol DOM.
+* `parentNode.lastChild`: Devuelve el último hijo del nodo especificado en el árbol DOM.
+* `element.innerHTML`: Obtiene o establece la representación HTML del contenido interno de un elemento.
+* `element.innerText`: Obtiene o establece el texto contenido por el elemento, eliminando cualquier formato de HTML.
+* `element.setAttribute(nombre, valor)`: Establece el valor de un atributo en un elemento.
+* `element.getAttribute(nombre)`: Devuelve el valor de un atributo especificado en un elemento.
+
+Hay muchos más disponibles, pero estos son un buen punto de partida para comenzar a trabajar con JavaScript en la manipulación del DOM.
 
 ### Ejemplo 5: Leyendo un párrafo
 
-Partimos de este **fichero HTML** donde hay un párrafo identificado como "test". Vamos a leerlo desde javascript
+Partimos de este **fichero HTML** donde hay un párrafo identificado como "test". 
+
+Vamos a leerlo desde javascript.
 
 ```html
 <!DOCTYPE html>

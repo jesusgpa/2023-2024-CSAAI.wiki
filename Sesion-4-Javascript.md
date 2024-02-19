@@ -74,11 +74,34 @@ Según el informe Octoverse de 2023 de GitHub, JavaScript ocupaba el primer luga
 
 ## Usos de Javascript
 
-Hay un **núcleo de js** común a todos los usos: la propia definición del lenguaje ([ECMAscript](https://en.wikipedia.org/wiki/ECMAScript))
+JavaScript tiene un **núcleo común** que se define por las especificaciones de [ECMAscript](https://en.wikipedia.org/wiki/ECMAScript), independientemente de cómo se utilice. 
 
-Los **usos** son:
+### JS en cliente
 
-* **JS en cliente**. Se ejecuta en el navegador
+Estas son algunas de las formas en las que se usa **JavaScript en el cliente**, dentro del navegador:
+
+### Interactuar con el navegador
+
+JavaScript se utiliza para interactuar con el navegador web en el que se está ejecutando. 
+
+Esto incluye acciones como abrir nuevas ventanas o pestañas, cambiar el tamaño y la posición de la ventana del navegador, y controlar la navegación hacia adelante y hacia atrás en el historial del navegador.
+
+### Interactuar con los documentos HTML
+
+JavaScript se utiliza para manipular los elementos HTML en una página web. 
+
+Esto incluye agregar, eliminar o modificar elementos HTML, cambiar estilos CSS, y actualizar el contenido de la página dinámicamente.
+
+### Dibujar en la página
+
+JavaScript se puede utilizar para crear gráficos y dibujos en una página web utilizando tecnologías como el elemento canvas de HTML5 o bibliotecas como D3.js.
+
+### Ejecución de código dentro del navegador
+
+El código JavaScript se ejecuta directamente dentro del navegador del usuario, lo que permite que las aplicaciones web sean interactivas y respondan a las acciones del usuario sin necesidad de comunicarse constantemente con el servidor.
+
+JavaScript en el cliente se utiliza para crear experiencias web dinámicas y ricas, permitiendo a los desarrolladores crear aplicaciones web interactivas que respondan a las acciones del usuario en tiempo real.
+
   * Interactuar con el navegador.
   * Interactuar con los documentos HTML.
   * Dibujar en la página.
@@ -86,19 +109,29 @@ Los **usos** son:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-02.svg)
 
-* **JS en servidor**: node.js. 
+### JavaScript en el servidor con Node.js
 
-Es un lenguaje que se **ejecuta sobre la máquina** (y por tanto se tiene acceso a todos los recursos). 
+Node.js es un entorno de ejecución de JavaScript del lado del servidor que permite a los desarrolladores crear aplicaciones web utilizando JavaScript en el servidor. 
 
-Esto se ve en la asignatura [Laboratorio de Tecnologías Audiovisuales en la Web](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki) en cuarto curso. 
+Con Node.js, el código JavaScript se ejecuta directamente en la máquina del servidor, lo que da acceso a los recursos del sistema operativo y la capacidad de realizar tareas del lado del servidor, como interactuar con bases de datos, manipular archivos y realizar operaciones de red. 
 
-Es similar a ejecutar programas en otro lenguaje, como por ejemplo python.
+Esto hace que sea posible construir aplicaciones web completas utilizando JavaScript tanto en el cliente como en el servidor. 
+
+Node.js es similar a ejecutar programas en otros lenguajes de programación, como **Python**.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-04.svg)
 
-* **Programas de ordenador con interfaz web**: [electron](https://electronjs.org/). 
+Esto se ve en la asignatura **Laboratorio de Tecnologías Audiovisuales en la Web** en cuarto curso. 
 
-Aplicaciones multiplataforma (que en realidad son webs locales).
+### Programas de ordenador con interfaz web utilizando Electron
+
+Electron es un framework de código abierto que permite a los desarrolladores crear aplicaciones de escritorio multiplataforma utilizando tecnologías web estándar como HTML, CSS y JavaScript. 
+
+Con Electron, es posible crear aplicaciones de escritorio que se ejecutan en Windows, macOS y Linux utilizando las mismas tecnologías que se utilizan para construir aplicaciones web. 
+
+Esto se logra encapsulando una aplicación web dentro de un contenedor de aplicación de escritorio y proporcionando acceso a las API del sistema operativo a través de Node.js. 
+
+[Electron](https://electronjs.org/) permite crear aplicaciones de escritorio que en realidad son aplicaciones web locales, lo que facilita el desarrollo de aplicaciones multiplataforma con una única base de código.
 
 ## JS en el cliente
 

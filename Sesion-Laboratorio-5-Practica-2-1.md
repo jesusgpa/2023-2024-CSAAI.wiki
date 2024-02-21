@@ -1,7 +1,7 @@
 # Sesión Laboratorio 5: Práctica 2-1
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 23 de Febrero de 2023
+* **Fecha**: Jueves 22 de Febrero de 2024
 * **Objetivos de la sesión**:
   * Enunciado de la práctica 2
   * Toma de contacto con Javascript
@@ -134,12 +134,12 @@ Para mostrar su uso vamos a usar esta **página HTML**, que guardamos en el **fi
  Y su correspondiente Javascript en el **fichero Ej-10.js**
 
 ```js
-console.log("Ejecutnado JS...");
+console.log("Ejecutando JS...");
 
 //-- Obtener el párrafo
 const test = document.getElementById('test');
 
-//-- Funcion de retrollamada de la pulsación del párrafo
+//-- Función de retrollamada de la pulsación del párrafo
 test.onclick = () => {
     console.log("Click!");
 

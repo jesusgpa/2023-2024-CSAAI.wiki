@@ -250,7 +250,7 @@ Modifica el programa anterior para que se añada un '1' al final del párrafo ca
 
 Coloca otro botón y haz que se añada otro número diferente al pulsarlo (por ejemplo el 2). 
 
-### Atención recurso: Dale estilo a tus botones
+## Atención recurso: Dale estilo a tus botones
 
 ```css
 button {
@@ -262,6 +262,159 @@ button {
     cursor: pointer;
     font-family: Fredoka;
     font-size: 18pt;
+}
+```
+
+## Extra 3: Responsive Flex Box
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L05/Images/responsive-flex-box.png)
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Grid</title>
+
+    <link rel="stylesheet" href="responsive-grid.css">
+</head>
+<body>
+    <div class="wrapper">
+
+        <header>
+          <h1>Flexbox Demo Series</h1>
+          <h2>Responsive Grid</h2>
+        </header>
+        
+        <main>
+      
+          <p>A responsive grid made with flexbox <em>without</em> media query breakpoints.</p> 
+          <p>Each grid item has a minimum width determined by the <code>flex-basis</code> value. </p>
+          <p>The <code>flex-wrap: wrap</code> property on the parent wraps grid items when the total width of the items in the row exceeds the width of the parent.</p>
+      
+              <div class="flex-grid">
+                <div class="flex-grid-item">navy</div>
+                <div class="flex-grid-item">blue</div>
+                <div class="flex-grid-item">aqua</div>
+                <div class="flex-grid-item">teal</div>
+                <div class="flex-grid-item">olive</div>
+                <div class="flex-grid-item">green</div>
+                <div class="flex-grid-item">lime</div>
+                <div class="flex-grid-item">yellow</div>
+                <div class="flex-grid-item">orange</div>
+                <div class="flex-grid-item">red</div>
+                <div class="flex-grid-item">maroon</div>
+                <div class="flex-grid-item">fuschia</div>
+                <div class="flex-grid-item">purple</div>
+                <div class="flex-grid-item">black</div>
+                <div class="flex-grid-item">grey</div>
+                <div class="flex-grid-item">silver</div>
+                <div class="flex-grid-item blank"></div>
+                <div class="flex-grid-item blank"></div>
+                <div class="flex-grid-item blank"></div>
+                <div class="flex-grid-item blank"></div>
+                <div class="flex-grid-item blank"></div>
+              </div>
+          
+        </main>
+      </div>    
+</body>
+</html>
+```
+
+```css
+.flex-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.flex-grid-item {
+  height: 80px;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 33.3333%;
+  flex-basis: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blank {
+  height: 0;
+}
+
+/* colors by clrs.cc*/
+.flex-grid-item:nth-child(1) {
+  background-color: #001f3f;
+  color: white;
+}
+
+.flex-grid-item:nth-child(2) {
+  background-color: #0074D9;
+  color: white;
+}
+
+.flex-grid-item:nth-child(3) {
+  background-color: #7FDBFF;
+}
+
+.flex-grid-item:nth-child(4) {
+  background-color: #39CCCC;
+}
+
+.flex-grid-item:nth-child(5) {
+  background-color: #3D9970;
+  color: white;
+}
+
+.flex-grid-item:nth-child(6) {
+  background-color: #2ECC40;
+}
+
+.flex-grid-item:nth-child(7) {
+  background-color: #01FF70;
+}
+
+.flex-grid-item:nth-child(8) {
+  background-color: #FFDC00;
+}
+
+.flex-grid-item:nth-child(9) {
+  background-color: #FF851B;
+}
+
+.flex-grid-item:nth-child(10) {
+  background-color: #FF4136;
+  color: white;
+}
+
+.flex-grid-item:nth-child(11) {
+  background-color: #85144b;
+  color: white;
+}
+
+.flex-grid-item:nth-child(12) {
+  background-color: #F012BE;
+  color: white;
+}
+
+.flex-grid-item:nth-child(13) {
+  background-color: #B10DC9;
+  color: white;
+}
+
+.flex-grid-item:nth-child(14) {
+  background-color: #111;
+  color: white;
+}
+
+.flex-grid-item:nth-child(15) {
+  background-color: #aaa;
+}
+
+.flex-grid-item:nth-child(16) {
+  background-color: #ddd;
 }
 ```
 

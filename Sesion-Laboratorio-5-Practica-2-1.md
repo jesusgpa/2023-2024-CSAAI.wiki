@@ -248,7 +248,7 @@ Coloca otro botón y haz que se añada otro número diferente al pulsarlo (por e
 
 ## Ejercicios recomendados
 
-- [ ] Haz los ejemplos de la [sesión 4 de teoría](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-4-Javascript) en P2/S4
+- [ ] Haz los ejemplos de la [sesión 4 de teoría](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-4-Javascript) en P2/S4
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
 - [ ] Haz el ejemplo 10
 - [ ] Haz los ejercicios del 1 al 4 propuestos en la práctica

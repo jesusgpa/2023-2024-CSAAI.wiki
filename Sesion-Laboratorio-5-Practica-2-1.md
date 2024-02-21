@@ -265,6 +265,140 @@ button {
 }
 ```
 
+## Extra 1: Flexbox sticky sidebar responsive
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L05/Images/flexbox-sticky-sidebar-responsive.png)
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticky Sidebar Responsive</title>
+
+   <!-- Hoja de estilo -->
+   <link rel="stylesheet" href="sticky-sidebar-responsive.css">    
+
+</head>
+<body>
+
+<header>
+    <h1>Responsive Sticky sidebar CSS</h1>
+</header>
+
+<main id="content">
+
+    <aside>
+        <h2>Sidebar</h2>
+    </aside>    
+
+    <article>
+        <h2>Article Content</h2>
+    </article>
+
+</main>
+
+<footer>
+    <h2>Footer</h2>
+</footer>
+
+</body>
+
+</html>
+```
+
+```css
+* {
+  box-sizing: border-box;
+}
+
+main {
+  max-width: 1000px;
+  margin: 80px auto;
+  display: flex;
+  flex-flow: row wrap;
+}
+
+article {
+  background-color: rgba(50, 255, 50, 0.3);
+  height: 2000px;
+  padding: 40px;
+  flex: 1 1 70%;
+}
+
+aside {
+  background-color: rgba(50, 50, 255, 0.3);
+  height: 300px;
+  padding: 40px;
+  flex: 1 1 30%;
+  min-width: 300px;
+  top: 0;
+  position: sticky;
+  align-self: flex-start;
+}
+
+* {
+  font: 400 16px/1.15 Arial;
+  margin: 0;
+}
+
+header {
+  max-width: 1200px;
+  margin: 80px auto;
+  background-color: rgba(255, 255, 50, 0.3);
+  padding: 40px;
+}
+
+header h1 {
+  font-size: 3rem;
+}
+
+footer {
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 40px;
+  height: 900px;
+  background-color: rgba(255, 50, 50, 0.3);
+}
+
+h2 {
+  font-size: 2rem;
+}
+```
+
+Flexbox (Flexible Box Layout) es un modelo de diseño en CSS que permite a los elementos dentro de un contenedor distribuirse dinámicamente según el espacio disponible y las reglas de alineación y orden especificadas. 
+
+Flexbox se utiliza principalmente para crear diseños de página web más flexibles y adaptables, especialmente en lo que respecta a las disposiciones de elementos en una sola dimensión (fila o columna).
+
+Con Flexbox, puedes especificar cómo se deben distribuir y alinear los elementos dentro de un contenedor, así como controlar el tamaño de los elementos y su orden dentro del diseño. 
+
+Esto hace que sea mucho más fácil crear diseños complejos y adaptables sin depender tanto de trucos de diseño complicados o cálculos tediosos.
+
+### Contenedor flexible
+
+El contenedor (o flex container) define el contexto para los elementos hijos (o flex items) y puede ser configurado para distribuir los elementos en una fila o columna, controlar el espaciado entre los elementos, y manejar cómo se ajustan y cambian de tamaño los elementos dentro del contenedor.
+
+### Distribución de espacio flexible
+
+Flexbox proporciona formas flexibles de distribuir el espacio disponible entre los elementos, permitiendo que se expandan, contraigan o mantengan un tamaño específico según las necesidades del diseño.
+
+### Alineación de elementos
+
+Flexbox facilita la alineación de elementos dentro del contenedor en el eje principal (ya sea horizontal o vertical) y en el eje transversal, lo que permite un control preciso sobre la disposición de los elementos dentro del diseño.
+
+### Reordenamiento de elementos
+
+Los elementos pueden ser reorganizados fácilmente dentro del contenedor sin necesidad de cambiar el orden en el HTML, lo que proporciona una mayor flexibilidad para adaptarse a diferentes diseños y tamaños de pantalla.
+
+
+Flexbox es una herramienta de diseño en CSS que simplifica la creación de diseños web flexibles y responsive, permitiendo a los desarrolladores crear interfaces de usuario más dinámicas y atractivas.
+
+Si quieres saber más, aquí tienes una guía completa.
+
+### [Guía completa Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
 ## Extra 3: Responsive **Flexbox** Grid
 
 Utilizando la propiedad CSS Flexbox para crear un sistema de rejilla adaptable y flexible.
@@ -272,7 +406,6 @@ Utilizando la propiedad CSS Flexbox para crear un sistema de rejilla adaptable y
 Flexbox es un modelo de diseño en CSS que permite a los elementos dentro de un contenedor distribuirse dinámicamente según el espacio disponible y las reglas de alineación y orden especificadas. 
 
 Al combinar Flexbox con un sistema de rejilla, puedes crear diseños de página web que se ajusten y respondan de manera fluida a diferentes tamaños de pantalla y dispositivos.
-
 
 ### Adaptabilidad
 
@@ -291,7 +424,7 @@ Flexbox proporciona una gran flexibilidad en la alineación y distribución de e
 En comparación con otros métodos de diseño de rejillas, Flexbox tiende a requerir menos código para lograr diseños complejos y adaptables.
 
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L05/Images/responsive-flex-box.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L05/Images/responsive-flexbox.png)
 
 ```html
 <!DOCTYPE html>

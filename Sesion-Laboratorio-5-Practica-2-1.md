@@ -216,7 +216,7 @@ En esta **animación** se muestra el proceso completo:
 
 ## ¡A practicar!
 
-Para practicar con **Javascript** haz desde cero los ejemplos mostrados en la [sesión 4 de teoría](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-4-Javascript). 
+Para practicar con **Javascript** haz desde cero los ejemplos mostrados en la [sesión 4 de teoría](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-4-Javascript). 
 
 Guárdalos en **ficheros independientes** y sitúalos en el **directorio P2/S4** de tus prácticas. 
 

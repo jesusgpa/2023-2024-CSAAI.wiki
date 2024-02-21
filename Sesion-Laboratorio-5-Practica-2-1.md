@@ -228,7 +228,7 @@ Comprueba también el ejemplo 10 mostrado en esta sesión y practica con el depu
 
 ## Ejercicios útiles para la práctica 2 ¡BOOM!
 
-Para seguir avanzando se proponen los siguientes **ejercicios**:
+Para dar los primeros pasos con la práctica 2, y seguir practicando, haremos juntos en clase los siguientes **ejercicios**:
 
 ### Ejercicio 1: Botón
 

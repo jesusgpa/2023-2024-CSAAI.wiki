@@ -250,6 +250,21 @@ Modifica el programa anterior para que se añada un '1' al final del párrafo ca
 
 Coloca otro botón y haz que se añada otro número diferente al pulsarlo (por ejemplo el 2). 
 
+### Atención recurso: Dale estilo a tus botones
+
+```css
+button {
+    background: #282A3A;
+    color: #FFF;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: 0;
+    cursor: pointer;
+    font-family: Fredoka;
+    font-size: 18pt;
+}
+```
+
 <!-- Esto todavía no es una calculadora, pero se va acercando 🙂 -->
 
 ## Ejercicios recomendados

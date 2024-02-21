@@ -226,6 +226,8 @@ Comprueba su funcionamiento y estúdialos.
 
 Comprueba también el ejemplo 10 mostrado en esta sesión y practica con el depurador.
 
+## Ejercicios útiles para la práctica 2 ¡BOOM!
+
 Para seguir avanzando se proponen los siguientes **ejercicios**:
 
 ### Ejercicio 1: Botón
@@ -233,6 +235,10 @@ Para seguir avanzando se proponen los siguientes **ejercicios**:
 Coloca un botón y haz que se imprima un mensaje en la consola cada vez que se pulse.
 
 ### Ejercicio 2: Botón y párrafo
+
+Un display, es un dispositivo que utilizamos para visualizar algo.
+
+Coloca un display en tu documento html, vale con añadir un párrafo html `<p>Display Boton 1</p>`.
 
 Modifica el programa anterior para que se imprima un mensaje en un párrafo HTML.
 

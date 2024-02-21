@@ -77,7 +77,7 @@ Algunas propuestas de mejora son:
 
 La **consola del navegador** nos permite **ver el contenido** de todos los **elementos** creados y **modificar** sus valores. 
 
-Vamos a probar el [Ejemplo 5 de la sesión S4](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-4-Javascript#ejemplo-5-leyendo-un-p%C3%A1rrafo)
+Vamos a probar el [Ejemplo 5 de la sesión S4](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-4-Javascript#ejemplo-5-leyendo-un-p%C3%A1rrafo)
 
 Abrimos la consola del navegador (Ctrl-Shift-K) y tecleamos `test`
 

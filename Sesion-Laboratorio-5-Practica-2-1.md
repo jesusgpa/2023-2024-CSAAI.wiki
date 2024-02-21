@@ -265,7 +265,31 @@ button {
 }
 ```
 
-## Extra 3: Responsive Flex Box
+## Extra 3: Responsive **Flexbox** Grid
+
+Utilizando la propiedad CSS Flexbox para crear un sistema de rejilla adaptable y flexible.
+
+Flexbox es un modelo de diseño en CSS que permite a los elementos dentro de un contenedor distribuirse dinámicamente según el espacio disponible y las reglas de alineación y orden especificadas. 
+
+Al combinar Flexbox con un sistema de rejilla, puedes crear diseños de página web que se ajusten y respondan de manera fluida a diferentes tamaños de pantalla y dispositivos.
+
+
+### Adaptabilidad
+
+Los elementos dentro del grid pueden reorganizarse automáticamente para adaptarse a diferentes tamaños de pantalla, lo que proporciona una experiencia de usuario consistente en dispositivos móviles, tabletas y computadoras de escritorio.
+
+### Flexibilidad
+
+Los elementos pueden expandirse o contraerse dinámicamente para aprovechar el espacio disponible, lo que permite diseños más fluidos y atractivos.
+
+### Control de alineación y distribución
+
+Flexbox proporciona una gran flexibilidad en la alineación y distribución de elementos dentro del grid, lo que permite un control preciso sobre la apariencia y la disposición del diseño.
+
+### Menos código
+
+En comparación con otros métodos de diseño de rejillas, Flexbox tiende a requerir menos código para lograr diseños complejos y adaptables.
+
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L05/Images/responsive-flex-box.png)
 

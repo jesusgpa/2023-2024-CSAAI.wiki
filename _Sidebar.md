@@ -9,8 +9,8 @@
 * [S2: HTML I](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-2-HTML)
 * [S3: CSS](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-3-CSS)
 * [S4: Javascript I](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-4-Javascript)
+* [S5: Javascript II](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-5-Javascript-II)
 <!--
-* [S5: Javascript II](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-5-Javascript-II)
 * [S6: Animaciones 2D](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones)
 * [S7: HTML II](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-7-HTML-Parte-2)
 * [S8: Codif. Multimedia I](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-8-Codificacion-Multimedia-I)
@@ -37,8 +37,8 @@
 
 
 * [L5: Probando Javascript](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-5-Practica-2-1) 
+* [L6: Una calculadora simple](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-6-Practica-2-2)  
 <!--
-* [L6: Una calculadora simple](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-6-Practica-2-2)  
 * [L7: Tips & Code Snippets](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-7-Practica-2-3)
 -->
 

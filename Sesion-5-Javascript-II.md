@@ -43,7 +43,7 @@ Aprenderemos **conceptos de javascript** mediante **ejemplos** que iremos poco a
 
 Vamos a hacer un programa en javascript que lleve la **cuenta** de las veces que hacemos **clic** sobre un **botón**.
 
-### Ejemplo 1: Contador de pulsaciones de un botón
+## Ejemplo 1: Contador de pulsaciones de un botón
 
  En el fichero **HTML** tenemos un párrafo que hace las veces de **display**, y un **botón** para incrementar el contador
 
@@ -105,7 +105,100 @@ Y en esta **animación** lo vemos en **acción**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-02.gif)
 
-### Ejemplo 2: Añadiendo los clics al párrafo
+
+## Cambiando de color
+
+Este ejemplo es similar al anterior, y lo que hacemos es cambiar el color del div al pulsar el botón.
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cambiar Color</title>
+
+  <link rel="stylesheet" href="color-change.css">
+
+  <script src="color-change.js" defer></script>
+</head>
+<body>
+  <div id="elemento"></div>
+  <button id="boton">Cambiar Color</button>
+</body>
+</html>
+```
+
+```css
+#elemento { 
+    width: 100px; 
+    height: 100px; 
+    background-color: red; 
+}
+```
+
+```js
+console.log("Ejecutando JS...");
+
+const elemento = document.getElementById("elemento");
+const boton = document.getElementById("boton");
+
+boton.onclick = () => {
+  console.log("Clic!");
+
+  //-- Cambiar color
+  elemento.style.backgroundColor = "blue";
+}
+```
+
+## Validar formulario
+
+En este ejemplo, vemos cómo validar la información que ha introducido el usuario antes de enviar al servidor.
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validación de Formulario</title>
+
+  <script src="validate-form.js" defer></script>
+
+</head>
+<body>
+  <form id="formulario">
+    <input type="text" id="nombre" placeholder="Nombre">
+    <input type="email" id="email" placeholder="Correo electrónico">
+    <button id="boton">Enviar</button>
+  </form>
+</body>
+</html>
+```
+
+```js
+console.log("Ejecutando JS...");
+
+const formulario = document.getElementById("formulario");
+const boton = document.getElementById("boton");
+
+boton.onclick = (event) => {
+  event.preventDefault(); // Evitar el envío del formulario
+
+  const nombre = document.getElementById("nombre").value;
+  const email = document.getElementById("email").value;
+
+  //-- Validar nombre y email
+  if (nombre.trim() === "" || email.trim() === "") {
+    alert("Por favor, complete todos los campos.");
+  } else {
+    alert("Formulario enviado correctamente.");
+    formulario.reset(); // Reiniciar formulario
+  }
+}
+```
+
+## Ejemplo 2: Añadiendo los clics al párrafo
 
 Haremos lo mismo que antes: un **contador de clics**, pero ahora en vez de meter el nuevo valor machacando el que había antes, lo **añadiremos al párrafo** a continuación del anterior. 
 

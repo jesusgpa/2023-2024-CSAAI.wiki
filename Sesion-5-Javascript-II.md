@@ -39,7 +39,7 @@
 
 Aprenderemos **conceptos de javascript** mediante **ejemplos** que iremos poco a poco ampliando
 
-## Contando clicks
+## Contando clics
 
 Vamos a hacer un programa en javascript que lleve la **cuenta** de las veces que hacemos **click** sobre un **botón**.
 

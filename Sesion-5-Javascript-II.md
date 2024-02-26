@@ -151,6 +151,59 @@ boton.onclick = () => {
 }
 ```
 
+## Ahora me ves ...
+
+En este ejemplo, mostramos y ocultamos un elemento haciendo clic en el botón.
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mostrar/Ocultar</title>
+
+  <link rel="stylesheet" href="hide-show.css">
+
+  <script src="hide-show.js" defer></script>
+</head>
+<body>
+  <div id="elemento"></div>
+  <button id="boton">Mostrar/Ocultar</button>
+</body>
+</html>
+```
+
+```css
+#elemento {
+    width: 100px; 
+    height: 100px; 
+    background-color: red; 
+    display: none;
+}
+```
+
+```js
+console.log("Ejecutando JS...");
+
+const elemento = document.getElementById("elemento");
+const boton = document.getElementById("boton");
+
+let visible = false;
+
+boton.onclick = () => {
+  console.log("Clic!");
+
+  //-- Alternar visibilidad
+  if (visible) {
+    elemento.style.display = "none";
+  } else {
+    elemento.style.display = "block";
+  }
+  visible = !visible;
+}
+```
+
 ## Validar formulario
 
 En este ejemplo, vemos cómo validar la información que ha introducido el usuario antes de enviar al servidor.
@@ -167,7 +220,7 @@ En este ejemplo, vemos cómo validar la información que ha introducido el usuar
 
 </head>
 <body>
-  <form id="formulario">
+  <form id="formulario" action="/ruta/del/servidor" method="post">
     <input type="text" id="nombre" placeholder="Nombre">
     <input type="email" id="email" placeholder="Correo electrónico">
     <button id="boton">Enviar</button>
@@ -192,8 +245,9 @@ boton.onclick = (event) => {
   if (nombre.trim() === "" || email.trim() === "") {
     alert("Por favor, complete todos los campos.");
   } else {
-    alert("Formulario enviado correctamente.");
+    formulario.submit(); // Enviar el formulario
     formulario.reset(); // Reiniciar formulario
+    alert("Formulario enviado correctamente.");    
   }
 }
 ```

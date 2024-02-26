@@ -13,9 +13,9 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-* [Contando clicks](#contando-clicks)  
+* [Contando clics](#contando-clics)  
   * [Ejemplo 1: Contador de pulsaciones de un botón](#ejemplo-1-contador-de-pulsaciones-de-un-bot%C3%B3n)  
-  * [Ejemplo 2: Añadiendo los clicks al párrafo](#ejemplo-2-a%C3%B1adiendo-los-clicks-al-p%C3%A1rrafo)  
+  * [Ejemplo 2: Añadiendo los clics al párrafo](#ejemplo-2-a%C3%B1adiendo-los-clics-al-p%C3%A1rrafo)  
 * [Trabajando con objetos](#trabajando-con-objetos)  
   * [Objetos literales](#objetos-literales)  
     * [Ejemplo 3: Contador con objeto literal](#ejemplo-3-contador-con-objeto-literal)  
@@ -41,7 +41,7 @@ Aprenderemos **conceptos de javascript** mediante **ejemplos** que iremos poco a
 
 ## Contando clics
 
-Vamos a hacer un programa en javascript que lleve la **cuenta** de las veces que hacemos **click** sobre un **botón**.
+Vamos a hacer un programa en javascript que lleve la **cuenta** de las veces que hacemos **clic** sobre un **botón**.
 
 ### Ejemplo 1: Contador de pulsaciones de un botón
 
@@ -76,7 +76,7 @@ console.log("Ejecutando JS...");
 const display = document.getElementById("display");
 const boton = document.getElementById("boton");
 
-//-- Contador de clicks
+//-- Contador de clics
 let cont = 0;
 
 //-- Configurar retrollamada del boton
@@ -107,7 +107,7 @@ Y en esta **animación** lo vemos en **acción**:
 
 ### Ejemplo 2: Añadiendo los clics al párrafo
 
-Haremos lo mismo que antes: un **contador de clicks**, pero ahora en vez de meter el nuevo valor machacando el que había antes, lo **añadiremos al párrafo** a continuación del anterior. 
+Haremos lo mismo que antes: un **contador de clics**, pero ahora en vez de meter el nuevo valor machacando el que había antes, lo **añadiremos al párrafo** a continuación del anterior. 
 
 Basta con usar el **operador de añadir** cadenas: `+=`
 
@@ -120,12 +120,12 @@ console.log("Ejecutando JS...");
 const display = document.getElementById("display");
 const boton = document.getElementById("boton");
 
-//-- Contador de clicks
+//-- Contador de clics
 let cont = 0;
 
 //-- Configurar retrollamada del boton
 boton.onclick = () => {
-  console.log("Click!");
+  console.log("Clic!");
 
   //-- Incrementar contador
   cont += 1;
@@ -137,7 +137,7 @@ boton.onclick = () => {
 
 Lo que veremos en el párrafo es similar a esto. 
 
-Cada vez que hacemos click el **contador se incrementa** y se **añade** al párrafo, por lo que va **creciendo**.
+Cada vez que hacemos clic el **contador se incrementa** y se **añade** al párrafo, por lo que va **creciendo**.
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/cont-01.png)
 
@@ -800,7 +800,7 @@ Ahora que sabemos recorrer todos los elementos de la misma clase, basta con **es
 
 Así conseguimos que se llame a esa función cuando se pulse cualquier de los botones de la misma clase.
 
-La **función de retrollamada** del evento **click** recibe el **argumento ev**, que tiene una **propiedad** llamada **target** que es el botón que ha sido pulsado. 
+La **función de retrollamada** del evento **clic** recibe el **argumento ev**, que tiene una **propiedad** llamada **target** que es el botón que ha sido pulsado. 
 
 Invocamos a la **función digito()** pasándole el valor del botón, obtenido de **ev.target.value**
 
@@ -820,7 +820,7 @@ for (let boton of botones) {
 
   //-- Establecer la función de llamada del botón i
   //-- El parámetro ev.target contiene el boton
-  //-- que ha recibido el click
+  //-- que ha recibido el clic
   boton.onclick = (ev) => {
     digito(ev.target.value)
   }

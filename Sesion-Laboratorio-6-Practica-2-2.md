@@ -26,9 +26,9 @@
 
 ## Introducción
 
-Seguimos trabajando en nuestra calculadora. 
+Seguimos trabajando en la calculadora básica. 
 
-En esta sesión puedes encontrar las pistas y los elementos necesarios para implementar una **primera versión simple** de la calculadora. 
+En esta sesión puedes encontrar las pistas y los elementos necesarios para implementar una **versión simple** de la calculadora. 
 
 Tu objetivo será entender bien lo que se está haciendo, y luego refinarlo y pulir los detalles.
 

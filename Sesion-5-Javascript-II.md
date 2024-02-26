@@ -885,6 +885,8 @@ for (let element of identificador) {
 }
 ```
 
+## WooClap Time!
+
 ## Teclado numérico
 
 Vamos a ver algunas cosas **útiles** para hacer la práctica 2.

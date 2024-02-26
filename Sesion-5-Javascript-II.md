@@ -1,7 +1,7 @@
 # Sesión 5: Javascript II
 
 * **Tiempo**: 2h (50 + 50 min)
-* **Fecha**: Martes 28 de Febrero de 2024 
+* **Fecha**: Martes 27 de Febrero de 2024 
 * **Objetivos de la sesión**:
   * Seguimos aprendiendo conceptos básicos de Javascript, que nos permitan hacer las prácticas
   * Manejando variables
@@ -68,7 +68,7 @@ Este es el **fichero javascript** que arrancará en cuanto el **DOM esté listo*
 
 
 ```javascript
-//-- Contador de clicks de botón
+//-- Contador de clics de botón
 
 console.log("Ejecutando JS...");
 
@@ -81,7 +81,7 @@ let cont = 0;
 
 //-- Configurar retrollamada del boton
 boton.onclick = () => {
-  console.log("Click!");
+  console.log("Clic!");
 
   //-- Incrementar contador
   cont += 1;
@@ -105,7 +105,7 @@ Y en esta **animación** lo vemos en **acción**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-02.gif)
 
-### Ejemplo 2: Añadiendo los clicks al párrafo
+### Ejemplo 2: Añadiendo los clics al párrafo
 
 Haremos lo mismo que antes: un **contador de clicks**, pero ahora en vez de meter el nuevo valor machacando el que había antes, lo **añadiremos al párrafo** a continuación del anterior. 
 

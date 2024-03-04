@@ -51,7 +51,7 @@ Basta con pintar en cada una de ellas un dibujo, y que entre dos hojas consecuti
 
 Luego  al pasar las hojas rápidamente se nos genera la ilusión de la animación.
 
-En este [(cutre) vídeo](https://www.youtube.com/watch?v=dep0qnVeh-s) puedes ver un ejemplo.
+En este [vídeo](https://www.youtube.com/watch?v=dep0qnVeh-s) puedes ver un ejemplo.
 
 [![Click to see the youtube video](http://img.youtube.com/vi/dep0qnVeh-s/0.jpg)](https://www.youtube.com/watch?v=dep0qnVeh-s)
 
@@ -67,24 +67,52 @@ A partir de ellas podemos tener un **gif animado**, o las podemos **reproducir m
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-fotograma-3.gif)
 
-### Fases
+## Fases de la animación
 
 El proceso para hacer **animaciones**, y que se aprecie cómo los objetos se mueven **suavemente** por la pantalla consiste en estos pasos:
 
-* **Actualizar** las posiciones de los objetos. Cada objeto móvil tendrá unas coordenadas que van evolucionando con el tiempo. Hay que **calcular** sus nuevas posiciones
-* **Borrar** la pantalla
-* **Pintar** en la pantalla todos los objetos visibles
-* **Repetir**
+### 1 Actualizar las posiciones de los objetos
+
+Este paso implica calcular las nuevas posiciones de todos los objetos en la escena en función del tiempo transcurrido desde la última actualización. 
+
+Esto puede implicar el uso de fórmulas de movimiento, como la cinemática básica para el desplazamiento lineal, o algoritmos más complejos para movimientos más elaborados como la interpolación.
+
+### 2 Borrar la pantalla
+
+Antes de dibujar los objetos en sus nuevas posiciones, es importante limpiar la pantalla para evitar la superposición de imágenes anteriores. 
+
+Esto implica borrar todo el contenido previo de la pantalla.
+
+### 3 Pintar en la pantalla todos los objetos visibles
+
+Una vez que la pantalla está limpia, se dibujan todos los objetos en sus nuevas posiciones calculadas. 
+
+Esto puede implicar el uso de bibliotecas gráficas o de renderización que proporcionan métodos para dibujar formas geométricas, imágenes, etc.
+
+### 4 Repetir
+
+Después de dibujar todos los objetos en sus nuevas posiciones, el ciclo se repite, comenzando nuevamente con la actualización de las posiciones de los objetos. 
+
+Este ciclo se ejecuta continuamente para lograr la animación suave.
+
 
 Este proceso se debe realizar al menos **60 veces** por segundo (frecuencia de 60Hz). 
 
 Es decir, que se dispone de unos **17ms** para realizar los **cálculos** y pintar el **nuevo frame**.
 
-Si nuestra escena a animar requiere de **muchos cálculos** (hay muchos elementos que se mueven), podría ocurrir que se no se tenga suficiente tiempo con 17ms para recalcular todo y pintarlo. 
+Si nuestra escena a animar requiere de **muchos cálculos** (hay muchos elementos que se mueven), puede pasar que no haya tiempo suficiente en 17ms para recalcular todo y pintarlo. 
 
 Si eso ocurre la frecuencia de la animación (frames/seg) será menor de 60 y el movimiento no se verá tan fluido.
 
-### Ejemplo: Cálculo de los frames por segundo
+### Una definición de frecuencia (Hz)
+
+La frecuencia (Hz), es una medida de la cantidad de repeticiones de un evento periódico por unidad de tiempo. 
+
+Un Hercio (Hz) equivale a un ciclo por segundo, lo que significa que una frecuencia de 1 Hz indica que un evento se repite una vez por segundo.
+
+Por ejemplo, si una onda se repite 100 veces en un segundo, su frecuencia sería de 100 Hz.
+
+## Ejemplo: Cálculo de los frames por segundo
 
 Un **juego** programado en javascript tarda los siguientes tiempos en realizar una serie de acciones:
 

@@ -530,6 +530,31 @@ Este es el **resultado** en el **navegador**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-07.png)
 
+
+### Lista de los métodos más utilizados del contexto 2D del canvas en JavaScript
+
+* **fillRect(x, y, width, height)**: Dibuja un rectángulo sólido en el canvas.
+* **strokeRect(x, y, width, height)**: Dibuja el contorno de un rectángulo en el canvas.
+* **clearRect(x, y, width, height)**: Borra el contenido de un área rectangular del canvas.
+* **beginPath()**: Inicia un nuevo camino de dibujo.
+* **closePath()**: Cierra el camino de dibujo actual.
+* **moveTo(x, y)**: Mueve el " lápiz" a las coordenadas especificadas sin dibujar una línea.
+* **lineTo(x, y)**: Dibuja una línea desde la posición actual hasta las coordenadas especificadas.
+* **stroke()**: Dibuja el contorno del camino actual.
+* **fill()**: Rellena el área del camino actual con el color especificado.
+* **arc(x, y, radio, inicioAngulo, finAngulo, sentidoHorario)**: Dibuja un arco de circunferencia.
+* **arcTo(x1, y1, x2, y2, radio)**: Dibuja un arco tangente a la línea definida por los puntos (x1, y1) y (x2, y2).
+* **quadraticCurveTo(cpx, cpy, x, y)**: Dibuja una curva cuadrática Bezier desde el punto actual hasta el punto final, utilizando el punto de control especificado.
+* **bezierCurveTo(cp1x, cp1y, cp2x, cp2y, x, y)**: Dibuja una curva de Bezier cúbica desde el punto actual hasta el punto final, utilizando los dos puntos de control especificados.
+* **drawImage(img, x, y)**: Dibuja una imagen, un elemento de video o un elemento canvas en el canvas.
+* **fillText(text, x, y)**: Dibuja texto relleno en el canvas.
+* **strokeText(text, x, y)**: Dibuja texto contorneado en el canvas.
+
+Hay muchos más métodos y propiedades disponibles que puedes explorar:
+
+[Canvas Rendering Context 2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)
+
+
 ## Programando animaciones en Javascript
 
 Como ya sabemos pintar en el **canvas**, podemos empezar a hacer **animaciones**, y **mover objetos** por el canvas.

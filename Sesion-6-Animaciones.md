@@ -555,6 +555,8 @@ Hay muchos más métodos y propiedades disponibles que puedes explorar:
 [Canvas Rendering Context 2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)
 
 
+## Wooclap Time!
+
 ## Programando animaciones en Javascript
 
 Como ya sabemos pintar en el **canvas**, podemos empezar a hacer **animaciones**, y **mover objetos** por el canvas.
@@ -603,9 +605,23 @@ update();
 
 Para tener **elementos móviles** en nuestra animación, y que parezcan reales, utilizamos las **ecuaciones de la cinemática** de partículas. 
 
+Estas ecuaciones permiten calcular y predecir la posición, la velocidad y la aceleración de los objetos en movimiento **en función del tiempo**, lo que ayuda a simular el movimiento de manera precisa y convincente.
+
+Al aplicar las ecuaciones de la cinemática de partículas en una animación, puedes lograr que los elementos móviles se comporten de manera **coherente y realista**. 
+
+Por ejemplo, puedes utilizar estas ecuaciones para determinar la trayectoria de un objeto en movimiento, su velocidad en diferentes momentos de la animación y cómo acelera o desacelera a lo largo del tiempo.
+
+Otros ejemplos pueden ser:
+
+1. **Calcular la trayectoria de un objeto en movimiento**, ya sea en línea recta o en un movimiento curvo.
+2. **Controlar la velocidad de un objeto a medida que se mueve a lo largo de su trayectoria**.
+3. **Simular la aceleración o desaceleración de un objeto debido a fuerzas externas**, como la gravedad o la fricción.
+4. **Animar colisiones entre objeto**s y calcular las velocidades resultantes después de la colisión.
+5. **Crear efectos de movimiento**, como rebotes o movimientos oscilatorios, utilizando ecuaciones de movimiento más complejas.
+
 En cada iteración del **bucle principal** estas ecuaciones se deben **recalcular** para obtener las **variables de estado** de nuestros elementos: posiciones, velocidades, etc...
 
-El movimiento más sencillo de implementar es el **rectilínea uniforme**. 
+Un movimiento sencillo de implementar es el **rectilíneo uniforme**. 
 
 Si nuestro elemento se está moviendo horizontalmente hay que actualizar su posición x sumándole la velocidad, que será una constante. 
 
@@ -766,7 +782,9 @@ function update()
 update();
 ```
 
-Se definen las variables x,y para almacenar la posición del elemento. En la función principal (update) se imprime un mensaje en la consola (test) para comprobar que está funcionando. 
+Se definen las variables x,y para almacenar la posición del elemento. 
+
+En la función principal (update) se imprime un mensaje en la consola (test) para comprobar que está funcionando. 
 
 Como el elemento está en reposo, no se actualiza su posición. O visto de otra manera, al ser la velocidad 0 la actualización de sus coordenadas sería:
 
@@ -782,7 +800,7 @@ El elemento a animar está constantemente siendo redibujado, pero siempre en la 
 
 Al ejecutarlo observamos en la consola que efectivamente el mensaje de **test** está siendo constantemente actualizado. 
 
-Si ahora desde la consola cambiamos las coordenadas del objeto, asignando valores a x,y, veremos cómo efectivamente cambia de posición, aunque sigue en reposo, sin moverse.
+Si ahora desde la consola cambiamos las coordenadas del objeto, asignando valores a x, y, veremos cómo efectivamente cambia de posición, aunque sigue en reposo, sin moverse.
 
 ### Ejemplo 9: Movimiento horizontal de un rectángulo
 

@@ -30,7 +30,6 @@
   * [Ejemplo 11: Rectángulo confinado horizontalmente](#ejemplo-11-rect%C3%A1ngulo-confinado-horizontalmente)  
   * [Ejemplo 12: Movimiento rectilíneo uniforme bidimensional](#ejemplo-12-movimiento-rectilineo-uniforme-bidimensional)  
   * [Ejemplo 13: Rectángulo rebotando dentro del canvas en 2D](#ejemplo-13-rect%C3%A1ngulo-rebotando-dentro-del-canvas-en-2d)  
-* [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)

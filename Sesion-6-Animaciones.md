@@ -1331,6 +1331,132 @@ En los enlaces a continuación puedes encontrar las imágenes para completar el 
 [Moon](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/canvas-moon.png)
 
 
+## Panorámica de Madrid
+
+En este otro ejemplo podemos ver como hacer una imagen panorámica de un lugar, en este caso Madrid.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/canvas-panoramica-madrid.png)
+
+Este es el html donde situaremos nuestro canvas.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panoramica Madrid</title>
+
+    <script src="panoramica-madrid.js" defer></script>
+</head>
+<body>
+    <canvas id="canvas" width="800" height="400">Panorámica de Madrid</canvas>
+</body>
+</html>
+```
+
+Y este la animación javascript para hacer rotar la imagen.
+
+```js
+const img = new Image();
+
+// User Variables - customize these to change the image being scrolled, its
+// direction, and the speed.
+//img.src = "capitan_meadows_yosemite_national_park.jpg";
+img.src = "panoramica-madrid-01.jpg";
+//img.src = "panoramica-madrid-02.jpg";
+//img.src = "panoramica-madrid-03.jpg";
+//img.src = "panoramica-madrid-04.jpg";
+const canvasXSize = 800;
+const canvasYSize = 400;
+const speed = 30; // lower is faster
+const scale = 1.05;
+const y = -4.5; // vertical offset
+
+// Main program
+const dx = 0.75;
+let imgW;
+let imgH;
+let x = 0;
+let clearX;
+let clearY;
+let ctx;
+
+img.onload = () => {
+  imgW = img.width * scale;
+  imgH = img.height * scale;
+
+  if (imgW > canvasXSize) {
+    // Image larger than canvas
+    x = canvasXSize - imgW;
+  }
+
+  // Check if image dimension is larger than canvas
+  clearX = Math.max(imgW, canvasXSize);
+  clearY = Math.max(imgH, canvasYSize);
+
+  // Get canvas context
+  ctx = document.getElementById("canvas").getContext("2d");
+
+  // Set refresh rate
+  return setInterval(draw, speed);
+};
+
+function draw() {
+  ctx.clearRect(0, 0, clearX, clearY); // clear the canvas
+
+  // If image is <= canvas size
+  if (imgW <= canvasXSize) {
+    // Reset, start from beginning
+    if (x > canvasXSize) {
+      x = -imgW + x;
+    }
+
+    // Draw additional image1
+    if (x > 0) {
+      ctx.drawImage(img, -imgW + x, y, imgW, imgH);
+    }
+
+    // Draw additional image2
+    if (x - imgW > 0) {
+      ctx.drawImage(img, -imgW * 2 + x, y, imgW, imgH);
+    }
+  } else {
+    // Image is > canvas size
+    // Reset, start from beginning
+    if (x > canvasXSize) {
+      x = canvasXSize - imgW;
+    }
+
+    // Draw additional image
+    if (x > canvasXSize - imgW) {
+      ctx.drawImage(img, x - imgW + 1, y, imgW, imgH);
+    }
+  }
+
+  // Draw image
+  ctx.drawImage(img, x, y, imgW, imgH);
+
+  // Amount to move
+  x += dx;
+}
+````
+
+Prueba con diferentes imágenes, yo he utilizado la primera para el ejemplo.
+
+[Panoramica Madrid 1](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/panoramica-madrid-01.jpg)
+[Panoramica Madrid 2](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/panoramica-madrid-02.jpg)
+[Panoramica Madrid 3](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/panoramica-madrid-03.jpg)
+[Panoramica Madrid 4](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/panoramica-madrid-04.jpg)
+[Yosemite](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/capitan_meadows_yosemite_national_park.jpg)
+
+## Física de movimiento
+
+Como ves, hay muchas posibilidades para utilizar el canvas, esta es solo una pequeña muestra.
+
+En el próximo laboratorio, veremos más ejemplos sobre la física del movimiento.
+
+
 # Autor
 
  [Jesús Parrado Alameda](https://github.com/jesusgpa) (jesusgpa)

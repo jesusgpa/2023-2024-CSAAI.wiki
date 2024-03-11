@@ -149,6 +149,178 @@ Este es el resultado:
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L07/images/canvas-ondas-de-colores.png)
 
+## Animaciones avanzadas
+
+### Dibujando una pelota
+
+Vamos a empezar recordando lo que hemos aprendido sobre el canvas dibujando una pelota azul.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Ball 1</title>
+
+    <script src="canva-blue-ball-01.js" defer></script>
+</head>
+<body>
+    <canvas id="canvas" width="600" height="300"></canvas>
+</body>
+</html>
+```
+
+Nada del otro mundo.
+
+```js
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+
+const ball = {
+  x: 100,
+  y: 100,
+  radius: 25,
+  color: "blue",
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2, true);
+    ctx.closePath();
+    ctx.fillStyle = this.color;
+    ctx.fill();
+  },
+};
+
+ball.draw();
+```
+
+### Vamos a animar esta pelota
+
+Una vez más, window.requestAnimationFrame() nos ayuda a generar la animación. 
+
+La pelota se mueve añadiendo un vector de velocidad a la posición. 
+
+Para cada frame, también limpiamos el canvas para eliminar los círculos antiguos de los cuadros anteriores.
+
+
+```js
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+let raf;
+
+const ball = {
+  x: 100,
+  y: 100,
+  vx: 5,
+  vy: 2,
+  radius: 25,
+  color: "blue",
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2, true);
+    ctx.closePath();
+    ctx.fillStyle = this.color;
+    ctx.fill();
+  },
+};
+
+function draw() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ball.draw();
+  ball.x += ball.vx;
+  ball.y += ball.vy;
+  raf = window.requestAnimationFrame(draw);
+}
+
+canvas.addEventListener("mouseover", (e) => {
+  raf = window.requestAnimationFrame(draw);
+});
+
+canvas.addEventListener("mouseout", (e) => {
+  window.cancelAnimationFrame(raf);
+});
+
+ball.draw();
+```
+
+La bola entra en movimiento cuando ponemos el puntero del ratón sobre el canvas.
+
+### Añadiendo límites
+
+Vamos a añadir los límites necesarios para encerrar la bola en el canvas.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Ball 3</title>
+
+    <script src="canvas-blue-ball-03.js" defer></script>
+</head>
+<body>
+    <canvas id="canvas" width="600" height="300"></canvas>
+</body>
+</html>
+```
+
+La pelota iniciará el movimiento al mover el puntero del ratón sobre el canvas, y se para cuando lo sacamos.
+
+```js
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+let raf;
+
+const ball = {
+  x: 100,
+  y: 100,
+  vx: 5,
+  vy: 2,
+  radius: 25,
+  color: "blue",
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2, true);
+    ctx.closePath();
+    ctx.fillStyle = this.color;
+    ctx.fill();
+  },
+};
+
+function draw() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ball.draw();
+  ball.x += ball.vx;
+  ball.y += ball.vy;
+
+  if (
+    ball.y + ball.vy > canvas.height - ball.radius ||
+    ball.y + ball.vy < ball.radius
+  ) {
+    ball.vy = -ball.vy;
+  }
+  if (
+    ball.x + ball.vx > canvas.width - ball.radius ||
+    ball.x + ball.vx < ball.radius
+  ) {
+    ball.vx = -ball.vx;
+  }
+
+  raf = window.requestAnimationFrame(draw);
+}
+
+canvas.addEventListener("mouseover", (e) => {
+  raf = window.requestAnimationFrame(draw);
+});
+
+canvas.addEventListener("mouseout", (e) => {
+  window.cancelAnimationFrame(raf);
+});
+
+ball.draw();
+```
+
 
 # Autor
 

@@ -38,9 +38,8 @@
 
 * [L5: Probando Javascript](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-5-Practica-2-1) 
 * [L6: Una calculadora simple](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-6-Practica-2-2)  
-<!--
-* [L7: Tips & Code Snippets](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-7-Practica-2-3)
--->
+* [L7: Tips & Code Snippets](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-7-Practica-2-3)
+
 
 ## Práctica 3
 

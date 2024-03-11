@@ -1324,6 +1324,7 @@ function draw() {
 init();
 ```
 
+En los enlaces a continuación puedes encontrar las imágenes para completar el sistema solar (o una parte).
 
 [Sun](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/canvas-sun.png)
 [Earth](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/canvas-earth.png)

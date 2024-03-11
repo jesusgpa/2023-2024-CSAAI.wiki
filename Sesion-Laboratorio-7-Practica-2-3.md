@@ -5,7 +5,7 @@
 * **Objetivos de la sesión**:
   * Trabajar en la práctica 2
 
-## ¡A practicar!
+## A practicar
 
 Aprovecha para avanzar con la práctica 2 (BOOM) todo lo que puedas.
 
@@ -67,6 +67,88 @@ gui.start.onclick = () => {
 }
 
 ```
+
+## Canvas: Ondas de colores
+
+En este ejemplo encontrarás diferentes maneras de dibujar líneas y utilizar colores.
+
+En este caso utilizando [curvas cuadráticas de Bézier](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes#bezier_and_quadratic_curves) que pueden ser muy útiles para describir movimientos en forma de curva ([curva de Bézier](https://developer.mozilla.org/en-US/docs/Glossary/Bezier_curve)).
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ondas de Colores</title>
+
+    <script src="onda-de-colores.js" defer></script>
+</head>
+<body>
+    <canvas id="canvasGlowing" width="800" height="450"></canvas>
+</body>
+</html>
+```
+
+```js
+var canvas = document.getElementById('canvasGlowing');
+var context = canvas.getContext('2d');
+
+var lastX = context.canvas.width * Math.random();
+var lastY = context.canvas.height * Math.random();
+
+var hue = 0;
+
+function line() {
+
+    context.save();
+    
+    context.translate(context.canvas.width/2, context.canvas.height/2);
+    context.scale(0.9, 0.9);
+    
+    context.translate(-context.canvas.width/2, -context.canvas.height/2);
+    context.beginPath();
+    
+    context.lineWidth = 5 + Math.random() * 10;
+    context.moveTo(lastX, lastY);
+
+    lastX = context.canvas.width * Math.random();
+    lastY = context.canvas.height * Math.random();
+
+    // https://developer.mozilla.org/en-US/docs/Glossary/Bezier_curve    
+    context.bezierCurveTo(context.canvas.width * Math.random(),
+        context.canvas.height * Math.random(),
+        context.canvas.width * Math.random(),
+        context.canvas.height * Math.random(),
+        lastX, lastY);
+
+    hue = hue + 10 * Math.random();
+
+    // https://es.wikipedia.org/wiki/Modelo_de_color_HSL
+    // https://www.w3schools.com/colors/colors_hsl.asp
+    // Cambia el color y deja la saturación y la luminosidad fija.
+    context.strokeStyle = 'hsl(' + hue + ', 50%, 50%)';
+    context.shadowColor = 'white';
+    context.shadowBlur = 10;
+    context.stroke();
+    context.restore();
+
+ }
+
+setInterval(line, 150);
+
+
+function blank() {
+    context.fillStyle = 'rgba(0,0,0,0.1)';
+    context.fillRect(0, 0, context.canvas.width, context.canvas.height);
+}
+
+setInterval(blank, 140);
+```
+Este es el resultado:
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L07/images/canvas-ondas-de-colores.png)
+
 
 # Autor
 

@@ -1233,12 +1233,19 @@ function update()
   requestAnimationFrame(update);
 }
 
-//-- ¡Que empiece la función!
+//-- Empezar la animación
 update();
 ```
 Y este es el **resultado**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-06.gif)
+
+## Sistema Solar
+
+Otro ejemplo de animación es el siguientes sistema solar.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/canvas-sistema-solar.png)
+
 
 # Autor
 

@@ -524,6 +524,109 @@ ball.draw();
 
 ```
 
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L07/images/canvas-dejando-estela.png)
+
+### Controlando con el ratón
+
+Para tener control sobre la pelota, podemos hacer que siga el puntero del ratón usando el evento **mousemove**, por ejemplo. 
+
+El evento de clic libera la pelota y la deja rebotar nuevamente.
+
+Vamos a ver como sería.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Ball 6</title>
+
+    <link rel="stylesheet" href="canvas-blue-ball-01.css">
+
+    <script src="canvas-blue-ball-06.js" defer></script>
+</head>
+<body>
+    <canvas id="canvas" width="600" height="300"></canvas>
+</body>
+</html>
+````
+
+```js
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+let raf;
+let running = false;
+
+const ball = {
+  x: 100,
+  y: 100,
+  vx: 5,
+  vy: 1,
+  radius: 25,
+  color: "blue",
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2, true);
+    ctx.closePath();
+    ctx.fillStyle = this.color;
+    ctx.fill();
+  },
+};
+
+function clear() {
+  ctx.fillStyle = "rgb(255 255 255 / 30%)";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+}
+
+function draw() {
+  clear();
+  ball.draw();
+  ball.x += ball.vx;
+  ball.y += ball.vy;
+
+  if (
+    ball.y + ball.vy > canvas.height - ball.radius ||
+    ball.y + ball.vy < ball.radius
+  ) {
+    ball.vy = -ball.vy;
+  }
+  if (
+    ball.x + ball.vx > canvas.width - ball.radius ||
+    ball.x + ball.vx < ball.radius
+  ) {
+    ball.vx = -ball.vx;
+  }
+
+  raf = window.requestAnimationFrame(draw);
+}
+
+canvas.addEventListener("mousemove", (e) => {
+  if (!running) {
+    clear();
+    ball.x = e.clientX;
+    ball.y = e.clientY;
+    ball.draw();
+  }
+});
+
+canvas.addEventListener("click", (e) => {
+  if (!running) {
+    raf = window.requestAnimationFrame(draw);
+    running = true;
+  }
+});
+
+canvas.addEventListener("mouseout", (e) => {
+  window.cancelAnimationFrame(raf);
+  running = false;
+});
+
+ball.draw();
+```
+
+Ahora tenemos control total sobre la pelota azul.
+
 
 ### Física de movimiento
 

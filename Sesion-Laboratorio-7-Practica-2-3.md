@@ -163,12 +163,22 @@ Vamos a empezar recordando lo que hemos aprendido sobre el canvas dibujando una 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blue Ball 1</title>
 
+    <link rel="stylesheet" href="canvas-blue-ball-01.css">
+
     <script src="canva-blue-ball-01.js" defer></script>
 </head>
 <body>
     <canvas id="canvas" width="600" height="300"></canvas>
 </body>
 </html>
+```
+
+Utiliza este css para darle un borde al canvas
+
+```css
+#canvas {
+    border: 1px solid;
+}
 ```
 
 Nada del otro mundo.
@@ -202,6 +212,25 @@ La pelota se mueve añadiendo un vector de velocidad a la posición.
 
 Para cada frame, también limpiamos el canvas para eliminar los círculos antiguos de los cuadros anteriores.
 
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Ball 2</title>
+
+    <link rel="stylesheet" href="canvas-blue-ball-01.css">
+
+    <script src="canvas-blue-ball-02.js" defer></script>
+</head>
+<body>
+    <canvas id="canvas" width="600" height="300"></canvas>
+</body>
+</html>
+```
+
+Vamos a darle velocidad en el eje x e y.
 
 ```js
 const canvas = document.getElementById("canvas");
@@ -257,6 +286,8 @@ Vamos a añadir los límites necesarios para encerrar la bola en el canvas.
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blue Ball 3</title>
 
+    <link rel="stylesheet" href="canvas-blue-ball-01.css">
+
     <script src="canvas-blue-ball-03.js" defer></script>
 </head>
 <body>
@@ -294,6 +325,7 @@ function draw() {
   ball.x += ball.vx;
   ball.y += ball.vy;
 
+  // Así limitamos el movimiento de la pelota
   if (
     ball.y + ball.vy > canvas.height - ball.radius ||
     ball.y + ball.vy < ball.radius
@@ -321,6 +353,181 @@ canvas.addEventListener("mouseout", (e) => {
 ball.draw();
 ```
 
+### Acelerando
+
+Cuando añadimos aceleración, conseguimos un movimiento más realista.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Ball 4</title>
+
+    <link rel="stylesheet" href="canvas-blue-ball-01.css">
+
+    <script src="canvas-blue-ball-04.js" defer></script>
+</head>
+<body>
+    <canvas id="canvas" width="600" height="300"></canvas>
+</body>
+</html>
+```
+
+```js
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+let raf;
+
+const ball = {
+  x: 100,
+  y: 100,
+  vx: 5,
+  vy: 2,
+  radius: 25,
+  color: "blue",
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2, true);
+    ctx.closePath();
+    ctx.fillStyle = this.color;
+    ctx.fill();
+  },
+};
+
+function draw() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ball.draw();
+  ball.x += ball.vx;
+  ball.y += ball.vy;
+
+  // Así añadimos el efecto de la aceleración al movimiento
+  ball.vy *= 0.99;
+  ball.vy += 0.25;
+
+  if (
+    ball.y + ball.vy > canvas.height - ball.radius ||
+    ball.y + ball.vy < ball.radius
+  ) {
+    ball.vy = -ball.vy;
+  }
+  if (
+    ball.x + ball.vx > canvas.width - ball.radius ||
+    ball.x + ball.vx < ball.radius
+  ) {
+    ball.vx = -ball.vx;
+  }
+
+  raf = window.requestAnimationFrame(draw);
+}
+
+canvas.addEventListener("mouseover", (e) => {
+  raf = window.requestAnimationFrame(draw);
+});
+
+canvas.addEventListener("mouseout", (e) => {
+  window.cancelAnimationFrame(raf);
+});
+
+ball.draw();
+```
+
+### Dejando estela
+
+Vamos a ver como sería el efecto de dejar una estela, este efecto refuerza la sensación de movimiento.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Ball 5</title>
+
+    <link rel="stylesheet" href="canvas-blue-ball-01.css">
+
+    <script src="canvas-blue-ball-05.js" defer></script>
+</head>
+<body>
+    <canvas id="canvas" width="600" height="300"></canvas>
+</body>
+</html>
+```
+
+Hasta ahora hemos utilizado el método **clearRect** al borrar los frames anteriores. 
+
+Si reemplazamos este método con **fillRect** semitransparente, podemos crear fácilmente un efecto de estela.
+
+```js
+ctx.fillStyle = "rgb(255 255 255 / 30%)";
+ctx.fillRect(0, 0, canvas.width, canvas.height);
+```
+
+Este es el ejemplo completo.
+
+```js
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+let raf;
+
+const ball = {
+  x: 100,
+  y: 100,
+  vx: 5,
+  vy: 2,
+  radius: 25,
+  color: "blue",
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2, true);
+    ctx.closePath();
+    ctx.fillStyle = this.color;
+    ctx.fill();
+  },
+};
+
+function draw() {
+  ctx.fillStyle = "rgb(255 255 255 / 30%)";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ball.draw();
+  ball.x += ball.vx;
+  ball.y += ball.vy;
+  ball.vy *= 0.99;
+  ball.vy += 0.25;
+
+  if (
+    ball.y + ball.vy > canvas.height - ball.radius ||
+    ball.y + ball.vy < ball.radius
+  ) {
+    ball.vy = -ball.vy;
+  }
+  if (
+    ball.x + ball.vx > canvas.width - ball.radius ||
+    ball.x + ball.vx < ball.radius
+  ) {
+    ball.vx = -ball.vx;
+  }
+
+  raf = window.requestAnimationFrame(draw);
+}
+
+canvas.addEventListener("mouseover", (e) => {
+  raf = window.requestAnimationFrame(draw);
+});
+
+canvas.addEventListener("mouseout", (e) => {
+  window.cancelAnimationFrame(raf);
+});
+
+ball.draw();
+
+```
+
+
+### Física de movimiento
+
+Entender estos ejemplos es clave para definir la física de movimiento de diferentes elementos en el canvas.
 
 # Autor
 

@@ -1246,6 +1246,89 @@ Otro ejemplo de animación es el siguientes sistema solar.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/canvas-sistema-solar.png)
 
+Este es el código html
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Solar</title>
+
+    <script src="sistema-solar.js" defer></script>
+</head>
+<body>
+    <canvas id="canvas" width="300" height="300"></canvas>
+</body>
+</html>
+```
+
+Y este es el código javascript para la animación:
+
+```js
+const sun = new Image();
+const moon = new Image();
+const earth = new Image();
+
+function init() {
+  sun.src = "canvas_sun.png";
+  moon.src = "canvas_moon.png";
+  earth.src = "canvas_earth.png";
+
+  window.requestAnimationFrame(draw);
+}
+
+function draw() {
+  const ctx = document.getElementById("canvas").getContext("2d");
+
+  ctx.globalCompositeOperation = "destination-over";
+  ctx.clearRect(0, 0, 300, 300); // clear canvas
+
+  ctx.fillStyle = "rgb(0 0 0 / 40%)";
+  ctx.strokeStyle = "rgb(0 153 255 / 40%)";
+  ctx.save();
+  ctx.translate(150, 150);
+
+  // Earth
+  const time = new Date();
+  ctx.rotate(
+    ((2 * Math.PI) / 60) * time.getSeconds() +
+      ((2 * Math.PI) / 60000) * time.getMilliseconds(),
+  );
+  ctx.translate(105, 0);
+  ctx.fillRect(0, -12, 40, 24); // Shadow
+  ctx.drawImage(earth, -12, -12);
+
+  // Moon
+  ctx.save();
+  ctx.rotate(
+    ((2 * Math.PI) / 6) * time.getSeconds() +
+      ((2 * Math.PI) / 6000) * time.getMilliseconds(),
+  );
+  ctx.translate(0, 28.5);
+  ctx.drawImage(moon, -3.5, -3.5);
+  ctx.restore();
+
+  ctx.restore();
+
+  ctx.beginPath();
+  ctx.arc(150, 150, 105, 0, Math.PI * 2, false); // Earth orbit
+  ctx.stroke();
+
+  ctx.drawImage(sun, 0, 0, 300, 300);
+
+  window.requestAnimationFrame(draw);
+}
+
+init();
+```
+
+
+[Sun](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/canvas-sun.png)
+[Earth](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/canvas-earth.png)
+[Moon](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S06/Images/canvas-moon.png)
+
 
 # Autor
 

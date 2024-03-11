@@ -41,9 +41,7 @@
 * [L7: Tips & Code Snippets](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-7-Practica-2-3)
 
 
-## Práctica 3
-
-<!-- ## Práctica 3: Tiro parabólico -->
+## Práctica 3: Tiro parabólico
 
 <!--
 * [L8: Mis primeras animaciones](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-8-Practica-3-1)
@@ -51,9 +49,9 @@
 -->
 <!-- * [L10: Destruyendo ladrillos](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-10-Practica-3-3) -->
 
-## Práctica 4
 
-<!-- ## Práctica 4: The Memory Games -->
+## Práctica 4: The Memory Games
+
 
 <!--
 * [L10: Memory](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-10-Practica-4-1)

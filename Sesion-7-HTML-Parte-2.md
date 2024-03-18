@@ -1,7 +1,7 @@
 # Sesión 7: HTML (Parte 2)
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Jueves 12 de Marzo de 2024 
+* **Fecha**: Jueves 19 de Marzo de 2024 
 * **Objetivos de la sesión**:
   * Aprender nuevos elementos de HTML y su control con Javascript: Control de la interfaz, lectura de teclas, Sonidos y reproducción de vídeo
 
@@ -749,7 +749,7 @@ Cada vez que se pulsa un botón se **inicializa el tiempo** a 0 (por si ya estuv
 
 Vamos a hacer sonar los rebotes en las paredes.
 
-Utilizando el **[ejemplo 13 de la sesión 6 de Animaciones](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones#ejemplo-13-rect%C3%A1ngulo-rebotando-dentro-del-canvas-en-2d)**, vamos a hacer que suene al rebotar en las paredes.
+Utilizando el **[ejemplo 13 de la sesión 6 de Animaciones](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-6-Animaciones#ejemplo-13-rect%C3%A1ngulo-rebotando-dentro-del-canvas-en-2d)**, vamos a hacer que suene al rebotar en las paredes.
 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-06.gif)

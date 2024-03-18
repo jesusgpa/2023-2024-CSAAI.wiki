@@ -252,7 +252,7 @@ Vamos a necesitar una pizca de css:
 
 Este es el aspecto que tiene:
 
-![](https://github.com/jesusgpa/2020-2021-CSAAI/raw/main/S07/Images/botones-tipos-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S07/Images/botones-tipos-01.png)
 
 Este es el fichero **Javascript**:
 

@@ -337,11 +337,11 @@ r4.onchange = () => {
 
 ```
 
-### Entradas de texto
+## Entradas de texto
 
 Mediante estos elementos el usuario puede introducir **cadenas de texto** de diferentes maneras.
 
-#### Texto normal
+### Texto normal
 
 El usuario puede introducir cualquier cadena de caracteres. 
 
@@ -369,13 +369,27 @@ La segundo está limitada a 20 caracteres e incluye un comentario en su interior
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-04.png)  
 
-También se pueden añadir valores opcionales, que podrá seleccionar el usuario, en vez de escribirlos. 
+También se pueden añadir valores opcionales, que podrá seleccionar el usuario, en vez de escribirlos.
 
 Esto se hace con el atributo `list`. 
 
 Hay que asignarle el identificador de la etiqueta `datalist` que contiene las opciones.
 
-#### Texto oculto (passwords)
+```html
+<label for="myBrowser">Elige un navegador de la lista:</label>
+<input list="browsers" id="myBrowser" name="myBrowser" />
+<datalist id="browsers">
+  <option value="Chrome"></option>
+  <option value="Firefox"></option>
+  <option value="Opera"></option>
+  <option value="Safari"></option>
+  <option value="Microsoft Edge"></option>
+</datalist>
+```
+
+* **Documentación**: [MDN Web: text](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist)
+
+### Texto oculto (passwords)
 
 Cuando el usuario tiene que introducir una clave (password) o cierta información sensible que no queremos que se vea, utilizamos las entradas de texto de tipo `password`. 
 
@@ -394,7 +408,7 @@ Cada vez que se añade un carácter en la entrada se mostrará un `*` o un punto
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-05.png) 
 
-#### Ejemplo 2: Entradas de texto
+### Ejemplo 2: Entradas de texto
 
 Se colocan 4 entradas de texto para comprobar su funcionamiento. 
 
@@ -496,7 +510,7 @@ En esta **animación** se muestra el funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-05.gif)
 
-### Entradas de números
+## Entradas de números
 
 Hay dos tipos de entradas `input` que nos permiten introducir números: `number`y `range`. 
 
@@ -504,7 +518,7 @@ En el primero el usuario escribe el número en la caja de texto.
 
 En el segundo se usa un deslizador.
 
-#### Números en caja de texto
+### Números en caja de texto
 
 Es una entrada de texto normal, pero que sólo genera el evento **change** si lo que se ha introducido es un **número válido**. 
 
@@ -534,7 +548,7 @@ En la parte derecha aparecen una fechas que nos permite incrementar o decrementa
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-06.png) 
 
 
-#### Deslizadores
+### Deslizadores
 
 Los deslizadores permiten introducir números de forma **aproximada** y muy rápida, dentro de un rango. 
 
@@ -555,7 +569,7 @@ Visualmente son diferentes a las entradas de texto numéricas anteriores, pero e
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-07.png) 
 
-#### Ejemplo 3: Introduciendo números
+## Ejemplo 3: Introduciendo números
 
 Se coloca una **caja de texto numérica** y un **deslizador**. 
 
@@ -630,7 +644,7 @@ Hay dos eventos relacionados con las teclas: **keydown**, cuando se aprieta la t
 
 Así, para que se ejecute un **función de retrollamada** al apretarse una tecla cambiamos el manejador **window.onkeydown**.
 
-### Ejemplo 4: Detectando una tecla
+## Ejemplo 4: Detectando una tecla
 
 En este ejemplo se **cambia el color del fondo** de la página cada vez que se aprieta la **tecla ESPACIO**. 
 
@@ -708,7 +722,7 @@ Al apretar la tecla ESPACIO cambia de color el fondo, entre blanco y azul claro.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/teclas-01.gif)
 
-### Ejemplo 5: Detectando pulsaciones y liberaciones de teclas
+## Ejemplo 5: Detectando pulsaciones y liberaciones de teclas
 
 Las **teclas** tienen asignado un **nombre** y un **código**, accesibles a través de las propiedades **e.key** y **e.KeyCode**. 
 
@@ -761,6 +775,8 @@ window.onkeyup = (e) => {
 
 ```
 
+## WooClap Time!
+
 ## Sonidos
 
 En HTML disponemos del elemento `Audio` que nos permite reproducir sonidos. 
@@ -777,7 +793,7 @@ Los pasos para reproducirlos cuando ocurre algún evento en javascript son los s
   * Poner la propiedad `currenTime` a 0 para que el sonido empiece a reproducirse desde el principio
   * Usar el método `play()` para comenzar la reproducción;
 
-### Ejemplo 6: Botones sonoros
+## Ejemplo 6: Botones sonoros
 
 Para probar haremos un programa con **dos botones**. 
 
@@ -842,7 +858,7 @@ Cada vez que se pulsa un botón se **inicializa el tiempo** a 0 (por si ya estuv
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/sonido-01.png)
 
-### Ejemplo 7: Rebotando con sonido
+## Ejemplo 7: Rebotando con sonido
 
 Vamos a hacer sonar los rebotes en las paredes.
 
@@ -1019,7 +1035,7 @@ En esta **animación** lo vemos en acción:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-02.gif)
 
-### Ejemplo 9: Vídeo con controles
+## Ejemplo 9: Vídeo con controles
 
 Introduciendo el atributo **controls** dentro de la etiqueta vídeo, nos aparecen unos **controles básicos** para manejar el vídeo: play/pause, control de volumen, línea de tiempo, etc...
 
@@ -1052,7 +1068,7 @@ Y en esta **animación** se muestran en acción:
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-04.gif)
 
 
-### Ejemplo 10: Control desde javascript
+## Ejemplo 10: Control desde javascript
 
 Los elementos de tipo vídeo también incluyen una **api de javascript** para modificar sus propiedades e interaccionar con ellos. 
 
@@ -1172,7 +1188,7 @@ Hay que indicar **/embed** y a continuación el identificador del vídeo en yout
     <title>Ejemplo 11: Youtube</title>
 </head>
 <body>
-    <h2>Víde Youtube</h2>
+    <h2>Vídeo Youtube</h2>
 
     <iframe width="420" height="315"
        src="https://www.youtube.com/embed/fLjjrJ7bun8">

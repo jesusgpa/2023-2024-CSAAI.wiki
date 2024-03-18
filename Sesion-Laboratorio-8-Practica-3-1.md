@@ -30,7 +30,7 @@ Programar en **javascript**, en el navegador, un tiro parabólico siguiente los 
 
 Deberás incluir en el fichero **README.md** de la práctica 3 un **manual de usuario básico** indicando el funcionamiento de tu juego e **indicando explícitamente** las **mejoras** que has introducido
 
-El juego deberá está accesible desde la URL: **https://TU-USUARIO-GITHUB.github.io/2022-2023-CSAAI-Practicas/P3/** 
+El juego deberá estar accesible desde la URL: **https://TU-USUARIO-GITHUB.github.io/2023-2024-CSAAI-Practicas/P3/** 
 
 ### Mejoras
 
@@ -39,8 +39,8 @@ Puedes introducir las mejoras adicionales que consideres necesarias.
 Algunas propuestas de mejora son:
 
 * Lanzar el proyectil al apretar la **tecla espacio**.
-* Limitar el número de intentos a 3 y actualizar el número de intentos cada vez que fallamos. 
-* Llevar un marcador de puntuación que suma puntos en función del intento y resta cuando fallamos.
+* Limitar el número de intentos a 3 y actualizar el número de intentos en cada fallo. 
+* Llevar un marcador de puntuación que suma puntos en función del intento y resta con cada fallo.
 * Añadir sonidos para el impacto, el lanzamiento o el fallo.
 * Limitar el número de intentos también en el tiempo con un cronómetro.
 * Imágenes para el fondo y cada uno de los elementos.
@@ -111,7 +111,7 @@ Para **orientarte** en el diseño de la práctica 3 se proponen las siguientes a
 
 Si no los has hecho ya en clase.
 
-Haz desde cero todos los **ejemplos** mostrados en la [Sesión 6 de Teoría: Animaciones 2D](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones). 
+Haz desde cero todos los **ejemplos** mostrados en la [Sesión 6 de Teoría: Animaciones 2D](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-6-Animaciones). 
 
 Asegúrate de probarlos y entenderlos. 
 
@@ -144,7 +144,7 @@ Modifica el ejemplo anterior para que cada vez que la bola rebase la parte infer
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz los ejemplos de la [Sesión 6 de Teoría: Animaciones 2D](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones) en P3/S6
+- [ ] Haz los ejemplos de la [Sesión 6 de Teoría: Animaciones 2D](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-6-Animaciones) en P3/S6
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
 <!-- - [ ] Haz los ejercicios del 1 al 5 propuestos en esta sesión (L8). Súbelos con los nombres que quieras al directorio P3/L8 -->
 - [ ] Con lo que llevas hecho, piensa cómo podrías implementar cada uno de los elementos del juego.

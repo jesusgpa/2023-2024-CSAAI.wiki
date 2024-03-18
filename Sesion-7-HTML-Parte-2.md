@@ -360,11 +360,11 @@ El atributo `size` establece la anchura visible de la entrada, en caracteres.
 * **Documentación**: [MDN Web: text](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/text)
 * **Ejemplo**: Dos entradas de texto. 
 
-La segundo está limitada a 30 caracteres e incluye un comentario en su interior.
+La segundo está limitada a 20 caracteres e incluye un comentario en su interior.
 
 ```html
     <p> <input type="text"> </p>
-    <p> <input type="text" maxlength=20 placeholder="máximo 30 caracteres"> </p>
+    <p> <input type="text" maxlength=20 placeholder="máximo 20 caracteres"> </p>
 ```
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-04.png)  

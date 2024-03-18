@@ -60,13 +60,15 @@ Puedes encontrar más información en [esta pagina de documentación de Mozilla]
 
 Con la etiqueta `<input>` se utiliza el atributo `type` cuyo valor determina el **tipo de elemento de entrada** a utilizar
 
-### Botones
+## Botones
 
 Estos son algunos de los botones que podemos usar en nuestras interfaces
 
-#### Botones normales
+### Botones normales
 
-Son los que hemos usado hasta ahora. 
+Estos botones son botones de acción genéricos y se utilizan comúnmente para ejecutar JavaScript cuando se hace clic en ellos. 
+
+No tienen un comportamiento predeterminado definido en HTML, por lo que se pueden utilizar para ejecutar cualquier tipo de función o acción deseada. 
 
 La cadena asignada al atributo `value` es la que se muestra al renderizar el botón.
 
@@ -78,9 +80,72 @@ La cadena asignada al atributo `value` es la que se muestra al renderizar el bot
 ```html
 <input type="button" value="Botón">
 ```
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-01.png)  
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-01.png)
 
-#### Botones de verificación ✅️
+### Botones de imagen
+
+Los botones de tipo imagen en HTML se crean utilizando la etiqueta `<input>` con el atributo `type` establecido en "image". 
+
+Estos botones permiten a los usuarios hacer clic en una imagen en lugar de un botón de texto tradicional. 
+
+Este es un ejemplo de cómo se crea un botón de tipo imagen:
+
+* **Atributo type**: image
+* **Evento**: click
+* **Documentación**: [MDN Web: Button](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/image)
+* **Ejemplo**:
+
+```html
+<input type="image" src="ruta_a_la_imagen.jpg" alt="Descripción de la imagen">
+```
+
+En este ejemplo:
+
+- `type="image"`: Define que este elemento `<input>` es un botón de tipo imagen.
+- `src="ruta_a_la_imagen.jpg"`: Especifica la ruta de la imagen que se utilizará como el botón. Esta imagen será visible en lugar de un botón de texto.
+- `alt="Descripción de la imagen"`: Proporciona un texto alternativo que describe la imagen, mejora la accesibilidad y para los casos en que la imagen no se pueda cargar.
+
+Cuando el usuario hace clic en este botón de tipo imagen, el formulario (si está presente) se enviará de la misma manera que lo haría con un botón de tipo "submit". 
+
+La coordenada del clic también se envía como parte del formulario, lo que puede ser útil para determinar dónde hizo clic el usuario en la imagen.
+
+
+### Botones de tipo "submit"
+
+Estos botones se utilizan generalmente dentro de formularios (`<form>`) y se utilizan para enviar el formulario al servidor para su procesamiento. 
+
+Cuando se hace clic en un botón de tipo "submit", se envían los datos del formulario al servidor especificado en el atributo `action` del elemento `<form>`.
+
+* **Atributo type**: submit
+* **Evento**: click
+* **Documentación**: [MDN Web: Button](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/submit)
+* **Ejemplo**:
+
+```html
+<button type="submit">Enviar</button>
+```
+
+### Botones de tipo "reset"
+
+Estos botones se utilizan para restablecer los campos de un formulario a sus valores predeterminados. 
+
+Al hacer clic en un botón de tipo "reset", todos los campos de entrada dentro del formulario se restablecerán a sus valores originales.
+
+Aunque no es muy recomendable utilizarlos porque puede ser muy frustrante para los usuarios si le dan por error y tienen que volver a rellenar todo el formulario. La tendencia es facilitar a los usuarios la labor de rellenar un formulario.
+
+* **Atributo type**: reset
+* **Evento**: click
+* **Documentación**: [MDN Web: Button](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/reset)
+* **Ejemplo**:
+
+```html
+<button type="reset">Restablecer</button>
+```
+
+Estos tipos de botones son los más comunes para la creación de botones genéricos y de acción en páginas web.
+
+
+### Botones de verificación ✅️
 
 Son elementos que pueden estar en **dos estados**: Verificado o no. 
 
@@ -129,7 +194,7 @@ El primero está seleccionado inicialmente.
 
 #### Ejemplo 1: Probando los tipos de botones
 
-En este ejemplo se colocan **botones de los tres tipos**: normales, de verificación y radio, para compararlos. 
+En este ejemplo se colocan **botones de algunos de los tipos que hemos visto**: normales, imagen, de verificación y radio, para compararlos. 
 
 Este es el código HTML:
 
@@ -140,7 +205,11 @@ Este es el código HTML:
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="Ej-01.css">
+
     <script src="Ej-01.js" defer></script>
+    
     <title>Ejemplo 1: Botones</title>
 </head>
 <body>
@@ -149,9 +218,13 @@ Este es el código HTML:
     <h3>Tipo Button</h3>
     <p> <input type="button" value="Boton" id="button"> <span id="button-test">Test</span></p>
 
+    <h3>Botón tipo imagen</h3>
+    <p> <input type="image" id="btimage" src="logo-urjc.png" alt="Logo urjc"> <span id="btimage-test">Test Imagen</span></p>
+    
+
     <h3>Tipo Checkbox</h3>
     <p> <span id="c1_test">c1</span> <input type="checkbox" id="checkbox1" > 
-        <span id="c2_test">c2</span> <input type="checkbox" id="checkbox2"> </p>
+        <span id="c2_test">c2</span> <input type="checkbox" id="checkbox2" checked> </p>
 
     <h3>Tipo Radio</h3>
     <p>
@@ -167,18 +240,32 @@ Este es el código HTML:
 </html>
 ```
 
-En esta **animación** se muestra su funcionamiento:
+Vamos a necesitar una pizca de css:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-04.gif)
+
+```css
+#btimage {
+    width: 40px;
+    height: 50px;
+}
+```
+
+Este es el aspecto que tiene:
+
+![](https://github.com/jesusgpa/2020-2021-CSAAI/raw/main/S07/Images/botones-tipos-01.png)
 
 Este es el fichero **Javascript**:
 
 * **Fichero**: Ej-01.js
 
 ```js
-//-- Botón normal
+//-- Boton normal
 const button = document.getElementById("button");
 const button_test = document.getElementById("button-test");
+
+//-- Botón imagen
+const ibutton = document.getElementById("btimage");
+const ibutton_test = document.getElementById("btimage-test")
 
 //-- Checkbox
 const c1 = document.getElementById("checkbox1");
@@ -193,13 +280,23 @@ const r3 = document.getElementById("radio3");
 const r4 = document.getElementById("radio4");
 const r_disp = document.getElementById("radio_display");
 
-//-- Botón normal
+//-- Boton normal
 button.onclick = () => {
     //-- Cambiar de color el texto
     if (button_test.style.color == "") {
         button_test.style.color = "green";
     } else {
         button_test.style.color = "";
+    }
+}
+
+//-- Botón imagen
+ibutton.onclick = () => {
+    //-- Cambiar de color el texto
+    if (ibutton_test.style.color == "") {
+        ibutton_test.style.color = "red";
+    } else {
+        ibutton_test.style.color = "";
     }
 }
 

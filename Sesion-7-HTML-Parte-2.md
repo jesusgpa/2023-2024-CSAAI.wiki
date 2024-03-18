@@ -99,7 +99,7 @@ La tenemos que colocar nosotros como un elemento separado.
 
 ```html
 <input type="checkbox">
-<input type="checkbox">
+<input type="checkbox" checked>
 ```
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-02.png)

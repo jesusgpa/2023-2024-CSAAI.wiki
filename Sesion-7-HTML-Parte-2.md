@@ -1153,7 +1153,7 @@ Puedes utilizar el siguiente archivo de audio o cualquier otro:
 
 Este es el resultado:
 
-[](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S07/WAAPI/waapi-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S07/WAAPI/waapi-01.png)
 
 Cambiando la distorsión con el deslizador, podemos dar a al sonido un valor añadido, es como tocar un instrumento digital.
 

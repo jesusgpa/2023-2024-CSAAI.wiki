@@ -988,7 +988,7 @@ update();
 
 Para el sonido del rebote puedes utilizar el siguiente fichero:
 
-* [Pong-rebote.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-rebote.mp3)
+* [Pong-rebote.mp3](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L09/pong-rebote.mp3)
 
 
 

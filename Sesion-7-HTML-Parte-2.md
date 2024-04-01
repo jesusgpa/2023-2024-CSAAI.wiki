@@ -803,8 +803,8 @@ Los **ficheros de audio** son los siguientes.
 
 Descárgalos y colócalos en el mismo directorio donde esté el fichero html y el javascript.
 
-* [click.mp3](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Examples/click.mp3)  
-* [what.mp3](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Examples/what.mp3)
+* [click.mp3](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S07/Examples/click.mp3)  
+* [what.mp3](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S07/Examples/what.mp3)
 
 En el **fichero HTML** simplemente se colocan los **botones** y se carga el javascript.
 

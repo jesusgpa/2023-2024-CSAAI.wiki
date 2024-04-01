@@ -990,6 +990,167 @@ Para el sonido del rebote puedes utilizar el siguiente fichero:
 
 * [Pong-rebote.mp3](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L09/pong-rebote.mp3)
 
+## Introducción: Web Audio API
+
+Pronto veremos la codificación multimedia, es decir, cómo se capturan los sonidos y se transforman en ceros y unos que podemos manipular digitalmente.
+
+Por eso es un buen momento para hacer una introducción a la **Web Audio API**.
+
+Una interfaz de programación de aplicaciones (API) que permite a los desarrolladores web crear y manipular audio en el navegador utilizando JavaScript. 
+
+Esta API proporciona una serie de herramientas para trabajar con audio en tiempo real, incluyendo la creación de gráficos de audio, síntesis de sonido, procesamiento de audio, efectos de audio, etc.
+
+Estas son algunas de las herramientas que podemos utilizar.
+
+### AudioContext
+
+La clase AudioContext es el punto de entrada principal para la API. 
+
+Representa un contexto de audio que se puede utilizar para crear y manipular nodos de audio.
+
+### Nodos de audio
+
+La API proporciona una variedad de nodos de audio predefinidos, como **AudioBufferSourceNode** para la reproducción de archivos de audio, **GainNode** para ajustar el volumen, **BiquadFilterNode** para filtrar el audio, **ConvolverNode** para aplicar reverberación, entre otros. 
+
+Estos nodos se pueden conectar entre sí para crear cadenas de procesamiento de audio.
+
+### Síntesis de sonido
+
+La API permite generar formas de onda de audio programáticamente utilizando osciladores (OscillatorNode), lo que facilita la creación de sonidos y efectos personalizados.
+
+### Procesamiento de audio
+
+La Web Audio API permite procesar y manipular audio en tiempo real utilizando JavaScript. 
+
+Esto puede incluir efectos de sonido, análisis de audio en tiempo real, mezcla de audio y más.
+
+### Efectos de audio
+
+La API proporciona varios nodos para aplicar efectos de audio, como reverberación, distorsión, delay, entre otros. 
+
+Esto permite a los desarrolladores crear experiencias de audio inmersivas y personalizadas en aplicaciones web.
+
+Vamos a ver un ejemplo de cómo funciona.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sound Distortion</title>
+
+    <script src="ej-01.js" defer></script>
+
+</head>
+<body>
+    <input type="file" id="fileInput" accept="audio/*">
+    <button id="playButton">Play</button>
+    <button id="stopButton">Stop</button>
+    <p>Distortion Level: <input type="range" id="distortionSlider" min="0" max="100" value="50"></p>
+    <canvas id="distortionCurveCanvas" width="600" height="200"></canvas>
+</body>
+</html>
+```
+
+```js
+var audioContext = new (window.AudioContext || window.webkitAudioContext)();
+var sourceNode = null;
+var distortionNode = audioContext.createWaveShaper();
+var gainNode = audioContext.createGain();
+
+distortionNode.curve = makeDistortionCurve(0); // Initial distortion level
+distortionNode.oversample = '4x';
+
+// Load audio file
+document.getElementById('fileInput').addEventListener('change', function(event) {
+    var file = event.target.files[0];
+    var reader = new FileReader();
+
+    reader.onload = function(e) {
+        var audioData = e.target.result;
+        audioContext.decodeAudioData(audioData, function(buffer) {
+            if (sourceNode) {
+                sourceNode.stop();
+                sourceNode.disconnect();
+            }
+            sourceNode = audioContext.createBufferSource();
+            sourceNode.buffer = buffer;
+            sourceNode.connect(distortionNode);
+            distortionNode.connect(gainNode);
+            gainNode.connect(audioContext.destination);
+        });
+    };
+
+    reader.readAsArrayBuffer(file);
+});
+
+// Play audio
+document.getElementById('playButton').addEventListener('click', function() {
+    if (sourceNode) {
+        sourceNode.start();
+    }
+});
+
+// Stop audio
+document.getElementById('stopButton').addEventListener('click', function() {
+    if (sourceNode) {
+        sourceNode.stop();
+    }
+});
+
+// Change distortion level
+document.getElementById('distortionSlider').addEventListener('input', function() {
+    var distortionLevel = parseFloat(this.value);
+    distortionNode.curve = makeDistortionCurve(distortionLevel);
+    drawDistortionCurve();
+});
+
+// Function to create distortion curve
+function makeDistortionCurve(amount) {
+    var k = typeof amount === 'number' ? amount : 50;
+    var numSamples = 44100;
+    var curve = new Float32Array(numSamples);
+    var deg = Math.PI / 180;
+    var i = 0;
+    var x;
+    for (; i < numSamples; ++i) {
+        x = i * 2 / numSamples - 1;
+        curve[i] = (3 + k) * x * 20 * deg / (Math.PI + k * Math.abs(x));
+    }
+    return curve;
+}
+
+// Function to draw distortion curve
+function drawDistortionCurve() {
+    var canvas = document.getElementById('distortionCurveCanvas');
+    var ctx = canvas.getContext('2d');
+    var curve = distortionNode.curve;
+    var width = canvas.width;
+    var height = canvas.height;
+
+    ctx.clearRect(0, 0, width, height);
+    ctx.beginPath();
+    ctx.moveTo(0, height / 2);
+
+    for (var i = 0; i < curve.length; i++) {
+        var x = (i / curve.length) * width;
+        var y = ((curve[i] + 1) / 2) * height;
+        ctx.lineTo(x, y);
+    }
+
+    ctx.strokeStyle = 'red';
+    ctx.stroke();
+}
+
+// Draw initial distortion curve
+drawDistortionCurve();
+```
+
+Puedes utilizar el siguiente archivo de audio o cualquier otro:
+
+[Find Your Way Beat - Nana Kwabena (mp3)](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S07/WAAPI/Find-Your-Way-Beat-Nana-Kwabena.mp3)) 
+
 
 
 ## Elemento Vídeo

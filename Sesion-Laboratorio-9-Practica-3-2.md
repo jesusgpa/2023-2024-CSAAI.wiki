@@ -373,10 +373,9 @@ Recuerda, el objetivo debe estar en una nueva posición al volver a empezar. ;)
 
 Estos son algunos **sonidos del rebote** de una pelota en la raqueta y en las paredes en el juego original del **PONG** por si los quieres utilizar para hacer pruebas:
 
-
-* [Pong-raqueta.mp3](https://github.com/jesusgpa/2023-2024-CSAAI/raw/master/L09/pong-raqueta.mp3)
-* [Pong-rebote.mp3](https://github.com/jesusgpa/2023-2024-CSAAI/raw/master/L09/pong-rebote.mp3)
-* [Pong-tanto.mp3](https://github.com/jesusgpa/2023-2024-CSAAI/raw/master/L09/pong-tanto.mp3)
+* [Pong-raqueta.mp3](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L09/pong-raqueta.mp3)
+* [Pong-rebote.mp3](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L09/pong-rebote.mp3)
+* [Pong-tanto.mp3](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L09/pong-tanto.mp3)
 
 Encontrarás como utilizar los sonidos en esta sesión.
 

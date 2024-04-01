@@ -1149,9 +1149,13 @@ drawDistortionCurve();
 
 Puedes utilizar el siguiente archivo de audio o cualquier otro:
 
-[Find Your Way Beat - Nana Kwabena (mp3)](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S07/WAAPI/Find-Your-Way-Beat-Nana-Kwabena.mp3)) 
+[Find Your Way Beat - Nana Kwabena (mp3)](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S07/WAAPI/Find-Your-Way-Beat-Nana-Kwabena.mp3)
 
+Este es el resultado:
 
+[](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S07/WAAPI/waapi-01.png)
+
+Cambiando la distorsión con el deslizador, podemos dar a al sonido un valor añadido, es como tocar un instrumento digital.
 
 ## Elemento Vídeo
 

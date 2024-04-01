@@ -1004,7 +1004,7 @@ Con la etiqueta \<source\> se indica el **fichero de vídeo**.
 
 ### Ejemplo 8: Autoreproducción de un vídeo
 
-Con **atributo autoplay** el vídeo comenzará a reproducirse al cargar la página (El vídeo usado está aquí: [robot.mp4](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Examples/robot.mp4))  
+Con **atributo autoplay** el vídeo comenzará a reproducirse al cargar la página (El vídeo usado está aquí: [robot.mp4](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S07/Examples/robot.mp4))  
 
 ```html
 <!DOCTYPE html>

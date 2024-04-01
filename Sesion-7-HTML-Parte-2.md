@@ -1371,6 +1371,50 @@ Y en esta **animación** se muestra en funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/youtube-02.gif)
 
+## Consideraciones de accesibilidad para el video
+
+Es importante tener en cuenta la accesibilidad para garantizar que el contenido multimedia sea accesible para todos los usuarios, incluyendo aquellos con discapacidades. 
+
+Estas son algunas consideraciones específicas sobre la accesibilidad al trabajar con la reproducción de vídeo:
+
+### Transcripciones y subtítulos
+
+Proporciona transcripciones de audio y subtítulos para los vídeos. 
+
+Esto beneficia a personas con discapacidades auditivas o aquellas que prefieren leer el contenido en lugar de escucharlo.
+
+### Descripciones de vídeo
+
+Para usuarios con discapacidades visuales, es esencial proporcionar descripciones de vídeo (audio descripciones) que describen visualmente lo que está sucediendo en el vídeo, incluyendo acciones, movimientos y cambios visuales importantes.
+
+### Controles de reproducción accesibles
+
+Asegúrate de que los controles de reproducción del vídeo sean accesibles para usuarios que dependen de un teclado en lugar de un ratón. 
+
+Esto implica asegurarse de que los controles puedan ser activados y utilizados fácilmente con el teclado y que se proporcione atajos de teclado claros y consistentes.
+
+### Contraste y tamaño de texto
+
+Si estás proporcionando controles personalizados para el vídeo, asegúrate de que el texto y los iconos sean lo suficientemente grandes y tengan un contraste adecuado para ser legibles para usuarios con discapacidades visuales.
+
+### Compatibilidad con lectores de pantalla
+
+Asegúrate de que tu reproductor de vídeo sea compatible con lectores de pantalla para que los usuarios con discapacidades visuales puedan acceder a los controles y al contenido del vídeo de manera efectiva.
+
+### Proporcionar alternativas
+
+Si tu aplicación utiliza vídeos para transmitir información importante, proporciona una alternativa accesible, como texto descriptivo o imágenes estáticas con texto explicativo, para usuarios que no pueden acceder al contenido de vídeo.
+
+### Pruebas de accesibilidad
+
+Realiza pruebas de accesibilidad en tu aplicación utilizando herramientas de evaluación de accesibilidad y obteniendo retroalimentación de usuarios con diversas discapacidades para identificar y abordar cualquier problema de accesibilidad en la reproducción de vídeo.
+
+En este enlace podéis encontrar una lista completa de aplicaciones online para probar la accesibilidad.
+
+[Web Accessibility Evaluation Tools List](https://www.w3.org/WAI/test-evaluate/tools/list/)
+
+Si tenemos en cuenta estas pautas de accesibilidad al desarrollar aplicaciones web con reproducción de vídeo, podemos garantizar que tu contenido multimedia sea accesible para todos los usuarios, independientemente de sus capacidades o limitaciones.
+
 # Autor
 
  [Jesús Parrado Alameda](https://github.com/jesusgpa) (jesusgpa)

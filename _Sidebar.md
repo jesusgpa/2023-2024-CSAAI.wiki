@@ -13,7 +13,7 @@
 * [S6: Animaciones 2D](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-6-Animaciones)
 * [S7: HTML II](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-7-HTML-Parte-2)
 <!--
-* [S8: Codif. Multimedia I](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-8-Codificacion-Multimedia-I)
+* [S8: Codif. Multimedia I](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-8-Codificacion-Multimedia-I)
 * [S9: Codif. Multimedia II](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-9-Codificacion-Multimedia-II)
 * [S10: Com. Multimedia I](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-10-Comunicacion-Multimedia-I)
 * [S11: Com. Multimedia II](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-11-Comunicacion-Multimedia-II)
@@ -45,9 +45,8 @@
 
 
 * [L8: Mis primeras animaciones](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-8-Practica-3-1)
-<!--
 * [L9: La receta para empezar](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-9-Practica-3-2) 
--->
+
 <!-- * [L10: Destruyendo ladrillos](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-10-Practica-3-3) -->
 
 

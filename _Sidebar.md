@@ -53,8 +53,9 @@
 ## Práctica 4: The Memory Games
 
 
+
+* [L10: Memory](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-10-Practica-4-1)
 <!--
-* [L10: Memory](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-10-Practica-4-1)
 * [L11: The Memory, el juego](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-2)
 -->
 

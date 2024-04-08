@@ -353,6 +353,8 @@ Descarga su [modelo 3D](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08
 
 Uniendo átomos de silicio se obtienen materiales apropiados para la electrónica. 
 
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/semiconductores-silicio-germanio.jpeg)
+
 Las principales propiedades que lo hacen tan adecuado son las siguientes:
 
 ### Propiedades semiconductores
@@ -526,7 +528,9 @@ En la práctica, se utilizan configuraciones más complejas y se combinan varias
 
 ## Nivel 6: Microprocesador
 
-Construir un microprocesador utilizando puertas lógicas sería una tarea enormemente compleja debido a la cantidad masiva de puertas lógicas y la interconexión necesaria. 
+Construir un microprocesador utilizando puertas lógicas sería una tarea enormemente compleja debido a la cantidad masiva de puertas lógicas y la interconexión necesaria.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/microprocesador.jpeg)
 
 Sin embargo, es útil entender cómo se pueden utilizar puertas lógicas para construir los componentes básicos que forman un microprocesador.
 

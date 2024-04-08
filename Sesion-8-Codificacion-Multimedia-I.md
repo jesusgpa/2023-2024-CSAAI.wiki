@@ -59,7 +59,7 @@ No aparecerán nuevas componentes de frecuencia, ni esta frecuencia se verá alt
 
 Si **medimos el movimiento** de las moléculas a diferentes **distancias**, sí apreciaremos una **atenuación**: la **forma de la onda** se va haciendo cada vez **más pequeña**, pero la **frecuencia permanece inalterable**: NO CAMBIA.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-03.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-03.png)
 
 La **forma de onda** que veríamos sería exactamente la misma que la original, pero más pequeña. 
 

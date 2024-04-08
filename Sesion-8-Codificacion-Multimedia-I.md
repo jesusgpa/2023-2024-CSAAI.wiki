@@ -49,7 +49,7 @@ Si medimos lo que se mueve una **molécula** (su vibración) con respecto al **t
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-02.png)
 
-### Atenuación
+## Atenuación
 
 Una **propiedad** muy importante del sonido es que **la frecuencia sólo depende de la fuente**. 
 
@@ -65,7 +65,7 @@ La **forma de onda** que veríamos sería exactamente la misma que la original, 
 
 La frecuencia sería exactamente **f**, que es la de la fuente.
 
-### Cambio de medio
+## Cambio de medio
 
 ¿Y qué ocurre cuando el **sonido** pasa de un **medio** a **otro**? 
 
@@ -73,7 +73,9 @@ La frecuencia sería exactamente **f**, que es la de la fuente.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-04.png)
 
-* La **frecuencia es un invariante**: el medio **NO** la cambia. 
+
+La **frecuencia es un invariante**: el medio **NO** la cambia. 
+
 
 Sólo depende de la **fuente**. 
 
@@ -81,11 +83,11 @@ Cualquier onda al pasar de un medio a otro **NO cambia** su frecuencia.
 
 Por tanto, al pasar por los diferentes medios, **cambiará su velocidad** de propagación, y su **atenuación**, pero al final, en el medio 3, mediremos exactamente **el mismo tono original**, con la **misma frecuencia f**, pero más atenuado.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-05.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-05.png)
 
 Por ello, dado un tono puro de frecuencia f, su forma **no cambia nunca**, aunque sí su **tamaño**, ya que se va atenuando
 
-### Distorsión
+## Distorsión
 
 Seguimos con el ejemplo de la **señal acústica** producida al **hablar**. 
 

@@ -402,17 +402,176 @@ Es un material dieléctrico utilizado en la fabricación de aislantes y aislador
 
 En los chips de silicio, el SiO2 se utiliza como aislante entre las capas de metal y como dieléctrico en los transistores de óxido de metal-óxido semiconductor (MOSFETs).
 
+## Nivel 3: Semiconductores
+
+Materiales artificiales creados por el hombre (no existen en la naturaleza).
+
+Un semiconductor basado en el silicio es un material semiconductor cuya estructura y propiedades se basan en el uso del silicio como componente principal. 
 
 
+### Comportamiento semiconductor
 
-* Semiconductores. Materiales artificiales creados por el hombre (no existen en la naturaleza). Cristales de Si dopados. Si N, e- de más. Si P, e- de menos
-  * Unión PN--> diodos
-  * Unión NPN --> Transistor!
-* Transistor
+Los semiconductores de silicio tienen una banda prohibida de energía estrecha, lo que significa que su conductividad eléctrica está entre la de los conductores (materiales que conducen bien la electricidad) y los aislantes (materiales que no conducen bien la electricidad). 
+
+Esto permite controlar la corriente eléctrica que fluye a través del material, lo que es esencial para la fabricación de dispositivos electrónicos.
+
+### Dopaje
+
+El silicio puede ser dopado, es decir, se le pueden agregar pequeñas cantidades de impurezas para modificar sus propiedades eléctricas. 
+
+Los dopantes más comunes son el fósforo (dopaje tipo N, que agrega electrones) y el boro (dopaje tipo P, que agrega huecos).
+
+Recuerda: Si N, e- de más. Si P, e- de menos.
+
+Esta capacidad de dopaje permite la creación de regiones con diferentes tipos de conductividad dentro del material, lo que es esencial para la fabricación de dispositivos como transistores y diodos.
+
+### Unión PN --> Diodos
+
+Un diodo de silicio es un dispositivo semiconductor que se basa en el uso de silicio como material principal y que tiene la capacidad de permitir o bloquear el flujo de corriente eléctrica en una sola dirección. 
+
+Consiste en una unión PN, que es la unión entre dos regiones dopadas de manera diferente dentro de un cristal de silicio.
+
+### Unión NPN --> Transistor
+
+Un transistor es un dispositivo semiconductor que cumple varias funciones en circuitos electrónicos, incluyendo amplificación, conmutación, y regulación de corriente y voltaje. 
+
+Se compone de materiales semiconductores, generalmente silicio o germanio, y posee tres regiones de material semiconductor: la base, el emisor y el colector.
+
+## Nivel 4: Transistor
+
+<!--
   * Amplificar
   * Digital: dos estados
+-->
 
-## Audio digital
+Imagina que un transistor es como un interruptor que puede estar "abierto" o "cerrado". 
+
+En el caso de un transistor de silicio NPN, está compuesto por tres partes:
+
+### Emisor
+
+Esta es la parte que "emite" electrones cuando el transistor está activado.
+
+### Base
+
+Actúa como el "controlador" del transistor. 
+
+Cuando le aplicas una pequeña corriente aquí, actúa como el "interruptor" que puede activar o desactivar el transistor.
+
+### Colector
+
+Esta es la parte que "recoge" los electrones cuando el transistor está activado.
+
+En un transistor NPN, la "base" está hecha de un material tipo P, lo que significa que tiene "huecos" que pueden ser llenados con electrones. 
+
+El "emisor" está hecho de un material tipo N, donde los electrones son libres para moverse. 
+
+El "colector" también está hecho de un material tipo P.
+
+Cuando aplicas una pequeña corriente en la base (la parte P), esta corriente controla el flujo de electrones del emisor (la parte N) al colector (otra parte P). 
+
+En otras palabras, la corriente que fluye de la base al emisor controla la corriente que fluye del emisor al colector. 
+
+Esto permite que el transistor actúe como un **interruptor controlado electrónicamente**.
+
+
+## Nivel 5: Puertas lógicas
+
+Las puertas lógicas son bloques fundamentales en la lógica digital que realizan operaciones lógicas básicas, como AND, OR y NOT, en señales binarias (0 y 1). 
+
+Estas puertas lógicas pueden construirse utilizando transistores. 
+
+Así es como se construyen algunas puertas lógicas básicas utilizando transistores:
+
+### Puerta AND
+
+Una puerta AND produce un resultado de "1" (alto) solo cuando todas sus entradas son "1".
+
+Para construir una puerta AND usando transistores, puedes **conectar dos transistores en serie** (uno después del otro) entre la fuente de voltaje y el suelo (GND). 
+
+La salida se toma del nodo común entre los dos transistores.
+
+Cuando se aplican voltajes a ambas entradas, ambos transistores deben estar "encendidos" para que la salida sea "1". 
+
+Si cualquiera de los transistores está apagado, la salida será "0".
+
+### Puerta OR
+
+Una puerta OR produce un resultado de "1" si al menos una de sus entradas es "1".
+
+Para construir una puerta OR utilizando transistores, puedes **conectar dos transistores en paralelo** entre la fuente de voltaje y el suelo (GND). 
+
+La salida se toma del nodo común entre los dos transistores.
+
+Si cualquiera de las entradas se aplica con un voltaje "1", al menos uno de los transistores estará "encendido", lo que hará que la salida sea "1".
+
+### Puerta NOT
+
+Una puerta NOT (también conocida como inversor) produce una salida inversa de su entrada. 
+
+Es decir, si la entrada es "1", la salida será "0", y si la entrada es "0", la salida será "1".
+
+Para construir una puerta NOT utilizando transistores, puedes conectar un transistor de manera que la entrada esté conectada a la base y la salida se tome del colector. 
+
+La salida será el inverso de la entrada.
+
+Cuando la entrada es "1", el transistor está "encendido" y la salida es "0". 
+
+Cuando la entrada es "0", el transistor está "apagado" y la salida es "1".
+
+
+Estos son solo ejemplos básicos de cómo se pueden construir puertas lógicas utilizando transistores. 
+
+En la práctica, se utilizan configuraciones más complejas y se combinan varias puertas lógicas para formar circuitos digitales más sofisticados.
+
+## Nivel 6: Microprocesador
+
+Construir un microprocesador utilizando puertas lógicas sería una tarea enormemente compleja debido a la cantidad masiva de puertas lógicas y la interconexión necesaria. 
+
+Sin embargo, es útil entender cómo se pueden utilizar puertas lógicas para construir los componentes básicos que forman un microprocesador.
+
+A grandes rasgos, esos componentes básicos, incluyen la unidad de control, la unidad aritmético lógica (ALU), los registros y la memoria.
+
+## Nivel 7: Software
+
+Los microprocesadores son capaces de ejecutar una amplia variedad de software, que puede dividirse en varias categorías principales:
+
+### Sistemas operativos
+
+Los sistemas operativos son el software principal que controla y coordina el funcionamiento de un microprocesador y sus recursos. 
+
+Ejemplos de sistemas operativos incluyen Microsoft Windows, macOS, Linux, Android, iOS, entre otros. 
+
+Estos sistemas operativos proporcionan una **interfaz entre el hardware del microprocesador y el software de aplicación**, permitiendo a los usuarios interactuar con sus computadoras y dispositivos.
+
+### Software de aplicación
+
+Este es el software que los usuarios ejecutan para realizar tareas específicas en sus dispositivos. 
+
+Incluye una amplia gama de programas y aplicaciones, como procesadores de texto, hojas de cálculo, navegadores web, reproductores multimedia, juegos, aplicaciones de productividad, herramientas de desarrollo de software, aplicaciones de redes sociales, entre otros.
+
+### Firmware y controladores
+
+El firmware es un tipo de software que está integrado en el hardware del microprocesador y proporciona instrucciones de bajo nivel para controlar dispositivos y componentes específicos. 
+
+Los controladores son programas de software que permiten que el sistema operativo y el hardware del microprocesador se comuniquen entre sí y funcionen correctamente. 
+
+Esto incluye controladores para dispositivos de entrada/salida como teclados, ratones, impresoras, tarjetas de red, tarjetas gráficas, entre otros.
+
+### Software embebido
+
+Este es el software diseñado específicamente para ser ejecutado en sistemas embebidos, que son sistemas informáticos especializados integrados en dispositivos y equipos electrónicos. 
+
+El software embebido puede incluir sistemas operativos en tiempo real (RTOS), controladores de dispositivo, firmware de control de dispositivos, y aplicaciones específicas para el dispositivo en cuestión.
+
+### Software de desarrollo
+
+Este tipo de software se utiliza para crear y desarrollar otros programas y aplicaciones. 
+
+Incluye herramientas de compilación, entornos de desarrollo integrados (IDE), depuradores, editores de código, y otras utilidades que facilitan el proceso de escritura, compilación, depuración y mantenimiento de software.
+
+
+# Audio digital
 
 * Problema de los sistemas analógicos. Información asociada a la forma de la onda. Se degrada
 * Conversión a números

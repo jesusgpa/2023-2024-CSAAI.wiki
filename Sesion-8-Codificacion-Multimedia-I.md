@@ -47,7 +47,7 @@ Golpean a las **moléculas de aire** y estas a su vez a otras, por lo que el son
 
 Si medimos lo que se mueve una **molécula** (su vibración) con respecto al **tiempo**, obtenemos una gráfica que tiene una determinada **forma**.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-02.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/master/S08/Images/audio-02.png)
 
 ### Atenuación
 

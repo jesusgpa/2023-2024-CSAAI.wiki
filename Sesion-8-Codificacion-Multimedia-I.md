@@ -155,7 +155,7 @@ Esta nueva señal que aparece en el cable, que es **análoga** a la señal de so
 
 Y como es una señal que representa audio, se denomina **audio analógico**.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-11.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-11.png)
 
 La **señal acústica** se ha convertido en una **señal de voltaje**. 
 
@@ -179,7 +179,7 @@ Si conectamos un LED directamente a una fuente de alimentación (a una pila), se
 
 Tanta que al cabo de pocos segundos el LED se destruye.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-12.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-12.png)
 
 ¿Cómo lograr que el LED se encienda sin que se rompa? Hay que **domar los electrones**, para hacer que circulen menos. 
 
@@ -195,13 +195,13 @@ Si colocamos una resistencia mayor, el LED luce menos, y además consume menos.
 
 Gracias a la **electrónica analógica** tenemos una capacidad enorme para **captar**, **manipular**, **almacenar**, **transportar** y **reconstruir** la señal de **Audio**. 
 
-Ahora sí que podemos llevar el audio a lugares lejanos sin tener que usar un altavoz enorme 😂
+Ahora sí que podemos llevar el audio a lugares lejanos sin tener que usar un altavoz enorme :)
 
 Esta figura resume el **proceso de transmisión**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-13.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-13.png)
 
-* **Captura**:
+## Captura
 
 Al **hablar** se genera la **señal acústica** (física) que tiene una **forma de onda** determinada. 
 
@@ -209,7 +209,7 @@ El **micrófono** la convierte a una señal de **electrónica analógica**, de m
 
 O dicho de otra forma, los electrones vibran de **manera análoga** a las moléculas del aire.
 
-* **Manipulación**:
+## Manipulación
 
 La señal analógica se puede **modificar**. 
 
@@ -219,7 +219,7 @@ La salidas de los micrófonos es una señal electrónica muy pequeña.
 
 Hay que amplificarla para poder tratarse en los sistemas siguientes.
 
-* **Almacenamiento**:
+## Almacenamiento
 
 La señal analógica se puede **almacenar** en sistemas de **almacenamiento magnéticos**: Se convierte a una **señal magnética**, que es análoga a la eléctrica. 
 
@@ -227,27 +227,27 @@ Y también se puede **leer**: es el paso inverso.
 
 Convertir la señal magnética otra vez en señal eléctrica.
 
-* **Transmisión**:
+## Transmisión
 
 La señal analógica se **transmite** hacia un **lugar lejano**, usando un **medio de transmisión**, que pueden ser **ondas electromagnéticas** que se propagan por el vacío o señales eléctricas por un cable. 
 
 Para hacer esto la señal analógica hay que modificarla y transformarla.
 
-* **Recepción**:
+## Recepción
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-14.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-14.png)
 
 La señal se **recibe** en la otra parte del mundo, a través de un **receptor**. 
 
 Lo que se obtiene es una señal igual a la enviada, aunque puede estar más atenuada o amplificada.
 
-* **Reconstrucción**:
+## Reconstrucción
 
 Finalmente, la señal se convierte nuevamente a una **señal acústica** a través de un **altavoz**. 
 
 Los electrones que vibran de forma análoga a las moléculas de aire siguiendo la forma de la onda original, pasan por un **electroimán** que genera un campo magnético que hace a su vez **vibrar una membrana** que **golpea** las **moléculas de aire transmitiendoles el **patrón original de movimiento**, y por tanto nuestro oído humano escucha el mismo sonido (o al menos, algo muy parecido).
 
-### Señales analógicas e información
+## Señales analógicas e información
 
 La **información** que contienen estas señales analógicas es el **patrón de movimiento** de las moléculas de aire que representa un sonido que nosotros entendemos: una palabra, una frase, etc... 
 

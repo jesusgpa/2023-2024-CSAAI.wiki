@@ -119,7 +119,7 @@ Y se produce porque las **atenuaciones son diferentes** para las frecuencias que
 
 Unas frecuencias **se atenúan más** que otras, para la misma distancia.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-08.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-08.png)
 
 Fijaros en un efecto muy importante de esto. 
 
@@ -133,9 +133,9 @@ O lo que es lo mismo, **si la forma cambia**, **perdemos información**
 
 ¿Cómo llevamos ese movimiento de las moléculas de aire a otro sitio? 
 
-Una solución podría ser poner un **altavoz ENORME**, que transmita a las moléculas muchísima energía 😂😂😂 
+Una solución podría ser poner un **altavoz ENORME**, que transmita a las moléculas muchísima energía :)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-09.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-09.png)
 
 No parece una opción muy seria
 
@@ -149,7 +149,7 @@ Eso es precisamente lo que hace un **micrófono**: Es un **transductor piezo-ele
 
 Aparece un **voltaje** que tiene una **forma análoga** a la forma de onda de la señal de **presión** del sonido recibido.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-10.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-10.png)
 
 Esta nueva señal que aparece en el cable, que es **análoga** a la señal de sonido, se denomina **señal analógica**. 
 

@@ -71,7 +71,7 @@ La frecuencia sería exactamente **f**, que es la de la fuente.
 
 ¿Se modifica la frecuencia? 
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-04.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-04.png)
 
 * La **frecuencia es un invariante**: el medio **NO** la cambia. 
 

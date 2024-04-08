@@ -407,6 +407,8 @@ En los chips de silicio, el SiO2 se utiliza como aislante entre las capas de met
 
 Materiales artificiales creados por el hombre (no existen en la naturaleza).
 
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/semiconductores-tipos.jpeg)
+
 Un semiconductor basado en el silicio es un material semiconductor cuya estructura y propiedades se basan en el uso del silicio como componente principal. 
 
 

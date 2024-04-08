@@ -95,7 +95,7 @@ Cuando lo hacemos, no emitimos tonos puros, sino señales con **formas más comp
 
 ¿Y qué ocurre en estos casos? ¿La **forma de la onda** recibida en un punto más lejano es igual a la **forma original**, aunque atenuada?
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-06.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-06.png)
 
 Estas formas, en realidad, las podemos descomponer como **combinaciones lineales de tonos**. 
 
@@ -105,7 +105,7 @@ Para calcular la forma final podeos basarnos en los **tonos individuales**, de l
 
 La nueva forma obtenida, ¿es igual a la original pero atenuada?
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-07.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-07.png)
 
 Desafortunadamente la respuest es **NO**. 
 

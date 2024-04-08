@@ -17,7 +17,6 @@
 * [Electrónica analógica](#electr%C3%B3nica-anal%C3%B3gica)
   * [Señales analógicas e información](#se%C3%B1ales-anal%C3%B3gicas-e-informaci%C3%B3n)  
 * [Niveles](#niveles)  
-  * [Nivel 1: Átomo de Silicio](#nivel-1-%C3%81tomo-de-silicio)  
 * [Audio digital](#audio-digital)
 * [Electrónica digital](#electr%C3%B3nica-digital)
 * [Bits: Niveles](#bits-niveles)

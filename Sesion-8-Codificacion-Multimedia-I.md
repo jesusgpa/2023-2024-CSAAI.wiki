@@ -235,11 +235,11 @@ Para hacer esto la señal analógica hay que modificarla y transformarla.
 
 ## Recepción
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-14.png)
-
 La señal se **recibe** en la otra parte del mundo, a través de un **receptor**. 
 
 Lo que se obtiene es una señal igual a la enviada, aunque puede estar más atenuada o amplificada.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-14.png)
 
 ## Reconstrucción
 
@@ -264,7 +264,11 @@ Los dos más importantes son:
 * **El ruido**: Los electrones no son entes estáticos, sino que vibran. Y esta vibración cambia con la temperatura. Los electrones que transportan la señal analógica vibran por esta señal, pero le suman su **propia vibración**: La señal analógica ya no es exactamente igual, sino que incorpora este ruido
 * **Amplificación del ruido**: El ruido se combina con la señal analógica y forma parte de ella. Ya no los podemos separar. Por tanto, al amplificarla, también se amplifica este ruido
 
-La pregunta entonces es... **¿Existe una forma mejor de transportar y almacenar las señales que nos garantice que no se van degradando?**. ¡SI! ¡EL AUDIO DIGITAL! 🙂
+La pregunta entonces es... 
+
+**¿Existe una forma mejor de transportar y almacenar las señales que nos garantice que no se van degradando?**. 
+
+**Sí, el audio digital.**
 
 ## Niveles
 
@@ -276,9 +280,9 @@ El modelo es como el que ya conocéis de las **capas de red**.
 
 En cada capa se introduce una **abstracción**, y permite abordar nuevos problemas sin tener que conocer los detalles de los **niveles inferiores**.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/niveles-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/niveles-01.png)
 
-### Nivel 1: Átomo de silicio
+## Nivel 1: Átomo de silicio
 
 Empezaremos nuestra torre desde el **nivel del átomo**. 
 
@@ -290,7 +294,7 @@ En el caso de la electrónica, el átomo que más nos interesa es el de [Silicio
 
 El **Átomo de silicio** está representado en esta figura:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S8/Images/Atomo-silicio.svg)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S8/Images/Atomo-silicio.svg)
 
 **¡OJO! ¡Es una representación para entender sus propiedades, pero Físicamente el átomo no es exactamente así!** 
 
@@ -307,7 +311,7 @@ Los orbitales forman un **tetraedro**, en el que el núcleo está en el centro y
 
 * **Aplicación práctica**: Esta representación del átomo de Silicio está modelada con el programa FreeCAD. 
 
-Descarga su [modelo 3D](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S8/Images/si-atom.fcstd) y ábrelo con FreeCAD para entender mejor su estructura.
+Descarga su [modelo 3D](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S8/Images/si-atom.fcstd) y ábrelo con FreeCAD para entender mejor su estructura.
 
 -------
 
@@ -326,7 +330,7 @@ Descarga su [modelo 3D](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/ma
 * Conversión a números
 * Garantizado por las matemáticas: Teorema de Nyquist
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/digital-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/digital-01.png)
 
 * Señal digital: Números. Estamos en el reino de los números. ¡Matemáticas!
 * No hay degradación por copia
@@ -362,7 +366,7 @@ Descarga su [modelo 3D](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/ma
 
 ## Descargas
 
-* [Diapositivas sobre codificación multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S08-codif-mult-I/download/T07-codificacion_multimedia.pdf)
+* [Diapositivas sobre codificación multimedia](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/T07-codificacion_multimedia.pdf)
 
 # Curioso
 

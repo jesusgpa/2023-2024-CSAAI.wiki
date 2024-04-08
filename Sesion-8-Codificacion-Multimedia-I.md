@@ -161,7 +161,11 @@ La **señal acústica** se ha convertido en una **señal de voltaje**.
 
 Al colocar una **carga** y cerrar el circuito, se convierte la señal de voltaje en una **señal de corriente**. 
 
-Lo que se consigue es que ... **¡¡Los electrones vibren de manera análoga a como lo hacen las moléculas del aire!!** ¡Hemos transmitido la vibración de las moléculas a los electrones! ¡¡Hemos copiado la señal acústica en señal eléctrica!!
+Lo que se consigue es que ... **Los electrones vibren de manera análoga a como lo hacen las moléculas del aire** 
+
+Hemos transmitido la vibración de las moléculas a los electrones. 
+
+**Hemos copiado la señal acústica en señal eléctrica**.
 
 ## Electrónica analógica
 
@@ -197,7 +201,7 @@ Gracias a la **electrónica analógica** tenemos una capacidad enorme para **cap
 
 Ahora sí que podemos llevar el audio a lugares lejanos sin tener que usar un altavoz enorme :)
 
-Esta figura resume el **proceso de transmisión**
+Esta figura resume el **proceso de transmisión**.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-13.png)
 
@@ -245,7 +249,7 @@ Lo que se obtiene es una señal igual a la enviada, aunque puede estar más aten
 
 Finalmente, la señal se convierte nuevamente a una **señal acústica** a través de un **altavoz**. 
 
-Los electrones que vibran de forma análoga a las moléculas de aire siguiendo la forma de la onda original, pasan por un **electroimán** que genera un campo magnético que hace a su vez **vibrar una membrana** que **golpea** las **moléculas de aire transmitiendoles el **patrón original de movimiento**, y por tanto nuestro oído humano escucha el mismo sonido (o al menos, algo muy parecido).
+Los electrones que vibran de forma análoga a las moléculas de aire siguiendo la forma de la onda original, pasan por un **electroimán** que genera un campo magnético que hace a su vez **vibrar una membrana** que **golpea** las **moléculas de aire** transmitiendoles el **patrón original de movimiento**, y por tanto nuestro oído humano escucha el mismo sonido (o al menos, algo muy parecido).
 
 ## Señales analógicas e información
 

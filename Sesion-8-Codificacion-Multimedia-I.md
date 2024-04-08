@@ -127,6 +127,14 @@ Si la **forma de onda transporta información**, nos interesa que esta forma no 
 
 O lo que es lo mismo, **si la forma cambia**, **perdemos información**
 
+## Ejemplos de distorsión utilizando la Web Audio API de JavaScript
+
+En este ejemplo vemos (escuchamos) como se puede cambiar la voz utilizando diferentes filtros.
+
+[Voice Change o Matic](https://mdn.github.io/voice-change-o-matic/)
+
+## WooClap Time!
+
 ## Audio electrónico
 
 ¿Cómo podemos llevar una señal de **audio físico** a un sitio lejano? 

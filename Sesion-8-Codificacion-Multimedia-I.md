@@ -294,7 +294,7 @@ En el caso de la electrónica, el átomo que más nos interesa es el de [Silicio
 
 El **Átomo de silicio** está representado en esta figura:
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S8/Images/Atomo-silicio.svg)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/Atomo-silicio.svg)
 
 **¡OJO! ¡Es una representación para entender sus propiedades, pero Físicamente el átomo no es exactamente así!** 
 
@@ -311,7 +311,7 @@ Los orbitales forman un **tetraedro**, en el que el núcleo está en el centro y
 
 * **Aplicación práctica**: Esta representación del átomo de Silicio está modelada con el programa FreeCAD. 
 
-Descarga su [modelo 3D](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S8/Images/si-atom.fcstd) y ábrelo con FreeCAD para entender mejor su estructura.
+Descarga su [modelo 3D](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/si-atom.fcstd) y ábrelo con FreeCAD para entender mejor su estructura.
 
 -------
 
@@ -366,7 +366,7 @@ Descarga su [modelo 3D](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S8/
 
 ## Descargas
 
-* [Diapositivas sobre codificación multimedia](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/T07-codificacion_multimedia.pdf)
+* [Diapositivas sobre codificación multimedia](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/T07-codificacion_multimedia.pdf)
 
 # Curioso
 

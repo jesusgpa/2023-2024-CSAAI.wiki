@@ -399,6 +399,8 @@ Descarga su [modelo 3D](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08
 * ¡Todo lo que nos llega son números!
 * Internet: Red digital. Especializada en el transporte de números. ¡Cualquier señal se puede convertir a número! 
 
+## WooClap Time!
+
 ## Descargas
 
 * [Diapositivas sobre codificación multimedia](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/T07-codificacion_multimedia.pdf)

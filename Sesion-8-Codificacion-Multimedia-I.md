@@ -348,10 +348,63 @@ Los orbitales forman un **tetraedro**, en el que el núcleo está en el centro y
 
 Descarga su [modelo 3D](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/si-atom.fcstd) y ábrelo con FreeCAD para entender mejor su estructura.
 
--------
 
-* Materiales. Uniendo átomos se obtienen materiales. Física del estado sólido (Ej. Si. Cristales de Silicio)
+## Nivel 2: Materiales
+
+Uniendo átomos de silicio se obtienen materiales apropiados para la electrónica. 
+
+Las principales propiedades que lo hacen tan adecuado son las siguientes:
+
+### Propiedades semiconductores
+
+El silicio es un semiconductor intrínseco, lo que significa que su comportamiento eléctrico puede modificarse fácilmente mediante **dopaje** para crear regiones tipo N (exceso de electrones) y tipo P (exceso de huecos). 
+
+Esta propiedad es esencial para la fabricación de dispositivos electrónicos como transistores, diodos y circuitos integrados.
+
+
+### Estabilidad térmica y mecánica
+
+Los cristales de silicio tienen una alta estabilidad térmica y mecánica, lo que los hace ideales para su uso en una amplia gama de condiciones ambientales. 
+
+Esto es importante para garantizar la fiabilidad y durabilidad de los dispositivos electrónicos, especialmente aquellos que operan en entornos extremos.
+
+### Cristalografía bien definida
+
+El silicio forma una estructura cristalina cúbica centrada en el diamante, lo que significa que los átomos de silicio se organizan en una red tridimensional regular. 
+
+Esta estructura cristalina proporciona una plataforma estable para la fabricación de dispositivos electrónicos con propiedades eléctricas y mecánicas consistentes y predecibles.
+
+<!--
+Física del estado sólido (Ej. Si. Cristales de Silicio)
+
   * Cristales de Si: No conductores. e- están fijados. No se pueden mover. No hay corriente. No se pueden domar
+-->
+
+Y algunos de los materiales que suelen producir para la fabricación de aparatos electrónicos son los siguientes:
+
+### Silicio monocristalino
+
+Es el material base para la mayoría de los dispositivos semiconductores, como los transistores y los circuitos integrados. 
+
+Se obtiene a partir de lingotes de silicio fundido que se solidifican en forma de cristal único. 
+
+Este material se utiliza para fabricar **chips de silicio** en los que se encuentran millones de transistores interconectados.
+
+### Silicio policristalino
+
+Es una forma de silicio en la que los cristales individuales tienen diferentes orientaciones. 
+
+Aunque no es tan puro como el silicio monocristalino, es menos costoso de producir y se utiliza en aplicaciones donde se requiere menos precisión, como paneles solares fotovoltaicos y algunos componentes electrónicos de potencia.
+
+### Óxido de silicio (SiO2)
+
+Es un material dieléctrico utilizado en la fabricación de aislantes y aisladores en dispositivos electrónicos. 
+
+En los chips de silicio, el SiO2 se utiliza como aislante entre las capas de metal y como dieléctrico en los transistores de óxido de metal-óxido semiconductor (MOSFETs).
+
+
+
+
 * Semiconductores. Materiales artificiales creados por el hombre (no existen en la naturaleza). Cristales de Si dopados. Si N, e- de más. Si P, e- de menos
   * Unión PN--> diodos
   * Unión NPN --> Transistor!

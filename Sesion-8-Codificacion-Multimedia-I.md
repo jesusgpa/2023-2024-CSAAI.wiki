@@ -571,7 +571,7 @@ Este tipo de software se utiliza para crear y desarrollar otros programas y apli
 Incluye herramientas de compilación, entornos de desarrollo integrados (IDE), depuradores, editores de código, y otras utilidades que facilitan el proceso de escritura, compilación, depuración y mantenimiento de software.
 
 
-# Audio digital
+# Una breve Introducción al Audio digital
 
 * Problema de los sistemas analógicos. Información asociada a la forma de la onda. Se degrada
 * Conversión a números

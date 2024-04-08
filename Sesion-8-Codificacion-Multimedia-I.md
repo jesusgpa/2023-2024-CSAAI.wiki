@@ -477,6 +477,11 @@ En otras palabras, la corriente que fluye de la base al emisor controla la corri
 
 Esto permite que el transistor actúe como un **interruptor controlado electrónicamente**.
 
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/transistores-npn-pnp.png)
+
+La principal diferencia entre un transistor NPN y un transistor PNP radica en la polaridad de las cargas en la base y en la dirección de la corriente principal entre el emisor y el colector. 
+
+En un transistor NPN, la base es P y la corriente principal es causada por electrones (cargas negativas), mientras que en un transistor PNP, la base es N y la corriente principal es causada por huecos (cargas positivas).
 
 ## Nivel 5: Puertas lógicas
 

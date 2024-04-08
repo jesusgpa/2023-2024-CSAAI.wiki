@@ -576,6 +576,8 @@ Este es el software diseñado específicamente para ser ejecutado en sistemas em
 
 El software embebido puede incluir sistemas operativos en tiempo real (RTOS), controladores de dispositivo, firmware de control de dispositivos, y aplicaciones específicas para el dispositivo en cuestión.
 
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/software-embebido.jpg)
+
 ### Software de desarrollo
 
 Este tipo de software se utiliza para crear y desarrollar otros programas y aplicaciones. 

@@ -43,7 +43,7 @@ Cuando hablamos, nuestras **cuerdas vocales** se ponen a **vibrar**.
 
 Golpean a las **moléculas de aire** y estas a su vez a otras, por lo que el sonido se va **propagando**.
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/master/S08/Images/audio-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/audio-01.png)
 
 Si medimos lo que se mueve una **molécula** (su vibración) con respecto al **tiempo**, obtenemos una gráfica que tiene una determinada **forma**.
 

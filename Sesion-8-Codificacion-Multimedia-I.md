@@ -485,7 +485,9 @@ En un transistor NPN, la base es P y la corriente principal es causada por elect
 
 ## Nivel 5: Puertas lógicas
 
-Las puertas lógicas son bloques fundamentales en la lógica digital que realizan operaciones lógicas básicas, como AND, OR y NOT, en señales binarias (0 y 1). 
+Las puertas lógicas son bloques fundamentales en la lógica digital que realizan operaciones lógicas básicas, como AND, OR y NOT, en señales binarias (0 y 1).
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S08/Images/puertas-logicas.jpg)
 
 Estas puertas lógicas pueden construirse utilizando transistores. 
 

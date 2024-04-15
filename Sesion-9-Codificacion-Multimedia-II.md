@@ -62,7 +62,7 @@ Hay tres **etapas**:
 * **Codificación**: Se reduce la cantidad de muestras, para que haya menor cantidad de datos que transmitir. Puede haber también degradación o pérdida de calidad.
 * **Encapsulado**: Las muestras se divide en paquetes que se pueden enviar por Internet.
 
-### Conversión Analógico-Digital
+## Conversión Analógico-Digital
 
 El **audio digital** se obtiene a partir de la **digitalización** de la señal analógica eléctrica, usando un **conversor analógico/digital**.
 
@@ -70,7 +70,7 @@ El proceso tiene dos fases: **Muestreo** y **cuantificación**.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/audio-02.png)
 
-#### Muestreo
+### Muestreo
 
 Durante el **muestreo** se dejan pasar solo el **voltaje** de la señal durante ciertos instantes de tiempo, permaneciendo el resto a **0v**.
 
@@ -92,7 +92,7 @@ Así, una señal de audio de **1Khz**, hay que tomar muestras al menos a la frec
 
 ¿Qué significa reconstrucción total? Que la señal analógica reconstruida a partir de las muestras es **INDISTINGUIBLE** de la original.
 
-### Ejercicio
+## Ejercicio
 
 Se tiene una **señal de audio** de ancho de banda de **8Khz** que se **muestrea** a las frecuencias de 20Khz y a 40Khz. 
 
@@ -102,7 +102,7 @@ Se tiene una **señal de audio** de ancho de banda de **8Khz** que se **muestrea
 
 (suponiendo que no hay cuantificación)
 
-### Cuantificación 
+## Cuantificación 
 
 A la **salida** del conversor analógico digital se obtienen **números en binarios**, con un **número fijo de bits**.
 
@@ -120,7 +120,7 @@ Y por ello, la señal analógica reconstruida, **NO** será exactamente igual a 
 
 A la salida del **conversor A/D** tenemos un **chorro de bits**, el **bitrate**, que se mide en **bits por segundo**(bits/s ó bps)
 
-#### Ejemplo
+## Ejemplo
 
 Una señal de audio se muestrea a una **frecuencia** de **1Khz** y se usa un conversor A/D de **8 bits**. 
 
@@ -128,7 +128,7 @@ Una señal de audio se muestrea a una **frecuencia** de **1Khz** y se usa un con
 
 Se están tomando 1000 muestras por segundo, y como cada muestra es de 8 bits, se tendrá un **bitrate de 8000 bits por segundo** (8Kbps)
 
-### Formatos PCM y LPCM
+## Formatos PCM y LPCM
 
 El primer formato de **audio digital** fue el [PCM](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_impulsos_codificados): Modulación por impulsos codificados (MIC en español)
 
@@ -147,7 +147,7 @@ El **primer formato** elegido por la **industria multimedia** fue una variante d
   * **CDs**: Muestreo a 44.1KHz con 16 bits por muestra
   * **DVDs**: Muestreo a 192KHz con 24 bits por muestra  
 
-### CODECS
+## CODECS
 
 Del **conversor A/D** salen las **muestras en bruto**, con una cierta velocidad (bps). 
 
@@ -185,7 +185,7 @@ Ahora, tanto el **codificador** del emisor, como el **decodificador** del recept
 
 Conseguimos **reducir** el tamaño a costa de necesitar **más recursos** de procesamiento
 
-#### Códecs de audio más comunes
+### Códecs de audio más comunes
 
 * **[PCM](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_impulsos_codificados)**. Sin compresión. Binario natural
 * [AMR](https://es.wikipedia.org/wiki/Compresi%C3%B3n_multi-tasa_adaptativa). Usado en Telefonía (GSM).  Frames de 20ms con 160 muestras a 8Khz (8 bits). Baja calidad
@@ -193,7 +193,7 @@ Conseguimos **reducir** el tamaño a costa de necesitar **más recursos** de pro
 * [Opus](https://es.wikipedia.org/wiki/Opus_(c%C3%B3dec)). Códec Libre. Formato contenidos del Ogg. Las notas de voz de WhatsApp usan Opus
 * [AAC](https://es.wikipedia.org/wiki/Advanced_Audio_Coding). Sucesor del MP3. Alta calidad. Servicios de streaming 
 
-### Encapsulado del Audio
+## Encapsulado del Audio
 
 Para poder enviar el audio por **internet** lo tenemos que **convertir en un paquete**: hay que dividir el chorro de bits en **frames**, que típicamente contienen un **fragmento** de audio de **longitud fija**
 
@@ -215,7 +215,7 @@ Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento bá
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-01.png)
 
-### Luz
+## Luz
 
 La luz está compuesta por **ondas electromagnéticas**. 
 
@@ -235,7 +235,7 @@ En concreto la franja comprendida entre los 380 nm y los 780 nm.
 
 Mediante los **fotorreceptores** situados en el ojo humano, somos capaces de percibir las diferentes longitudes de onda como un color diferente, lo veremos más adelante, la descomposición de la luz blanca en todas sus longitudes de onda mediante un prisma nos permite ver los colores que la componen.
 
-#### Propiedades: reflexión y refracción
+## Propiedades: reflexión y refracción
 
 Cuando una onda electromagnética pasa de un medio a otro, la onda se divide en dos: una parte se refleja y otra parte entra en el medio.
 
@@ -259,7 +259,7 @@ Si hacemos girar un disco con los colores del arco iris, veremos cómo aparece e
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-04.png)
 
-#### Colores primarios: Rojo-Verde-Azul
+## Colores primarios: Rojo-Verde-Azul
 
 El ojo humano tiene **fotoreceptores** que son sensibles a ondas electromagnéticas de tres frecuencias: las correspondientes a rojo, verde y azul (En inglés [RBG](https://es.wikipedia.org/wiki/RGB)). 
 
@@ -275,7 +275,7 @@ Es lo que se denomina la [Síntesis aditiva](https://es.wikipedia.org/wiki/S%C3%
 
 Por tanto, para **obtener imágenes de vídeo**, sólo hay que capturar estos **tres colores primarios**
 
-### Vídeo analógico
+## Vídeo analógico
 
 La **intensidad de luz** de las componentes primarias, tendrán una **forma de onda**. 
 
@@ -303,7 +303,7 @@ La degradación de estas señales implica pérdida de información.
 
 Por ello pasamos al **mundo digital**.
 
-### Vídeo digital
+## Vídeo digital
 
 Al igual que sucedía con el audio digital, el **vídeo digital** son **NÚMEROS**. 
 
@@ -339,14 +339,14 @@ La información de **vídeo cruda** es enorme, por lo que los **CODECs** son ind
 
 Finalmente se encapsula en **frames** que van en los **paquetes** que se envían por Internet ([PDUs](https://es.wikipedia.org/wiki/Unidad_de_datos_de_protocolo)).
 
-### Captura de vídeo
+## Captura de vídeo
 
 * La magia está en el [transductor CCD](https://es.wikipedia.org/wiki/Dispositivo_de_carga_acoplada)
 * Sensor con células fotoeléctricas, cada una capta la intensidad de un color
 * Muestreo en tiempo y en espacio
 * ¡Muchísima información!
 
-### Compresión de vídeo
+## Compresión de vídeo
 
 * Hay muchísima información:
   * Una señal PAL de televisión requeriría un bitrate de 216Mbps
@@ -357,7 +357,7 @@ Finalmente se encapsula en **frames** que van en los **paquetes** que se envían
   * Compresión sin pérdidas: Compresión reversible con el que se obtiene la imagen original. Factores de compresión de un orden de magnitud: 1M --> 100K
   * Compresión con pérdidas: La señal codificada NO es idéntica a la original. Mayor ratio de compresión a coste de pérdida en la calidad de la imagen
 
-### Encapsulado de vídeo
+## Encapsulado de vídeo
 
 * El vídeo se encapsula en frames (PDU)
 * En estos frames encontramos información como:
@@ -368,7 +368,7 @@ Finalmente se encapsula en **frames** que van en los **paquetes** que se envían
   * Vídeo codificado
   * ....
 
-### Códecs de vídeo más comunes
+## Códecs de vídeo más comunes
 
 * [MPEG2](https://es.wikipedia.org/wiki/MPEG-2) (1996). Se usa en TDT
 * [H.263](https://es.wikipedia.org/wiki/H.263) (1995). Muy fácil de codificar. Móviles
@@ -377,13 +377,13 @@ Finalmente se encapsula en **frames** que van en los **paquetes** que se envían
 * [Theora](https://es.wikipedia.org/wiki/Theora): Libre. Calidad un poco inferior a MPEG4
 * [VP8](https://es.wikipedia.org/wiki/VP8). De google, pero libre. Calidad algo inferior a H264
 
-#### FourCC
+### FourCC
 
 * [FourCC](https://es.wikipedia.org/wiki/FourCC): DIVX, XVID, H264, DX50...
 * Cadena de 4 caracteres que identifica a un CODEC
 * [En este enlace se listan todos los identificadores](https://www.fourcc.org/codecs.php)
 
-### Contenedores Multimedia
+## Contenedores Multimedia
 
 * Permiten encapsular y organizar flujos de media
 * Multiplexación: vídeo, audio, subtítulos

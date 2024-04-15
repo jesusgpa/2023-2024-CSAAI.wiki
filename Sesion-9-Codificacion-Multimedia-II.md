@@ -187,7 +187,7 @@ Conseguimos **reducir** el tamaño a costa de necesitar **más recursos** de pro
 
 #### Códecs de audio más comunes
 
-* **PCM**. Sin compresión. Binario natural
+* **[PCM](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_impulsos_codificados)**. Sin compresión. Binario natural
 * [AMR](https://es.wikipedia.org/wiki/Compresi%C3%B3n_multi-tasa_adaptativa). Usado en Telefonía (GSM).  Frames de 20ms con 160 muestras a 8Khz (8 bits). Baja calidad
 * [SPEEX](https://es.wikipedia.org/wiki/Speex).  Códec libre, para voz. Frames de 20ms con 160 muestras a 8Khz (8 bits) (Obsoleto--> Opus)
 * [Opus](https://es.wikipedia.org/wiki/Opus_(c%C3%B3dec)). Códec Libre. Formato contenidos del Ogg. Las notas de voz de WhatsApp usan Opus

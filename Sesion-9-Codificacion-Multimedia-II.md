@@ -41,6 +41,24 @@ Esos números hay que tratarlos antes de inyectarlos en una **red digital** para
 
 Veremos qué es lo que ocurre desde la **señal física** hasta su **entrada en Internet**.
 
+## Codificación multimedia
+
+La codificación multimedia se refiere al proceso de convertir datos de medios, como audio, video o imágenes, en un formato digital comprimido para su almacenamiento o transmisión eficiente. 
+
+Esta codificación se utiliza ampliamente en una variedad de aplicaciones, desde la transmisión de video online hasta la grabación de música en dispositivos móviles. 
+
+En la codificación de video y audio, se utilizan **algoritmos de compresión** para reducir el tamaño del archivo sin perder demasiada calidad perceptible. 
+
+Los **formatos de codificación** comunes incluyen **MPEG para video** y **MP3 para audio**, aunque hay muchos otros estándares y **codecs** disponibles.
+
+La codificación multimedia también implica la **compresión de imágenes**, como **JPEG para fotografías digitales**. 
+
+Los algoritmos de compresión en este caso eliminan información redundante o poco importante para reducir el tamaño del archivo.
+
+La eficiencia en la codificación multimedia es clave para la transmisión de datos a través de redes de banda limitada, como **Internet**, así como para el almacenamiento eficiente en dispositivos de almacenamiento físico, como **discos duros** y **tarjetas de memoria**. 
+
+La evolución de la tecnología de codificación multimedia continúa permitiendo la transmisión y almacenamiento de medios digitales de alta calidad con **tamaños de archivo cada vez más pequeños**.
+
 
 ## Audio
 

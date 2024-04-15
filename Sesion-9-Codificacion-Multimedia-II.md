@@ -48,9 +48,9 @@ Partimos del **esquema general** que vimos en la clase pasada.
 
 Este es nuestro escenario. 
 
-Si pulsáis en el botón derecho del ratón y le dais a **Ver imagen** la podréis ver con **mayor resolución**.
+Si pulsamos en el botón derecho del ratón y le dais a **Ver imagen** la podréis ver con **mayor resolución**.
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/Imagenes/audio-01.png)
 
 En esta sesión nos vamos a centrar en lo que ocurre desde que se **recibe la señal analógica** de audio hasta que **inyectamos** la señal digital en **Internet**, para transmitirla a otra parte del mundo.
 

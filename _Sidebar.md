@@ -50,15 +50,10 @@
 
 <!-- * [L10: Destruyendo ladrillos](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-10-Practica-3-3) -->
 
-
 ## Práctica 4: The Memory Games
 
-
-
 * [L10: Memory](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-10-Practica-4-1)
-<!--
-* [L11: The Memory, el juego](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-2)
--->
+* [L11: The Memory, el juego](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-2)
 
 ## Práctica 5
 

@@ -173,7 +173,7 @@ Como cada muestra son 6 bits, tenemos un grupo de 6x4 = 24 bits.
 
 El códec detecta que son múltiplos de 5 y los divide entre 5, obteniendo los números 10, 2, 3 y 4, que ahora al ser más pequeños, se pueden representar mediante 4 bits (0 - 15). 
 
-Además hay que añadir el número 5 para que el receptor realice la operación versa: multiplicar por 5 para obtener la señal digital original.
+Además hay que añadir el número 5 para que el receptor realice la operación inversa: multiplicar por 5 para obtener la señal digital original.
 
 Así que el códec saca por su salida **5 números de 4 bits**: En total **20 bits**. 
 
@@ -206,6 +206,8 @@ Este paquete estará formado por las **propias muestras** y una **información a
 * etc...
 
 Y luego se envía por **internet** usando el **protocolo de nivel inferior** requerido: UDP, TCP, HTTP, etc...
+
+## WooClap Time
 
 ## Vídeo
 
@@ -397,6 +399,8 @@ Finalmente se encapsula en **frames** que van en los **paquetes** que se envían
   * [FLV](https://es.wikipedia.org/wiki/Flash_Video). Contenedores de Adobe
   * [MKV](https://es.wikipedia.org/wiki/Matroska). Matroska. Libre
   * [WebM](https://es.wikipedia.org/wiki/WebM). Libre. Extensión de Matroska. Diseñado para streaming
+
+## WooClap Time!
 
 ## Descargas
 

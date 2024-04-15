@@ -68,7 +68,7 @@ El **audio digital** se obtiene a partir de la **digitalización** de la señal 
 
 El proceso tiene dos fases: **Muestreo** y **cuantificación**.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-02.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/audio-02.png)
 
 #### Muestreo
 
@@ -82,7 +82,7 @@ Cada punto es una **muestra**.
 
 La frecuencia a la que se obtienen las muestras se denomina **frecuencia de muestreo** (o periodo de muestreo) y se mide en **muestras/segundos**. 
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-03.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/audio-03.png)
 
 En este proceso de discretización, **NO SE PIERDE CALIDAD**. 
 
@@ -112,7 +112,7 @@ Así, si representamos cada muestra con 8 bits, tendremos 256 niveles diferentes
 
 Si el **voltaje** de una muestra recae entre **dos niveles**, se aproxima al más cercano.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-04.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/audio-04.png)
 
 Debido a ello, al realizar la conversión a digital se está introduciendo un **error**. 
 
@@ -155,13 +155,13 @@ La misión de los **codecs** es reducir la cantidad de bits.
 
 Producen un **chorro de bits** a su salida que es menor que el de la entrada, de forma que la **calidad de la señal** no se degrade o lo haga lo menos posible.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-05.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/audio-05.png)
 
 Se basan en las **propiedades de los números** y en la **redundancia** que existe en la propia señal. 
 
 Para entender conceptualmente sus **principios de funcionamiento** haremos el siguiente **ejemplo**:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-06.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/audio-06.png)
 
 Imaginemos una **señal digital** que sale de un conversor A/D. 
 
@@ -197,7 +197,7 @@ Conseguimos **reducir** el tamaño a costa de necesitar **más recursos** de pro
 
 Para poder enviar el audio por **internet** lo tenemos que **convertir en un paquete**: hay que dividir el chorro de bits en **frames**, que típicamente contienen un **fragmento** de audio de **longitud fija**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-07.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/audio-07.png)
 
 Este paquete estará formado por las **propias muestras** y una **información adicional** en la **cabecera**:
 * Tipo de frame
@@ -211,7 +211,7 @@ Y luego se envía por **internet** usando el **protocolo de nivel inferior** req
 
 Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento básico** de las **señales de Vídeo**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-01.png)
 
 ### Luz
 
@@ -221,7 +221,7 @@ Al comportarse como una onda, tienen una **intensidad** (su amplitud) y una **fr
 
 Esta frecuencia es una magnitud objetiva, que se puede **medir**.
 
-![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/S09/Imagenes/video-espectro-electromagnentico.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-espectro-electromagnentico.png)
 
 A bajas frecuencias tenemos las **ondas de radio** que al incidir sobre materiales metálicos, hacen que los electrones se muevan.
 
@@ -231,7 +231,7 @@ Si seguimos subiendo tenemos la **el espectro de luz visible**, que es la porci�
 
 En concreto la franja comprendida entre los 380 nm y los 780 nm.
 
-Mediante los **fotoreceptores** situados en el ojo humano, somos capaces de percibir las diferentes longitudes de onda como un color diferente, lo veremos más adelante, la descomposición de la luz blanca en todas sus longitudes de onda mediante un prisma nos permite ver los colores que la componen.
+Mediante los **fotorreceptores** situados en el ojo humano, somos capaces de percibir las diferentes longitudes de onda como un color diferente, lo veremos más adelante, la descomposición de la luz blanca en todas sus longitudes de onda mediante un prisma nos permite ver los colores que la componen.
 
 #### Propiedades: reflexión y refracción
 
@@ -241,13 +241,13 @@ En ambos casos, **la frecuencia NO varía**.
 
 Sin embargo, el **ángulo de la onda refractada** depende de la longitud de onda, que sí que **cambia con el medio**.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-02.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-02.png)
 
 Esta propiedad es la que le sirvió a **Newton** para demostrar que **la luz blanca** está formada por componentes más fundamentales, que percibimos como **colores**.
 
 Es el famoso experimento del [prisma](https://es.wikipedia.org/wiki/Prisma_(%C3%B3ptica)).
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-03.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-03.png)
 
 Y también logró **reconstruir luz blanca** a partir de estas **componentes fundamentales**.
 
@@ -255,11 +255,11 @@ Otro experimento que nos permite reconstruir el color blanco, es el [Disco de Ne
 
 Si hacemos girar un disco con los colores del arco iris, veremos cómo aparece el **color blanco**.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-04.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-04.png)
 
 #### Colores primarios: Rojo-Verde-Azul
 
-El ojo humano tiene **fotoreceptores** que son sensibles a ondas electromagnégicas de tres frecuencias: las correspondientes a rojo, verde y azul (En inglés [RBG](https://es.wikipedia.org/wiki/RGB)). 
+El ojo humano tiene **fotoreceptores** que son sensibles a ondas electromagnéticas de tres frecuencias: las correspondientes a rojo, verde y azul (En inglés [RBG](https://es.wikipedia.org/wiki/RGB)). 
 
 A partir de la información recibida por estos receptores, nuestro cerebro crea los colores. 
 
@@ -269,7 +269,7 @@ Esta característica hace que usando **combinaciones** de estos **tres colores**
 
 Es lo que se denomina la [Síntesis aditiva](https://es.wikipedia.org/wiki/S%C3%ADntesis_aditiva_de_color)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-05.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-05.png)
 
 Por tanto, para **obtener imágenes de vídeo**, sólo hay que capturar estos **tres colores primarios**
 
@@ -281,13 +281,13 @@ Estas ondas inciden sobre la cámara y se convierten en **señales eléctricas a
 
 Ahora los electrones se moverán siguiendo la intensidad de luz recibida.
 
-Para poder transmitir las imágnes, hay que hacer ese proceso con las **3 intesidades** de los **colores primarios**: Rojo, verde y Azúl. 
+Para poder transmitir las imágenes, hay que hacer ese proceso con las **3 intensidades** de los **colores primarios**: Rojo, verde y Azúl. 
 
 Esto será necesario realizarlo para **cada Pixel**. 
 
 En el dibujo se muestra el esquema para un único pixel.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-06.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-06.png)
 
 Son señales analógicas **independientes**, cada una irá por su propio canal: el **canal de rojo**, del **verde** y del **azul**. 
 
@@ -309,11 +309,11 @@ Y por tanto se usan los mismos **circuitos digitales** para su manipulación, tr
 
 Los **circuitos digitales** manejan números, y da igual de dónde proceden esos números, si representan señales de audio, de vídeo o datos.
 
-El **esquema** de un **sistema digital de vídeo** aplicado a un **único pixel**, es el siguiente:
+El **esquema** de un **sistema digital de vídeo** aplicado a un **único píxel**, es el siguiente:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-07.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-07.png)
 
-Para cada pixel tenemos **tres señales analógicas** que se corresponden con las intensidades de los tres colores primarios. 
+Para cada píxel tenemos **tres señales analógicas** que se corresponden con las intensidades de los tres colores primarios. 
 
 Estas señales se **convierten a números** usando los conversores A/D y los tres canales se combinan en uno único mediante un **multiplexor**. 
 
@@ -327,7 +327,7 @@ Se convierte a una señal analógica y se muestra en la **pantalla**.
 
 El esquema de **transmisión del vídeo digital** es similar al del audio:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-08.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/Imagenes/video-08.png)
 
 Primero se **captura el vídeo**, y se pasa a **digital**. 
 
@@ -400,7 +400,7 @@ Finalmente se encapsula en **frames** que van en los **paquetes** que se envían
 
 ## Descargas
 
-* [Diapositivas sobre codificación multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S08-codif-mult-I/download/T07-codificacion_multimedia.pdf)
+* [Diapositivas sobre codificación multimedia](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S09/T07-codificacion_multimedia.pdf)
 
 # Autor
 

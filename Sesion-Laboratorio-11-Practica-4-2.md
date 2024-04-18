@@ -578,6 +578,39 @@ Recuerda que para la práctica es necesario incluir algún detalle más al funci
 
 Pero estoy seguro de que no te llevará mucho tiempo completarlo, la clave puede estar en el trabajo que has hecho en prácticas anteriores y los apuntes.
 
+## Extra: ¿Se puede utilizar imágenes en lugar de emojis?
+
+Sí, pero hay que tocar un poco el javascript.
+
+´´´js
+    //-- Creamos un array con los emojis que vamos a utilizar en nuestro juego
+    const emojis = ['🥔', '🍒', '🥑', '🌽', '🥕', '🍇', '🍉', '🍌', '🥭', '🍍']
+    const img = ['logo-urjc.png', 'logo-urjc.png', 'logo-urjc.png', 'logo-urjc.png', 'logo-urjc.png', 'logo-urjc.png']
+
+    //-- Elegimos un subconjunto de emojis al azar, así cada vez que comienza el juego
+    // es diferente.
+    // Es decir, si tenemos un array con 10 emojis, vamos a elegir el cuadrado de las
+    // dimensiones entre dos, para asegurarnos de que cubrimos todas las cartas
+    const picks = pickRandom(img, (dimensions * dimensions) / 2) 
+
+    //-- Después descolocamos las posiciones para asegurarnos de que las parejas de cartas
+    // están desordenadas.
+    const items = shuffle([...picks, ...picks])
+    
+    //-- Vamos a utilizar una función de mapeo para generar 
+    //  todas las cartas en función de las dimensiones
+    const cards = `
+        <div class="tablero" style="grid-template-columns: repeat(${dimensions}, auto)" grid-dimension="4">
+            ${items.map(item => `
+                <div class="card" item-back="${item}">
+                    <div class="card-front"></div>
+                    <div class="card-back"><img src="${item}" alt="Logo URJC"></div>
+                </div>
+            `).join('')}
+       </div>
+    `
+´´´
+
 ## ¡A practicar!
 
 * Implementa paso a paso la lógica del juego.

@@ -582,7 +582,29 @@ Pero estoy seguro de que no te llevará mucho tiempo completarlo, la clave puede
 
 Sí, pero hay que tocar un poco el javascript.
 
-´´´js
+En primer lugar utilizaremos un array de imágenes en lugar de el de emojis.
+
+```js
+const img = ['logo-urjc.png', 'logo-urjc.png', 'logo-urjc.png', 'logo-urjc.png', 'logo-urjc.png', 'logo-urjc.png']
+```
+
+Elegimos un subconjunto del array de imágenes pasando a pickRandom el array de imágenes.
+
+```js
+const picks = pickRandom(img, (dimensions * dimensions) / 2) 
+```
+
+Por último, a la hora de generar las cartas, tenemos que asegurarnos de utilizar la etiqueta html de imagen.
+
+```js
+<div class="card-back"><img src="${item}" alt="Logo URJC"></div>
+```
+
+Y el resto debería funcionar igual.
+
+Este es código completo.
+
+```js
     //-- Creamos un array con los emojis que vamos a utilizar en nuestro juego
     const emojis = ['🥔', '🍒', '🥑', '🌽', '🥕', '🍇', '🍉', '🍌', '🥭', '🍍']
     const img = ['logo-urjc.png', 'logo-urjc.png', 'logo-urjc.png', 'logo-urjc.png', 'logo-urjc.png', 'logo-urjc.png']
@@ -609,7 +631,7 @@ Sí, pero hay que tocar un poco el javascript.
             `).join('')}
        </div>
     `
-´´´
+```
 
 ## ¡A practicar!
 

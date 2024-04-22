@@ -30,7 +30,10 @@ Vamos a implementar una simulación muy básica.
 
 ## Diseñando la red
 
+Para poder enviar paquetes de datos a través de la red, una de las cosas que necesitamos es conocer la red.
+
 Vamos a empezar por generar una red de nodos conectados de manera aleatoria.
+
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L12/Images/nodos-01.png)
 

@@ -55,15 +55,15 @@
 * [L10: Memory](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-10-Practica-4-1)
 * [L11: The Memory, el juego](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-2)
 
-## Práctica 5
+## Práctica 5: Simulando la red
 
-<!-- ## Práctica 5: Simulando la red -->
+* [L12: Simulando la red](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
 
 <!--
-* [L12: Simulando la red](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
-* [L13: Realizador de TV](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-13-Practica-6-1)
+* [EXTRA: L12: Simulando la red](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
+* [EXTRA: L13: Realizador de TV](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-13-Practica-6-1)
 * L14: Laboratorio / Tutorías
-* [L15: T-Rex Runner Bot](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-15-T-Rex-Runner-Bot)
+* [EXTRA: L15: T-Rex Runner Bot](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-15-T-Rex-Runner-Bot)
 -->
 
 <!--

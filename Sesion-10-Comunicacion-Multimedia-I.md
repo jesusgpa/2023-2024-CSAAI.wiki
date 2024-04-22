@@ -77,7 +77,7 @@ Se **adaptan las aplicaciones** para incorporar los mecanismos posibles para min
 
 Se trabaja a **nivel de aplicación** porque no podemos cambiar la arquitectura de internet (aunque gradualmente se está haciendo).
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-03.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-03.png)
 
 ### Tipos de aplicaciones multimedia
 
@@ -99,9 +99,9 @@ Son las más restrictivas.
 
 NO puede haber interrupciones.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-04.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-04.png)
 
-**Streamig**
+**Streaming**
 Reproducción en el receptor los contenidos multimedia emitidos desde el emisor. 
 
 Los requisitos no son tan estrictos.  

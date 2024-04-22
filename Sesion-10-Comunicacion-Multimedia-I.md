@@ -304,7 +304,7 @@ El emisor envía **dos paquetes** seguidos y el **tiempo de encolamiento** en el
 
 Hacer el **diagrama de tiempos** y calcular el **retardo**.
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/mian/S10/Images/cola-03.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/cola-03.svg?sanitize=true)
 
 Los dos paquetes se reciben uno detrás de otro (tasa constante). 
 

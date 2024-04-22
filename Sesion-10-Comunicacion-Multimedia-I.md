@@ -180,11 +180,11 @@ En esta figura vemos el estado de **4 nodos** intermedios en un momento determin
 
 El **nodo 4** tiene su **cola llena**, por lo que **descartará** los paquetes que lleguen. 
 
-El nodo 1 está conectado a dos nodos, por lo que tiene **dos colas de salid**a. 
+El nodo 1 está conectado a dos nodos, por lo que tiene **dos colas de salida**. 
 
 Una de ellas está **vacía**, la otra tiene cuatro **paquetes esperando**.
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-7.svg)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-07.svg)
 
 El **tiempo** desde que llega un paquete hasta que se envía se llama **tiempo de encolamiento**. 
 
@@ -283,7 +283,7 @@ Los tiempos de **encolamiento** en 1 y 3 son de **5ms** (el mismo en ambos).
 
 Hacer el **diagrama de tiempos** de la comunicación y calcular el **retardo**.
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-02.svg)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/cola-02.svg)
 
 ### Ejercicio 1
 
@@ -298,13 +298,13 @@ La red que tenemos ahora es esta.
 
 Sólo hay un nodo intermedio entre el emisor y el receptor.
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-04.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/cola-04.svg?sanitize=true)
 
 El emisor envía **dos paquetes** seguidos y el **tiempo de encolamiento** en el nodo intermedio es de **2ms** para ambos. 
 
 Hacer el **diagrama de tiempos** y calcular el **retardo**.
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-03.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/mian/S10/Images/cola-03.svg?sanitize=true)
 
 Los dos paquetes se reciben uno detrás de otro (tasa constante). 
 
@@ -320,7 +320,7 @@ Veremos lo que sucede si ahora los tiempos de encolamiento en el nodo intermedio
 
 Supongamos que es de **1ms** para el paquete 1 y de **2ms** para el 2 (Antes de llegar el 2 al nodo, hay un pico de tráfico en ese nodo, y la cola ha aumentado).
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-05.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/cola-05.svg?sanitize=true)
 
 Los dos paquetes salen uno detrás del otro en el receptor, pero debido a los tiempos de encolamiento variables NO llegan seguidos, sino que hay una interrupción entre medias. 
 
@@ -338,7 +338,7 @@ Por ello hay que calcular adecuadamente este tiempo de playout para **garantizar
 
 En el caso del **ejemplo 2**, el tiempo mínimo de **playout** es el mostrado en la siguiente figura:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/playout-01.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/playout-01.svg?sanitize=true)
 
 Nada más recibir el **paquete 1** se puede empezar a **reproducir**, dado que el segundo se está recibiendo de forma continua: no hay saltos. 
 
@@ -350,13 +350,13 @@ En esos casos los paquetes no llegan de forma continua al receptor, por lo que l
 
 En este ejemplo se empieza a reproducir al comienzo de la recepción del paquete 2 (sería el tiempo de playout mínimo).
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/playout-02.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/playout-02.svg?sanitize=true)
 
 Si nos fijamos en la línea de reproducción, **no hay saltos**. 
 
 Hemos conseguido solucionar el problema, introduciendo un buffer para retrasar la reproducción.
 
-### Ejercicios
+## Ejercicios
 
 * **Ejercicio 2** 
 
@@ -389,8 +389,8 @@ Si tienes que programar la aplicación que se encargue de la reproducción
 
 ## Descargas
 
-* [Introducción a los servicios multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/download/Tema-7-Introduccion-servicios-multimedia.pdf). Albert Branch. Universidad Carlos III de Madrid
-* [Aplicaciones multimedia en la red Internet](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/download/notas_clase_tema_3.pdf). Apuntes de clase. Albert Branch. Universidad Carlos III de Madrid
+* [Introducción a los servicios multimedia](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Tema-7-Introduccion-servicios-multimedia.pdf). Albert Branch. Universidad Carlos III de Madrid
+* [Aplicaciones multimedia en la red Internet](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/notas_clase_tema_3.pdf). Apuntes de clase. Albert Branch. Universidad Carlos III de Madrid
 
 # Autor
 

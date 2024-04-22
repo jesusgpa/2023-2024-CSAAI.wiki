@@ -59,7 +59,7 @@ El **tráfico multimedia** está pensado para enviarse por **redes multimedia**,
 * **No se pueden congestionar**. Típicamente realizan un **control de la admisión**. Si todos los recursos están ocupados NO permiten acceder a más usuarios.
 * **Garantizan la calidad**. Una vez que estás dentro, tienen garantizada una **calidad mínima**.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-02.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-02.png)
 
 **Internet** es una red especializada en el **tráfico de datos**, y como tal, **NO** tiene los mecanismos que requieren las **aplicaciones multimedia**. 
 

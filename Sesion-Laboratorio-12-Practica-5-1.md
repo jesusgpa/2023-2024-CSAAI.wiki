@@ -92,6 +92,81 @@ button {
 }
 ```
 
+### JS: Vamos con la funcionalidad
+
+Para empezar vamos a necesitar algunas variables para trabajar.
+
+```js
+// Variables de trabajo
+const canvas = document.getElementById('networkCanvas');
+const ctx = canvas.getContext('2d');
+
+let redAleatoria;
+
+const nodeRadius = 20;
+const numNodos = 5;
+const nodeConnect = 2
+
+// Localizando elementos en el DOM
+const btnCNet = document.getElementById("btnCNet");
+```
+
+Además de una clase de tipo nodo, donde almacenaremos la información de cada nodo de la red.
+
+```js
+// Clase para representar un nodo en el grafo
+class Nodo {
+
+  constructor(id, x, y, delay) {
+    this.id = id; // Identificador del nodo
+    this.x = x; // Coordenada X del nodo
+    this.y = y; // Coordenada Y del nodo
+    this.delay = delay; // Retardo del nodo en milisegundos
+    this.conexiones = []; // Array de conexiones a otros nodos
+  }
+  
+  // Método para agregar una conexión desde este nodo a otro nodo con un peso dado
+  conectar(nodo, peso) {
+    this.conexiones.push({ nodo, peso });
+  }
+
+}
+```
+
+Ahora viene la parte en la que generamos los nodos de la red, y a cada uno le asignamos una congestión (retardo) aleatorio.
+
+```js
+// Función para generar una red aleatoria con nodos en diferentes estados de congestión
+function crearRedAleatoriaConCongestion(numNodos, numConexiones) {
+  
+  const nodos = [];
+  let x = 0, y = 0, delay = 0;
+  let nodoActual = 0, nodoAleatorio = 0, pickNode = 0, peso = 0;
+
+  // Generamos los nodos
+  for (let i = 0; i < numNodos; i++) {
+    x = Math.random() * canvas.width; // Obtenemos un valor aleatorio para la coordenada x del nodo
+    y = Math.random() * canvas.height; // Obtenemos un valor aleatorio para la coordenada y del nodo
+    delay = generarRetardo(); // Retardo aleatorio para simular congestión
+    nodos.push(new Nodo(i, x, y, delay)); // Generar un nuevo nodo y añadirlo a la lista de nodos de la red
+  }
+
+  // Conectamos los nodos
+  for (let i = 0; i < numNodos; i++) {
+    nodoActual = nodos[i];
+    for (let j = 0; j < numConexiones; j++) {
+      pickNode = Math.floor(Math.random() * numNodos);
+      nodoAleatorio = nodos[pickNode];
+      peso = Math.random() * 100; // Peso aleatorio para simular la distancia entre nodos
+      nodoActual.conectar(nodoAleatorio, peso);
+    }
+  }
+
+  return nodos;
+}
+```
+
+
 <!--
 
 La idea es simular el envío de una imagen a través de internet de un emisor a un receptor.

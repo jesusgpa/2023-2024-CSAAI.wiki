@@ -37,7 +37,7 @@ Un **emisor** emite **paquetes multimedia** a través de internet hacia un **rec
 
 Los datos multimedia pueden ser cualquiera, aunque en los ejemplos utilizaremos normalmente audio.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-01.png)
 
 Sin embargo, **internet** es una red especializada en el **tráfico de datos**. 
 

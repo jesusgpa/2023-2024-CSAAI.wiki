@@ -128,7 +128,7 @@ Está compuesto por el **retardo de propagación** (fijo) más el **retardo de e
 
 **Internet** es una **red** diseñada para **datos**, que se modela como un **modelo de colas**.
 
-### Modelo Best Effort
+## Modelo Best Effort
 
 Internet es una red de datos, que sigue el modelo "Best effort". 
 
@@ -140,7 +140,7 @@ Por ejemplo, la velocidad de descarga de un fichero es relativa.
 
 A veces irá rápido, otras más lenta, aunque tengamos una conexión muy rápida con nuestro proveedor.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-06.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-06.png)
 
 Si hay **mucho tráfico**, hay **congestión** y la **calidad baja**. 
 
@@ -150,7 +150,7 @@ Internet se modela como una **red de colas**.
 
 Es importante entender esto para comprender la naturaleza del los problemas con el tráfico multimedia.
 
-### Modelo de colas
+## Modelo de colas
 
 Internet se modela como una **red de colas**. 
 
@@ -160,7 +160,7 @@ Cada nodo intermedio tiene una **cola** asociada a cada una de sus **interfaces 
 
 En un momento determinado, en un nodo intermedio habrá **paquetes en espera** y **espacios libres** para recibir más paquetes.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-08.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-08.png)
 
 Pero puede ocurrir que un nodo reciba muchos paquetes y su **cola se llene**. 
 
@@ -170,7 +170,8 @@ Por tanto, los paquetes que lleguen **NO** se almacenarán y se **descartarán**
 
 Esta es una de las razones por las que internet "pierde paquetes".
 
-Así, cada **nodo intermedio** funciona de la siguiente manera: 
+Así, cada **nodo intermedio** funciona de la siguiente manera:
+ 
 * Los **paquetes** que recibe los va metiendo en **la cola** de salida.
 * Hay una **cola** por cada **interfaz** de salida.
 * Si la cola está **llena**, los paquetes que llegan se **descartan** (y por tanto se pierden).
@@ -183,7 +184,7 @@ El nodo 1 está conectado a dos nodos, por lo que tiene **dos colas de salid**a.
 
 Una de ellas está **vacía**, la otra tiene cuatro **paquetes esperando**.
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S10/Images/intro-7.svg)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-7.svg)
 
 El **tiempo** desde que llega un paquete hasta que se envía se llama **tiempo de encolamiento**. 
 
@@ -191,7 +192,7 @@ Este tiempo depende del estado de las colas.
 
 Los paquetes llegarán con retardos diferentes debido al tiempo de encolamiento, y también porque van por rutas diferentes.
 
-### Jitter
+## Jitter
 
 Vamos a estudiar este **modelo de colas** de internet, de una forma **intuitiva**. 
 
@@ -199,7 +200,7 @@ Supondremos que hay **dos nodos intermedios**, cada uno con su cola.
 
 Desde el **emisor** se envía el **paquete A**, ¿Cuanto tiempo tarda en llegar al receptor?
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-09.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-09.png)
 
 La respuesta es: **DEPENDE**. 
 
@@ -219,7 +220,7 @@ Tiene un retardo de 4 unidades, debido a los **tiempo de espera** en la cola.
 
 Ahora suponemos que se envía un **paquete exactamente igual**, del mismo tamaño, pero ahora las colas tiene otras longitudes.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-10.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-10.png)
 
 La cola del nodo 1 está vacía, mientras que la cola del nodo 2 tiene un paquete en espera. 
 

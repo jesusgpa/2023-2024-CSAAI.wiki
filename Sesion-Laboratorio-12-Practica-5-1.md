@@ -1,0 +1,86 @@
+# Sesión Laboratorio 12: Práctica 5-1
+
+* **Tiempo**: 2h
+* **Fecha**: Jueves 25 de Abril de 2024
+* **Objetivos de la sesión**:
+  * Presentar la práctica 5
+  * Aprender a acceder a los píxeles de las imágenes
+  * Utilizar los filtros de imágenes para simular el tráfico en la red
+  * Usar los deslizadores para simular los umbrales de carga en los nodos
+
+## Contenido
+
+* [Introducción](#introducci%C3%B3n)
+* [Enunciado de la práctica 5 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-4-especificaciones)  
+  * [Mejoras](#mejoras)  
+* [Manipulación de imágenes y seguridad](#manipulaci%C3%B3n-de-im%C3%A1genes-y-seguridad)  
+* [Ejemplo 1: Copiando una imagen al canvas](#ejemplo-1-copiando-una-imagen-al-canvas)  
+* [Ejemplo 2: Accediendo a los píxeles de la imagen](#ejemplo-2-accediendo-a-los-p%C3%ADxeles-de-la-imagen)  
+* [Ejemplo 3: Pintando un pixel rojo](#ejemplo-3-pintando-un-pixel-rojo)  
+* [Ejemplo 4: Eliminar el canal rojo de toda la imagen](#ejemplo-4-eliminar-el-canal-rojo-de-toda-la-imagen)  
+* [Ejemplo 5: Umbral de color rojo](#ejemplo-5-umbral-de-color-rojo)  
+* [Umbral de color](#umbral-de-color-rojo)  
+* [Filtro de grises](#filtro-de-grises)  
+* [¡A practicar!](#a-practicar)
+* [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
+* [Conclusiones](#conclusiones)
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+## Introducción
+
+
+## Enunciado de la Práctica 5 (ESPECIFICACIONES)
+
+Diseñar una aplicación en javascript que simula el envío de paquetes a través de internet.
+
+Vamos a implementar una simulación muy básica.
+
+<!--
+
+La idea es simular el envío de una imagen a través de internet de un emisor a un receptor.
+
+Para eso tendrá que atravesar la red y por eso sufrirá un determinado retardo.
+
+Asumiremos que el retardo es constante durante toda la transmisión.
+
+Que el retardo va a depender de el número de nodos a atravesar que será un número comprendido entre 3 y 8.
+
+Y el retardo en cada nodo que podrá ser un número comprendido entre 1ms y 5ms.
+
+Con estos dos valores obtendremos un valor de retardo medio que nos servirá para actualizar nuestra simulación.
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L12/Images/sim-net-01.png)
+-->
+
+
+
+
+## ¡A practicar!
+
+Si no lo has hecho ya, practica con los ejercicios propuestos en esta sesión.
+
+
+Da los últimos retoques añadiendo estilo y dejando la interfaz un poco más bonita.
+
+## Resumen de tareas propuestas
+
+- [ ] Implementa los ejemplos de esta sesión y guárdalos en la carpeta P5
+
+## Conclusiones
+
+
+# Autor
+
+ [Jesús Parrado Alameda](https://github.com/jesusgpa) (jesusgpa)
+
+![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/logos-urjc-gsyc-peloto-jderobot.png)
+# Creditos
+* Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
+* Creado a partir del contenido generado por el profesor [Juan Gonzalez-Gomez](https://github.com/Obijuan)
+# Licencia
+![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/attribution-share-alike-creative-commons-license.png)
+# Enlaces
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)

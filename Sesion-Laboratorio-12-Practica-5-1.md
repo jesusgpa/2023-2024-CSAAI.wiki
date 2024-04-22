@@ -28,6 +28,14 @@ Diseñar una aplicación en javascript que simula el envío de paquetes a travé
 
 Vamos a implementar una simulación muy básica.
 
+## Diseñando la red
+
+Vamos a empezar por generar una red de nodos conectados de manera aleatoria.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L12/Images/nodos-01.png)
+
+
+
 <!--
 
 La idea es simular el envío de una imagen a través de internet de un emisor a un receptor.

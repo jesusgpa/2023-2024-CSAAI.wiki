@@ -37,7 +37,60 @@ Vamos a empezar por generar una red de nodos conectados de manera aleatoria.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L12/Images/nodos-01.png)
 
+### HTML: Controles y canvas
 
+Vamos a necesitar un botón para generar la red de manera aleatoria tantas veces como queramos.
+
+Además de un canvas para dibujar la red.
+
+´´´html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulación de envío de paquetes de datos</title>
+
+    <link rel="stylesheet" href="net.css">
+
+    <script src="net-06.js" defer></script>
+
+</head>
+<body>
+    <div class="controls">
+        <button id="btnCNet">Generar Red</button>
+    </div>
+    <canvas id="networkCanvas" width="800" height="400"></canvas>
+</body>
+</html>
+´´´
+
+### CSS: Algo de estilo
+
+Vamos a añadir algunas reglas para visualizar el canvas y los controles, de momento un botón.
+
+´´´css
+canvas {
+  border: 1px solid black;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #282A3A;
+  color: #FFF;
+  border-radius: 2px;
+  padding: 10px 20px;
+  border: 0;
+  cursor: pointer;
+  font-family: Fredoka;
+  font-size: 18pt;
+}
+´´´
 
 <!--
 

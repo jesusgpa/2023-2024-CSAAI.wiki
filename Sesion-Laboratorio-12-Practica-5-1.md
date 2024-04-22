@@ -43,7 +43,7 @@ Vamos a necesitar un botón para generar la red de manera aleatoria tantas veces
 
 Además de un canvas para dibujar la red.
 
-´´´html
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -63,13 +63,13 @@ Además de un canvas para dibujar la red.
     <canvas id="networkCanvas" width="800" height="400"></canvas>
 </body>
 </html>
-´´´
+```
 
 ### CSS: Algo de estilo
 
 Vamos a añadir algunas reglas para visualizar el canvas y los controles, de momento un botón.
 
-´´´css
+```css
 canvas {
   border: 1px solid black;
 }
@@ -90,7 +90,7 @@ button {
   font-family: Fredoka;
   font-size: 18pt;
 }
-´´´
+```
 
 <!--
 

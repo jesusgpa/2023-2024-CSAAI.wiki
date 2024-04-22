@@ -271,11 +271,11 @@ Partimos de un escenario en el que hay un **emisor** y un **receptor** multimedi
 * Queremos que la **reproducción** en destino sea **continua** (y no a saltos).
 * Supondremos que el **retardo de propagación** es 0 (los bytes llegan instantáneamente de un nodo a otro).
 
-### Ejemplo 1: Transmisión de un paquete
+## Ejemplo 1: Transmisión de un paquete
 
 Tenemos la siguiente red:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-01.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/cola-01.svg?sanitize=true)
 
 El **emisor** envía **un paquete** al receptor, siguiendo la **ruta** que pasa por los **nodos 1** y **3**. 
 

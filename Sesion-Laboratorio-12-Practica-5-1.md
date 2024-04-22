@@ -231,6 +231,39 @@ Cada vez que pulsamos en generar red se genera y dibuja una nueva red de nodos.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L12/Images/nodos-02.png)
 
+
+## Con más información 
+
+Si te fijas, estamos asignado un retardo aleatorio a cada nodo de la red, pero no lo estamos mostrando.
+
+Eso nos impide ver por dónde enviaríamos los paquetes de datos conociendo el retardo en cada nodo.
+
+Por eso estaría bien mostrar el retardo de cada nodo cuando lo pintamos.
+
+Además, de vez en cuando uno o varios nodos quedan situados en los bordes del canvas y no los podemos visualizar bien.
+
+Vamos a ver como se puede solucionar.
+
+### JS: Todo pasa en javascript
+
+Para conseguir el efecto que buscamos no hay que tocar el html ni el css, todo pasa en javascript.
+
+Como voy a mostrar más información, voy a pasar el valor de la constante **nodeRadius** de 20 a 40.
+
+Además voy a añadir una nueva constante **nodeRandomDelay** que voy a utilizar en la generación del retardo aleatorio, porque así podré cambiar el valor máximo de retardo con facilidad.
+
+```js
+const nodeRadius = 40;
+const nodeRandomDelay = 1000;
+```
+
+
+### El resultado final.
+
+Si todo ha salido bien, ahora debes visualizar así tu red.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L12/Images/nodos-03.png)
+
 <!--
 
 La idea es simular el envío de una imagen a través de internet de un emisor a un receptor.

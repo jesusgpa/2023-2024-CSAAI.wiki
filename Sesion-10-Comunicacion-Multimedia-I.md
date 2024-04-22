@@ -79,11 +79,11 @@ Se trabaja a **nivel de aplicación** porque no podemos cambiar la arquitectura 
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-03.png)
 
-### Tipos de aplicaciones multimedia
+## Tipos de aplicaciones multimedia
 
 Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
 
-**Aplicaciones interactivas** 
+### **Aplicaciones interactivas** 
 
 (Video conferencias, voz sobre IP, etc...) 
 
@@ -101,7 +101,8 @@ NO puede haber interrupciones.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-04.png)
 
-**Streaming**
+### **Streaming**
+
 Reproducción en el receptor los contenidos multimedia emitidos desde el emisor. 
 
 Los requisitos no son tan estrictos.  
@@ -110,14 +111,14 @@ Los requisitos no son tan estrictos.
 
 No puede haber interrupciones.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-05.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-05.png)
 
 |    | Aplicación Interactiva  |  Streaming |
 |----|-------------------------|------------|
 | **Requisito diseño**: | 150ms < Retardo < 450ms | 1s < Retardo < 10s |
 | **Interrupciones**  |  NO  | NO |
 
-**Retardo** 
+### **Retardo** 
 
 Tiempo desde que se emite hasta que se recibe. 
 

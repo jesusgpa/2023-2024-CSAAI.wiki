@@ -287,7 +287,9 @@ Hacer el **diagrama de tiempos** de la comunicación y calcular el **retardo**.
 
 ### Ejercicio 1
 
-Suponer que el paquete ahora va por la ruta 1 -> 2 -> 3, que los tiempos de encolamiento en 1 y 3 son iguales que en el ejemplo 1 y el **tiempo de encolamiento** en 2 es de **1 ms**. 
+Suponer que el paquete ahora va por la ruta 1 -> 2 -> 3, que los tiempos de encolamiento en 1 y 3 son iguales que en el ejemplo 1 y el **tiempo de encolamiento** en 2 es de **1 ms**.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/cola-01.svg?sanitize=true)
 
 Hacer el **diagrama de tiempos** y calcular el nuevo **retardo**.
 
@@ -358,9 +360,11 @@ Hemos conseguido solucionar el problema, introduciendo un buffer para retrasar l
 
 ## Ejercicios
 
-* **Ejercicio 2** 
+### Ejercicio 2 
 
-Se tiene una red en la que entre el emisor y el receptor sólo hay un nodo. 
+Se tiene una red en la que entre el emisor y el receptor sólo hay un nodo.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/cola-04.svg?sanitize=true)
 
 Se envían dos paquetes. 
 
@@ -372,9 +376,11 @@ El del paquete 2 de 30ms.
 
 ¿Cual es el tiempo de playout mínimo?
 
-* **Ejercicio 3**
+### Ejercicio 3
 
-Mismo escenario anterior. 
+Mismo escenario anterior.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/cola-04.svg?sanitize=true)
 
 Los paquetes son de 10ms. 
 

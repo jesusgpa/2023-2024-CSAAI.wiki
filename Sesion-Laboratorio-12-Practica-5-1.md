@@ -441,6 +441,10 @@ btnCNet.onclick = () => {
 }
 ```
 
+## El camino más corto: Dijkstra
+
+[Algoritmo de Dijkstra](https://es.wikipedia.org/wiki/Algoritmo_de_Dijkstra)
+
 <!--
 
 La idea es simular el envío de una imagen a través de internet de un emisor a un receptor.

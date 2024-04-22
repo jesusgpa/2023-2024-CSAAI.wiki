@@ -441,36 +441,139 @@ btnCNet.onclick = () => {
 }
 ```
 
-## El camino más corto: Dijkstra
+## El camino más corto: Dijkstra (un algoritmo voraz)
 
-[Algoritmo de Dijkstra](https://es.wikipedia.org/wiki/Algoritmo_de_Dijkstra)
+Si vamos a enviar información por una red que no nos da muchas garantías como internet, nos interesa implementar este tipo de estrategias.
 
-<!--
+Por ejemplo, si tenemos que enviar paquetes de datos, vamos a tratar de enviarlos por el camino más corto teniendo en cuenta los retardos en cada nodo.
 
-La idea es simular el envío de una imagen a través de internet de un emisor a un receptor.
+Para eso vamos a utilizar el [algoritmo de Dijkstra](https://es.wikipedia.org/wiki/Algoritmo_de_Dijkstra).
 
-Para eso tendrá que atravesar la red y por eso sufrirá un determinado retardo.
+Y para conseguirlo hay que hacer algunas modificaciones al código.
 
-Asumiremos que el retardo es constante durante toda la transmisión.
+### HTML: Un botón por favor
 
-Que el retardo va a depender de el número de nodos a atravesar que será un número comprendido entre 3 y 8.
+Necesitaremos añadir un botón para asociar la función de callback que calcula el camino mínimo.
 
-Y el retardo en cada nodo que podrá ser un número comprendido entre 1ms y 5ms.
+Lo añadimos al contenedor de controles:
 
-Con estos dos valores obtendremos un valor de retardo medio que nos servirá para actualizar nuestra simulación.
+```html
+    <div class="controls">
+        <button id="btnCNet">Generar Red</button>
+        <button id="btnMinPath">Calcular ruta</button>
+    </div>
+```
 
-![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L12/Images/sim-net-01.png)
--->
+En css no hay que hacer nada, pero fíjate que el nuevo botón tiene estilo nada más llegar.
+
+### javascript: Dijkstra merece un fichero solo para él
+
+Vamos a utilizar una implementación del algoritmo que funciona pasándole una red de nodos, el origen y el destino.
+
+Y esta implementación la vamos a poner en un fichero aparte, así la podemos reutilizar para otras implementaciones.
+
+El código es el siguiente:
+
+```js
+function dijkstraConRetardos(red, origen, destino) {
+    const distancia = {}; // Almacena la distancia mínima desde el nodo origen hasta cada nodo
+    const anterior = {}; // Almacena el nodo anterior en la ruta mínima desde el nodo origen hasta cada nodo
+    const nodosNoVisitados = new Set(); // Conjunto de nodos no visitados
+  
+    // Inicializar las distancias a cada nodo como infinito y el nodo anterior como null
+    for (const nodo of red) {
+      distancia[nodo.id] = Infinity;
+      anterior[nodo.id] = null;
+      nodosNoVisitados.add(nodo.id);
+    }
+  
+    // La distancia al nodo origen es 0
+    distancia[origen.id] = 0;
+  
+    while (nodosNoVisitados.size > 0) {
+      // Encontrar el nodo no visitado con la distancia mínima
+      let nodoActual = null;
+      for (const nodoId of nodosNoVisitados) {
+        if (nodoActual === null || distancia[nodoId] < distancia[nodoActual]) {
+          nodoActual = nodoId;
+        }
+      }
+  
+      // Si no se encuentra un nodo actual, salir del bucle
+      if (nodoActual === null) break;
+  
+      nodosNoVisitados.delete(nodoActual); // Marcar el nodo actual como visitado
+  
+      // Actualizar las distancias a los nodos adyacentes al nodo actual
+      auxNode = red[nodoActual];
+      for (const { nodo, peso } of auxNode.conexiones) {
+        const distanciaTotal = distancia[nodoActual] + peso + nodo.delay; // Considerar el retardo en el procesamiento del nodo
+        if (distanciaTotal < distancia[nodo.id]) {
+          distancia[nodo.id] = distanciaTotal;
+          anterior[nodo.id] = nodoActual;
+        }
+      }
+    }
+  
+    // Reconstruir la ruta mínima desde el nodo destino hasta el nodo origen
+    const rutaMinima = [];
+    let nodoActual = destino.id;
+    
+    while (anterior[nodoActual] !== null) {
+      rutaMinima.unshift(nodoActual);
+      nodoActual = anterior[nodoActual];
+    }
+    rutaMinima.unshift(origen.id);
+  
+    // Devolver la ruta mínima como una lista de nodos
+    return rutaMinima.map(id => red.find(nodo => nodo.id === id));
+  }
+```
+
+Asegurate de guardarlo en un fichero .js, y de cargarlo en la cabecera del fichero index.html.
+
+```html
+    <script src="net-06-dijkstra.js" defer></script>
+    <script src="net-06.js" defer></script>
+```
+
+Y ahora tendremos que hacer algunos cambios en el fichero javascript principal.
+
+* **nodoOrigen** la utilizaremos para almacenar el nodo origen.
+* **nodoDestino** la utilizaremos para almacenar el nodo destino.
+* **rutaMinimaConRetardos** para almacenar la ruta mínima calculada con la función **dijkstraConRetardos**.
+* **pipeRandomWeight** para calcular el peso de cada conexión, que de momento va a ser el mismo para todas las conexiones.
+
+```js
+let redAleatoria;
+let nodoOrigen = 0, nodoDestino = 0;
+let rutaMinimaConRetardos;
+
+const nodeRadius = 40;
+const numNodos = 5;
+const nodeConnect = 2;
+const nodeRandomDelay = 1000;
+const pipeRandomWeight = 100; // No hay retardo entre nodos 100
+```
 
 
 
+### El resultado final
+
+Tendremos una nuevo botón para calcular el camino mínimo.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L12/Images/nodos-04.png)
+
+Y al pulsar, nos lo muestra por la consola.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L12/Images/nodos-05.png)
+
+## Si vemos el camino mejor ¿No?
 
 ## ¡A practicar!
 
-Si no lo has hecho ya, practica con los ejercicios propuestos en esta sesión.
+Si no lo has hecho ya, practica con lo que hemos visto en esta sesión.
 
-
-Da los últimos retoques añadiendo estilo y dejando la interfaz un poco más bonita.
 
 ## Resumen de tareas propuestas
 

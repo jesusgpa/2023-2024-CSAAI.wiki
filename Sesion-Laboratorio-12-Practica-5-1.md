@@ -165,7 +165,71 @@ function crearRedAleatoriaConCongestion(numNodos, numConexiones) {
   return nodos;
 }
 ```
+La función para obtener un valor aleatorio de retardo es la siguiente:
 
+```js
+// Función para generar un retardo aleatorio entre 0 y 1000 ms
+function generarRetardo() {
+  return Math.random() * 1000;
+}
+```
+
+Además tendremos otra función para dibujar la red.
+
+```js
+// Dibujar la red en el canvas
+function drawNet(nnodes) {
+  // Dibujamos las conexiones entre nodos
+  nnodes.forEach(nodo => {
+    nodo.conexiones.forEach(({ nodo: conexion, peso }) => {
+      ctx.beginPath();
+      ctx.moveTo(nodo.x, nodo.y);
+      ctx.lineTo(conexion.x, conexion.y);
+      ctx.stroke();
+    });
+  });
+
+  // Dibujamos los nodos
+  nnodes.forEach(nodo => {
+    ctx.beginPath();
+    ctx.arc(nodo.x, nodo.y, nodeRadius, 0, 2 * Math.PI);
+    ctx.fillStyle = 'blue';
+    ctx.fill();
+    ctx.stroke();
+    ctx.font = '12px Arial';
+    ctx.fillStyle = 'white';
+    ctx.textAlign = 'center';
+    ctx.fillText(nodo.id, nodo.x, nodo.y + 5);
+  });
+}
+```
+Y por último, necesitamos una función de callback para el botón de generar la red.
+
+```js
+// Función de calback para generar la red de manera aleatoria
+btnCNet.onclick = () => {
+
+  // Generar red de nodos con congestión creada de manera aleatoria redAleatoria
+  // Cada nodo tendrá un delay aleatorio para simular el envío de paquetes de datos
+  redAleatoria = crearRedAleatoriaConCongestion(numNodos, nodeConnect);
+
+  // Limpiamos el canvas
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Dibujar la red que hemos generado
+  drawNet(redAleatoria);
+
+}
+```
+
+
+### El resultado
+
+Si todo ha salido bien, debes ver algo como lo que se ve en la imagen a continuación.
+
+Cada vez que pulsamos en generar red se genera y dibuja una nueva red de nodos.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L12/Images/nodos-02.png)
 
 <!--
 

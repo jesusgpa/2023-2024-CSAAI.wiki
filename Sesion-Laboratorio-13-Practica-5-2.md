@@ -20,8 +20,144 @@
 
 ## Introducción
 
+Vamos a añadir algunas mejoras para visualizar mejor la red aleatoria y los datos que la configuran.
 
-## Si vemos el camino mejor ¿No?
+## Una conexión un peso
+
+En esta versión de la red todos los pesos tienen el mismo valor, aún así estaría bien visualizar los pesos asociados a cada conexión.
+
+Para conseguirlo, vamos a cambiar un poco la función que se ocupa de pintar las conexiones entre nodos **drawNet**.
+
+Igual que hicimos para mostrar información extra en los nodos, vamos a mostrar el peso de cada conexión en el punto medio de cada una de las líneas.
+
+Esta es la nueva función **drawNet**.
+
+```js
+// Dibujar la red en el canvas
+function drawNet(nnodes) {
+  // Dibujamos las conexiones entre nodos
+  nnodes.forEach(nodo => {
+    nodo.conexiones.forEach(({ nodo: conexion, peso }) => {
+      ctx.beginPath();
+      ctx.moveTo(nodo.x, nodo.y);
+      ctx.lineTo(conexion.x, conexion.y);
+      ctx.stroke();
+
+      ctx.font = '12px Arial';
+      ctx.fillStyle = 'black';
+      ctx.textAlign = 'center';
+      pw = "N" + nodo.id + " pw " + peso;
+      const midX = Math.floor((nodo.x + conexion.x)/2);
+      const midY = Math.floor((nodo.y + conexion.y)/2);
+      ctx.fillText(pw, midX, midY);  
+
+    });
+  });
+
+  let nodoDesc; // Descripción del nodo
+
+  // Dibujamos los nodos
+  nnodes.forEach(nodo => {
+    ctx.beginPath();
+    ctx.arc(nodo.x, nodo.y, nodeRadius, 0, 2 * Math.PI);
+    ctx.fillStyle = 'blue';
+    ctx.fill();
+    ctx.stroke();
+    ctx.font = '12px Arial';
+    ctx.fillStyle = 'white';
+    ctx.textAlign = 'center';
+    nodoDesc = "N" + nodo.id + " delay " + Math.floor(nodo.delay);
+    ctx.fillText(nodoDesc, nodo.x, nodo.y + 5);
+  });
+}
+```
+### Resultado
+
+Ahora la red que deberíamos ver se parece a la de la imagen.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-01.png)
+
+
+## Un poco de espacio por favor
+
+A veces los nodos salen apelotonados unos encima de otros. Y cuesta entender la configuración de red de manera visual.
+
+Así que vamos a hacer algunos cambios en la función que genera la red **crearRedAleatoriaConCongestion** para que la distribución de los nodos en el canvas sea un poco más uniforme.
+
+Como siempre, hay muchas posibles soluciones, después de probar varias cosas, me he decidido por una que no es perfecta, pero da un resultado aceptable.
+
+Si te fijas en la imagen, verás una cuadrícula.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-02.png)
+
+He dividido el eje x en 5 secciones porque es el número máximo de nodos que puedo tener.
+
+Y el eje y por la mitad, para alternar entre la parte de arriba y la de abajo.
+
+Una vez que me sitúo en un cuadrante, elijo unas coordenadas xy de manera aleatoria.
+
+En cada iteración me aseguro de cambiar de cuadrante, en el eje x de manera consecutiva, y en el eje y de manera aleatoria.
+
+### javascript: Cada nodo en su cuadrante
+
+Así queda la función **crearRedAleatoriaConCongestion**:
+
+```js
+// Función para generar una red aleatoria con nodos en diferentes estados de congestión
+function crearRedAleatoriaConCongestion(numNodos, numConexiones) {
+  
+  const nodos = [];
+  let x = 0, y = 0, delay = 0;
+  let nodoActual = 0, nodoAleatorio = 0, pickNode = 0, peso = 0;
+  let bSpace = false;
+
+  const xs = Math.floor(canvas.width / numNodos);
+  const ys = Math.floor(canvas.height / 2 );
+  const xr = canvas.width - nodeRadius;
+  const yr = canvas.height - nodeRadius;
+  let xp = nodeRadius;
+  let yp = nodeRadius;
+  let xsa = xs;
+  let ysa = ys;
+
+  // Generamos los nodos
+  for (let i = 0; i < numNodos; i++) {
+
+    //var random_boolean = Math.random() < 0.5;
+    if (Math.random() < 0.5) {
+      yp = nodeRadius;
+      ysa = ys;
+    } 
+    else {
+      yp = ys;
+      ysa = yr;
+    }
+
+    x = randomNumber(xp, xsa); // Generar coordenada x aleatoria
+    y = randomNumber(yp, ysa); // Generar coordenada y aleatoria
+
+    xp = xsa;
+    xsa = xsa + xs;
+
+    if ( xsa > xr && xsa <= canvas.width ) {
+      xsa = xr;
+    }
+
+    if ( xsa > xr && xsa < canvas.width ) {
+      xp = nodeRadius;
+      xsa = xs;
+    }    
+
+    delay = generarRetardo(); // Retardo aleatorio para simular congestión
+    nodos.push(new Nodo(i, x, y, delay)); // Generar un nuevo nodo y añadirlo a la lista de nodos de la red
+  }
+```
+### Resultado
+
+Con este cambio conseguimos que la mayoría de las veces, los nodos estén más separados y que no se solapen.
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-02.png)
+
 
 ## ¡A practicar!
 

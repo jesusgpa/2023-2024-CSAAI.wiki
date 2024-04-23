@@ -156,7 +156,7 @@ function crearRedAleatoriaConCongestion(numNodos, numConexiones) {
 
 Con este cambio conseguimos que la mayoría de las veces, los nodos estén más separados y que no se solapen.
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-02.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-03.png)
 
 
 ## ¡A practicar!

@@ -748,7 +748,9 @@ btnMinPath.onclick = () => {
 }
 ```
 
-## Si vemos el camino mejor ¿No?
+## Profe, sigo sin ver el camino
+
+_Continuará ..._
 
 ## ¡A practicar!
 

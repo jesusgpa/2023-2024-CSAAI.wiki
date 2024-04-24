@@ -60,6 +60,12 @@
 * [L12: Simulando la red](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
 * [L13: The Internet](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-13-Practica-5-2)
 
+## Extras
+
+* [L14: Simulando la red](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-14-Practica-5-1)
+* [L15: Realizador de TV](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-15-Practica-6-1)
+* [L16: T-Rex Runner Bot](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-16-T-Rex-Runner-Bot)
+
 <!--
 * [EXTRA: L12: Simulando la red](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
 * [EXTRA: L13: Realizador de TV](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-13-Practica-6-1)
@@ -80,10 +86,8 @@
 * **2021-Junio-01: Parcial 2 Ordinario** ([Enunciado y Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/Examen:-2021_06_01))
 * **2021-Junio-29: Extra** ([Enunciado y Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/Examen:-2021_06_29))
 
-### Curso 2022/2023
+### Curso 2023/2024
 
-<!--
-* [2023 - 16 de Marzo: L3210 9:00 - 12:00 Parcial 1 ]  
-* [2023 - 22 de Mayo L3208 9:00 - 12:00 : Parcial 2 ]
-* [2023 - 14 de Junio L3208 18:00 - 21:00 : Final. Conv. extraordinaria ]
--->
+* [2024 - 7 de Marzo: L3204 9:00 - 12:00 Parcial 1 ]  
+* [2024 - 13 de Mayo L3204 9:00 - 12:00 : Parcial 2 ]
+* [2024 - 26 de Junio L3204 (Por confirmar) 18:00 - 21:00 : Final. Conv. extraordinaria + Entrega de prácticas ]

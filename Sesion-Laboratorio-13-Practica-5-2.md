@@ -207,8 +207,11 @@ Si tenemos clara la estructura de datos que estamos utilizando, es sencillo impl
   }
 ```
 
-### Nuevo método 
+### Nuevo método de clase Nodo: **node_distance**
 
+Si le pasamos las coordenadas (x,y) de otro nodo de la red, nos devuelve la distancia.
+
+```js
   // Método para saber la distancia entre dos nodos
   node_distance(nx, ny) {
 
@@ -218,7 +221,78 @@ Si tenemos clara la estructura de datos que estamos utilizando, es sencillo impl
     return Math.floor(Math.sqrt( a*a + b*b ));
 
   }
+```
 
+### Nuevo método de clase Nodo: **far_node**
+
+Si le pasamos una lista de nodos, es capaz de encontrar el nodo más alejado.
+
+Y devuelve un objeto que contiene la posición, el identificador del nodo y la distancia.
+
+Esto es muy útil porque nos ahorra tiempo.
+
+```js
+  // Método para encontrar el nodo más alejado
+  far_node( nodos ) {
+
+    let distn = 0;
+    let cnode = this.id;
+    let distaux = 0;
+    let pos = 0;
+    let npos = 0;
+
+    for (let nodo of nodos) {
+      distaux = this.node_distance(nodo.x, nodo.y);
+  
+      if (distaux != 0 && distaux > distn) {
+        distn = distaux;
+        cnode = nodo.id;
+        npos = pos;
+      }
+
+      pos += 1;
+    }
+  
+    return {pos: npos, id: cnode, distance: distn,};
+
+  }
+```
+
+### Nuevo método de clase Nodo: **close_node**
+
+Si le pasamos una lista de nodos, es capaz de encontrar el nodo más cercano.
+
+Y devuelve un objeto que contiene la posición, el identificador del nodo y la distancia.
+
+Fíjate que para encontrar el nodo más cercano, partimos del más alejado y vamos iterando hasta encontrar el nodo más cercano, y que no es el propio nodo.
+
+```js
+  // Método para encontrar el nodo más cercano
+  close_node( nodos ) {
+
+    let far_node = this.far_node( nodos );
+    let cnode = far_node.id;
+    let distn = far_node.distance;
+    let distaux = 0;
+    let pos = 0;
+    let npos = 0;    
+  
+    for (let nodo of nodos) {
+      distaux = this.node_distance(nodo.x, nodo.y);
+  
+      if (distaux != 0 && distaux <= distn) {
+        distn = distaux;
+        cnode = nodo.id;
+        npos = pos;
+      }
+
+      pos += 1;
+    }
+  
+    return {pos:npos, id: cnode, distance: distn,}
+  
+  }
+```
 
 ## Resultado
 

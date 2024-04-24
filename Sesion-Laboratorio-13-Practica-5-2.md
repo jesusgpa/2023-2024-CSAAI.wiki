@@ -294,34 +294,99 @@ Fíjate que para encontrar el nodo más cercano, partimos del más alejado y vam
   }
 ```
 
-## Resultado
+### Una nueva manera de conectar nodos
 
-Ejemplo 1
+Para tener una red aleatoría un poco más realista necesitamos cambiar la función **crearRedAleatoriaConCongestion**.
+
+Ya hemos resuelto la parte de situar los nodos de manera aleatoria pero uniforme dentro del canvas.
+
+Eso nos va a generar redes distintas por la disposición de los nodos.
+
+Y ahora tenemos que cambiar la manera de conectar los nodos.
+
+Lo que vamos a hacer es recorrer la lista de nodos, y para cada uno, encontrar los nodos más cercanos en función del valor de la variable **numConexiones**.
+
+En nuestro ejemplo tiene un valor constante de 2, eso quiere decir que cada nodo tendrá como máximo dos conexiones a otros nodos.
+
+Y también puede tener 1 o ninguna. 
+
+Esto es muy interesante porque para calcular la ruta más corta debe existir una conexión entre los nodos en la dirección correcta.
+
+
+Si el nodo cercano que hemos encontrado no está conectado al nodo en el nos encontramos, lo añadimos a su lista de conexiones.
+
+Y si ya hay una conexión en cualquiera de los dos sentidos, no se añade una nueva conexión al nodo actual.
+
+Para hacer todo esto utilizamos los nuevos métodos de la clase Nodo que hemos creado.
+
+Fíjate que para no cambiar la lista de nodos, hacemos una copia cada vez que saltamos al siguiente nodo.
+
+Esta copia nos sirve para encontrar los N nodos más cercanos consecutivos, porque cuando encontramos un candidato lo sacamos de la lista para que no vuelva a ser elegido.
+
+```js
+  // Conectamos los nodos
+  // Seleccionamos los nodos más cercanos teniendo en cuenta la distancia
+  // Seleccionamos tantos nodos como indica la variable numConexiones
+  // El nodo será candidato siempre que no estén ya conectados
+  for (let nodo of nodos) {
+   //console.log("id: " + nodo.id + " distancia al nodo: " + nodo.node_distance(nodos[0].x, nodos[0].y));
+
+    const clonedArray = [...nodos];
+
+    for (let j = 0; j < numConexiones; j++) {
+      let close_node = nodo.close_node(clonedArray);
+      //console.log(close_node);
+
+      if (!nodo.isconnected(close_node.id) && !clonedArray[close_node.pos].isconnected(nodo.id)) {
+        // Añadimos una nueva conexión
+        // Con el nodo más cercano y la distancia a ese nodo como el peso de la conexión
+        nodo.conectar(clonedArray[close_node.pos], close_node.distance);
+      }
+
+      // Eliminamos el nodo seleccionado del array clonado para evitar que 
+      // vuelva a salir elegido con splice.
+      // 0 - Inserta en la posición que le indicamos.
+      // 1 - Remplaza el elemento, y como no le damos un nuevo elemento se queda vacío.      
+      clonedArray.splice(close_node.pos, 1);
+    }
+
+  }
+```
+
+Ahora nuestra red tiene un aspecto más natural.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-04.png)
 
-Ruta mínima
+Y si calculamos la ruta mínima ves que tiene sentido y nos muestra la ruta a través de la red, saltando de nodo en nodo.
+
+Ahora el peso de la conexión se puede tener en cuenta porque es coherente.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-05.png)
 
-Ejemplo 2
+### Probando con diferentes redes
+
+Prueba a obtener el camino mínimo con diferentes configuraciones de red.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-06.png)
 
-Ruta mínima
+Ruta mínima obtenida.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-07.png)
 
-Ejemplo 3
+Otro ejemplo.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-08.png)
 
-Ruta mínima
+Si te fijas la ruta pasa por el nodo 3, aunque hay una conexión directa del nodo 3 al 4.
+
+Pero si te fijas, verás que la conexión va del nodo cuatro al 2, por lo tanto no la podemos utilizar, porque va en la dirección contraria.
+
+Es decir, nuestra red es un grafo dirigido, y esto lo hace un poco más interesante.
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-09.png)
 
 
-
+## Enviando datos
 
 
 

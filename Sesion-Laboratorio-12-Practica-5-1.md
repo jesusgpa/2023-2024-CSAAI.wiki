@@ -26,7 +26,17 @@
 
 Diseñar una aplicación en javascript que simula el envío de paquetes a través de internet.
 
-Vamos a implementar una simulación muy básica.
+Vamos a implementar una simulación muy básica y a la vez completa, del envío de un paquete de datos multimedia a través de internet.
+
+Para conseguirlo tenemos por delante las siguientes tareas.
+
+* Diseñar una red compuesta por nodos y conexiones de manera aleatoria.
+* Calcular la ruta mínima para llegar del nodo origen al nodo destino.
+* Visualizar la ruta mínima.
+* Calcular el tiempo total que tarda el paquete en llegar al destino.
+* Visualizar el tiempo total.
+
+Tenemos un camino por recorrer, empezaremos por dar un paso.
 
 ## Diseñando la red
 
@@ -756,13 +766,13 @@ _Continuará ..._
 
 Si no lo has hecho ya, practica con lo que hemos visto en esta sesión.
 
-
 ## Resumen de tareas propuestas
 
 - [ ] Implementa los ejemplos de esta sesión y guárdalos en la carpeta P5
 
 ## Conclusiones
 
+Tenemos una primera versión de nuestra red, y podemos hacer mejoras para que sea más parecido a lo que podemos encontrar en la vida real.
 
 # Autor
 

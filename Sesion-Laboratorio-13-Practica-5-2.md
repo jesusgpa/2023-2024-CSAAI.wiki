@@ -158,6 +158,99 @@ Con este cambio conseguimos que la mayoría de las veces, los nodos estén más 
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-03.png)
 
+## Una red más realista
+
+Conectar los nodos de manera aleatoria ha estado bien para comenzar.
+
+Pero no nos queda una red realista, o lógica. Lo normal es enlazar un nodo con los nodos más cercanos.
+
+También estaría bien, que el peso de cada conexión fuese la distancia entre los nodos.
+
+Y sería más claro si evitamos nodos doblemente enlazados. Aunque esto puede hacer que algunas rutas no sean las que esperamos, ya verás por qué lo digo.
+
+### javascript: Nodos más sofisticados
+
+Para poder hacer lo que nos hemos propuesto necesitamos nodos más inteligentes, necesitamos la siguiente funcionalidad:
+
+* Saber si un nodo está conectado a otro.
+* Calcular la distancia entre dos nodos.
+* Encontrar el nodo más alejado.
+* Encontrar el nodo más cercano.
+
+Ok, vamos paso a paso.
+
+
+### Nuevo método de la clase Nodo: **isconnected**
+
+Recibe como parámetro el id del nodo para comprobar si el nodo está en nuestro array de conexiones.
+
+Y devuelve true si está en la lista de conexiones, y false si no lo está.
+
+La dificultad de este método está en recorrer una lista de objetos conexión, y que cada uno contiene un nodo y un peso.
+
+Si tenemos clara la estructura de datos que estamos utilizando, es sencillo implementar la funcionalidad para encontrar lo que buscamos.
+
+```js
+  // Método para saber si un nodo está en la lista de conexiones de otro
+  isconnected(idn) {
+
+    let isconnected = false;
+
+    this.conexiones.forEach(({ nodo: conexion, peso }) => {      
+      if (idn == conexion.id) {
+        //console.log("id nodo conectado:" + conexion.id);
+        isconnected = true;
+      }      
+    });
+    
+    return isconnected;
+  }
+```
+
+### Nuevo método 
+
+  // Método para saber la distancia entre dos nodos
+  node_distance(nx, ny) {
+
+    var a = nx - this.x;
+    var b = ny - this.y;
+        
+    return Math.floor(Math.sqrt( a*a + b*b ));
+
+  }
+
+
+## Resultado
+
+Ejemplo 1
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-04.png)
+
+Ruta mínima
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-05.png)
+
+Ejemplo 2
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-06.png)
+
+Ruta mínima
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-07.png)
+
+Ejemplo 3
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-08.png)
+
+Ruta mínima
+
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-09.png)
+
+
+
+
+
+
 
 ## ¡A practicar!
 

@@ -386,15 +386,15 @@ Es decir, nuestra red es un grafo dirigido, y esto lo hace un poco más interesa
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/L13/Images/nodos-09.png)
 
 
-## Enviando datos
+## Ahora que tenemos nuestra red adecuada para enviar datos
 
+Ya tenemos todo lo necesario para completar la práctica con éxito.
 
-
+Ánimo.
 
 ## ¡A practicar!
 
 Si no lo has hecho ya, practica con lo que hemos visto en esta sesión.
-
 
 ## Resumen de tareas propuestas
 
@@ -402,6 +402,7 @@ Si no lo has hecho ya, practica con lo que hemos visto en esta sesión.
 
 ## Conclusiones
 
+Estamos preparados para enviar nuestros **datos multimedia** a través de la red de redes.
 
 # Autor
 

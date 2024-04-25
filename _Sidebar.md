@@ -62,7 +62,7 @@
 
 ## Extras
 
-* [L14: Simulando la red](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-14-Practica-5-1)
+* [L14: Manipulando imágenes](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-14-Practica-5-1)
 * [L15: Realizador de TV](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-15-Practica-6-1)
 * [L16: T-Rex Runner Bot](https://github.com/jesusgpa/2023-2024-CSAAI/wiki/Sesion-Laboratorio-16-T-Rex-Runner-Bot)
 

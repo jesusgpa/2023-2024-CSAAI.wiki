@@ -90,4 +90,4 @@
 
 * [2024 - 7 de Marzo: L3204 9:00 - 12:00 Parcial 1 ]  
 * [2024 - 13 de Mayo L3204 9:00 - 12:00 : Parcial 2 ]
-* [2024 - 26 de Junio L3204 (Por confirmar) 18:00 - 21:00 : Final. Conv. extraordinaria + Entrega de prácticas ]
+* [2024 - 26 de Junio L3204 (Por confirmar) 9:00 - 12:00 : Final. Conv. extraordinaria + Entrega de prácticas ]

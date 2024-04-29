@@ -54,7 +54,7 @@ El resultado en todos los casos es que hay uno o varios paquetes que se **han pe
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-01.svg?sanitize=true)
 
-### Técnicas de recuperación con retransmisión
+## Técnicas de recuperación con retransmisión
 
 La **retransmisión** es el mecanismo usado por **TCP** y por todas las aplicaciones que estén sobre TCP. 
 
@@ -71,15 +71,15 @@ Su uso dependen de la aplicación:
 * **Aplicaciones de streaming**: Aunque es factible usar TCP, no es aconsejable.
 * **Aplicaciones interactivas**: No es factible.
 
-### Técnicas de recuperación sin retransmisión
+## Técnicas de recuperación sin retransmisión
 
 Se basan en dos principios: **redundancia** y **percepción subjetiva**.
 
-#### Corrección de errores (FEC)
+### Corrección de errores (FEC)
 
 Estas técnicas se basan en introducir **redundancia** en la información enviada, y a partir de ella lograr **recuperar el paquete original** perdido.
 
-##### Intuición sobre la detección de errores
+### Intuición sobre la detección de errores
 
 Primero veremos de forma intuitiva cómo funciona la **detección de errores**. 
 
@@ -101,7 +101,7 @@ Cuando llega un paquete en el receptor, se comprueba este criterio de paridad pa
 
 Si el dato tiene un número impar de bits, se tiene la certeza de que es **incorrecto**, y se descarta.
 
-##### Intuición sobre corrección de errores
+### Intuición sobre corrección de errores
 
 Hay un efecto conocido de los [rayos cósmicos](https://es.wikipedia.org/wiki/Radiaci%C3%B3n_c%C3%B3smica) sobre las memorias de silicio: [el cambio de un bit](https://en.wikipedia.org/wiki/Soft_error). 
 
@@ -117,7 +117,7 @@ De esta forma, hay unos circuitos que determinan cuál es el valor del bit corre
 
 Por ejemplo, si dos bits de la misma posición del registro están a 1 y un tercero a 0, se toma el valor de 1.
 
-##### FEC genérico
+### FEC genérico
 
 Una técnica de corrección de errores es la **FEC genérica**, que se basa en esta idea de añadir más redundancia para intentar **recuperar el paquete perdido**. 
 
@@ -153,7 +153,7 @@ A la aplicación le llegan exactamente los mismos paquetes que se habían enviad
 * El caudal aumenta en 1/n
 * Sólo es válido si se pierde 1 paquete de cada grupo. Por ello se usa con **valores pequeños de n**. En esos casos se recuperan casi todos los paquetes.
 
-###### Ejercicio 1
+## Ejercicio 1
 
 En el receptor se reciben un grupo de 6 paquetes de 5 bits, 
 
@@ -167,7 +167,7 @@ pero el paquete 3 NO llega.
 
 Si se está usando una técnicas FEC genérica, determinar cuál era el paquete 3.
 
-##### FEC para Audio
+## FEC para Audio
 
 Un caso particular de FEC, que funciona muy bien para audio (aunque NO para vídeo) consiste en usar como redundancia **un segundo flujo de peor calidad**. 
 
@@ -181,7 +181,7 @@ Estos flujos se **combinan** en el envío de forma que el elemento **n** del flu
 
 La combinación de **alta calidad** con secuencias esporádicas de **baja calidad** genera proporciona una calidad global buena (Siempre que no haya secuencias perdidas).
 
-##### FEC para Vídeo
+## FEC para Vídeo
 
 Esta técnica se denomina **PET** (Priority Encoding Transmission). 
 
@@ -201,7 +201,7 @@ El resultado es que si se reciben al menos el 60% de los paquetes enviados, podr
 
 Con el 80% todas las P y con el 95% todas las B.
 
-#### Entrelazado (Audio)
+## Entrelazado (Audio)
 
 Esta técnica es **complementaria al FEC**, y se utiliza para **audio**. 
 
@@ -220,7 +220,7 @@ Aparecen "huecos" en el audio, pero al ser de poca duración **aumenta la calida
 * **Ventajas** del entrelazado: No aumenta el caudal utilizado
 * **Inconvenientes**: Retardo adicional. No válido para aplicaciones interactivas. Sí para streaming
 
-#### Reconstrucción (Audio)
+## Reconstrucción (Audio)
 
 El paquete perdido se **reconstruye**. Existen **dos modalidades**:
 

@@ -179,7 +179,7 @@ Estos flujos se **combinan** en el envío de forma que el elemento **n** del flu
 
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-05.svg?sanitize=true)
 
-La combinación de **alta calidad** con secuencias esporádicas de **baja calidad** genera proporciona una calidad global buena (Siempre que no haya secuencias perdidas).
+La combinación de **alta calidad** con secuencias esporádicas de **baja calidad** proporciona una calidad global buena (Siempre que no haya secuencias perdidas).
 
 ## FEC para Vídeo
 

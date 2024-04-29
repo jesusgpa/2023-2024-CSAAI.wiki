@@ -52,7 +52,6 @@ El resultado en todos los casos es que hay uno o varios paquetes que se **han pe
 
 ¿Cómo podemos solucionar este problema?
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-01.svg?sanitize=true)
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-01.svg?sanitize=true)
 
 ### Técnicas de recuperación con retransmisión
@@ -94,7 +93,6 @@ Los datos son de 8 bits, a los que se añade un bit de **redundancia**: el **bit
 
 Este bit se añade para cumplir con el criterio de que el número de 1's sea siempre par.
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-02.svg?sanitize=true)
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-02.svg?sanitize=true)
 
 Los paquetes que se transmiten en este ejemplo son de **9 bits** y tienen que cumplir siempre que el **número total** de bits sea **par**. 
@@ -115,7 +113,6 @@ La redundancia aquí es muy alta.
 
 De esta forma, hay unos circuitos que determinan cuál es el valor del bit correcto, comprobando el estado de la mayoría.
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-03.svg?sanitize=true)
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-03.svg?sanitize=true)
 
 Por ejemplo, si dos bits de la misma posición del registro están a 1 y un tercero a 0, se toma el valor de 1.
@@ -140,7 +137,6 @@ Con ello se crea un **nuevo paquete de redundancia**, de 3 bits, que se envía j
 
 En total **se envían 5 paquetes** al receptor.
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-04.svg?sanitize=true)
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-04.svg?sanitize=true)
 
 Supongamos que el **paquete 3** se ha **perdido** en el camino (ha sido descartado por la red) y sólo han llegado 4 paquetes. 
@@ -221,7 +217,7 @@ De esta forma, si se pierde uno de estos paquetes, solo se pierden 5ms de cada u
 Aparecen "huecos" en el audio, pero al ser de poca duración **aumenta la calidad del audio percibido** con respecto a tener un hueco de 20ms.
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-06.svg?sanitize=true)
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-01.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-06.svg?sanitize=true)
 
 * **Ventajas** del entrelazado: No aumenta el caudal utilizado
 * **Inconvenientes**: Retardo adicional. No válido para aplicaciones interactivas. Sí para streaming

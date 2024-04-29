@@ -53,6 +53,7 @@ El resultado en todos los casos es que hay uno o varios paquetes que se **han pe
 ¿Cómo podemos solucionar este problema?
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-01.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-01.svg?sanitize=true)
 
 ### Técnicas de recuperación con retransmisión
 
@@ -94,6 +95,7 @@ Los datos son de 8 bits, a los que se añade un bit de **redundancia**: el **bit
 Este bit se añade para cumplir con el criterio de que el número de 1's sea siempre par.
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-02.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-02.svg?sanitize=true)
 
 Los paquetes que se transmiten en este ejemplo son de **9 bits** y tienen que cumplir siempre que el **número total** de bits sea **par**. 
 
@@ -114,6 +116,7 @@ La redundancia aquí es muy alta.
 De esta forma, hay unos circuitos que determinan cuál es el valor del bit correcto, comprobando el estado de la mayoría.
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-03.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-03.svg?sanitize=true)
 
 Por ejemplo, si dos bits de la misma posición del registro están a 1 y un tercero a 0, se toma el valor de 1.
 
@@ -138,6 +141,7 @@ Con ello se crea un **nuevo paquete de redundancia**, de 3 bits, que se envía j
 En total **se envían 5 paquetes** al receptor.
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-04.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-04.svg?sanitize=true)
 
 Supongamos que el **paquete 3** se ha **perdido** en el camino (ha sido descartado por la red) y sólo han llegado 4 paquetes. 
 
@@ -173,11 +177,12 @@ Un caso particular de FEC, que funciona muy bien para audio (aunque NO para víd
 
 Así, se tiene un flujo **principal** de mejor calidad, y uno **secundario** de peor calidad.
 
-Por ejemplo, se usa **PCM** a **64Kbps** para el flujo principal, y uno **GSM** a **13Kbps** como secuendario. 
+Por ejemplo, se usa **PCM** a **64Kbps** para el flujo principal, y uno **GSM** a **13Kbps** como secundario. 
 
-Estos flujos se **combinan** en el envío de forma que el elemento **n** del flujo principal se combine con el **n-1** del flujo secuendario.
+Estos flujos se **combinan** en el envío de forma que el elemento **n** del flujo principal se combine con el **n-1** del flujo secundario.
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-05.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-05.svg?sanitize=true)
 
 La combinación de **alta calidad** con secuencias esporádicas de **baja calidad** genera proporciona una calidad global buena (Siempre que no haya secuencias perdidas).
 
@@ -216,6 +221,7 @@ De esta forma, si se pierde uno de estos paquetes, solo se pierden 5ms de cada u
 Aparecen "huecos" en el audio, pero al ser de poca duración **aumenta la calidad del audio percibido** con respecto a tener un hueco de 20ms.
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-06.svg?sanitize=true)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-01.svg?sanitize=true)
 
 * **Ventajas** del entrelazado: No aumenta el caudal utilizado
 * **Inconvenientes**: Retardo adicional. No válido para aplicaciones interactivas. Sí para streaming
@@ -228,6 +234,7 @@ El paquete perdido se **reconstruye**. Existen **dos modalidades**:
 * **Reconstrucción por interpolación**: Se interpola la información del paquete anterior y posterior al perdido.
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-07.svg)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-07.svg?sanitize=true)
 
 * Sólo es válido para paquetes de corta duración, entre 5 y 40ms.
 * Técnica buena cuando las pérdidas de paquetes están por debajo del 15%.
@@ -242,8 +249,8 @@ El paquete perdido se **reconstruye**. Existen **dos modalidades**:
 
 ## Descargas
 
-* [Introducción a los servicios multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/download/Tema-7-Introduccion-servicios-multimedia.pdf). Albert Branch. Universidad Carlos III de Madrid
-* [Aplicaciones multimedia en la red Internet](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/download/notas_clase_tema_3.pdf). Apuntes de clase. Albert Branch. Universidad Carlos III de Madrid
+* [Introducción a los servicios multimedia](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Tema-7-Introduccion-servicios-multimedia.pdf). Albert Branch. Universidad Carlos III de Madrid
+* [Aplicaciones multimedia en la red Internet](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/notas_clase_tema_3.pdf). Apuntes de clase. Albert Branch. Universidad Carlos III de Madrid
 
 # Autor
 

@@ -31,7 +31,6 @@
 
 Seguimos con nuestro **escenario** de transmisión multimedia.
 
-![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S10/Images/intro-01.png)
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/intro-01.png)
 
 Cuando usamos internet para transmitir **tráfico multimedia** tenemos varios problemas que hay que solucionar. 

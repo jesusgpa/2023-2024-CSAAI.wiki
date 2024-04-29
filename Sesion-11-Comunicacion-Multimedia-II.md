@@ -177,7 +177,6 @@ Por ejemplo, se usa **PCM** a **64Kbps** para el flujo principal, y uno **GSM** 
 
 Estos flujos se **combinan** en el envío de forma que el elemento **n** del flujo principal se combine con el **n-1** del flujo secundario.
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-05.svg?sanitize=true)
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-05.svg?sanitize=true)
 
 La combinación de **alta calidad** con secuencias esporádicas de **baja calidad** genera proporciona una calidad global buena (Siempre que no haya secuencias perdidas).
@@ -216,7 +215,6 @@ De esta forma, si se pierde uno de estos paquetes, solo se pierden 5ms de cada u
 
 Aparecen "huecos" en el audio, pero al ser de poca duración **aumenta la calidad del audio percibido** con respecto a tener un hueco de 20ms.
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-06.svg?sanitize=true)
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-06.svg?sanitize=true)
 
 * **Ventajas** del entrelazado: No aumenta el caudal utilizado
@@ -229,7 +227,6 @@ El paquete perdido se **reconstruye**. Existen **dos modalidades**:
 * **Reconstrucción por repetición**. Simplemente se repite el paquete inmediatamente a continuación del perdido.
 * **Reconstrucción por interpolación**: Se interpola la información del paquete anterior y posterior al perdido.
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-07.svg)
 ![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/perdidas-07.svg?sanitize=true)
 
 * Sólo es válido para paquetes de corta duración, entre 5 y 40ms.

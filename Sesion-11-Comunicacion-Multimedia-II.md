@@ -22,7 +22,6 @@
     * [Reconstrucción](#reconstrucci%C3%B3n-audio)
 * [Técnicas de adaptación de la tasa de envío](#t%C3%A9cnicas-de-adaptaci%C3%B3n-de-la-tasa-de-env%C3%ADo)
 * [Descargas](#descargas)
-* [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)
 * [Créditos](#creditos)
 * [Licencia](#licencia)
@@ -32,7 +31,7 @@
 
 Seguimos con nuestro **escenario** de transmisión multimedia.
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-2020-CSAAI/master/S10/intro-01.png)
+![](https://github.com/jesusgpa/2023-2024-CSAAI/raw/main/S11/Images/intro-01.png)
 
 Cuando usamos internet para transmitir **tráfico multimedia** tenemos varios problemas que hay que solucionar. 
 

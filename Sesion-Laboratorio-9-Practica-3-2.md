@@ -1,7 +1,7 @@
 # Sesión Laboratorio 9: Práctica 3-2
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves 4 de Abril de 2024
+* **Fecha**: Jueves 27 de Marzo de 2025
 * **Objetivos de la sesión**:
   * Posicionar el proyectil
   * Posicionar el objetivo
